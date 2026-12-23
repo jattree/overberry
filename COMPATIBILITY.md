@@ -20,8 +20,10 @@ of titles that were 1.x with a real amiga 1200 performance.
 
 | Title | Copy | Original | Current | Sound now | Build | Date |
 |---|---|---|---|---|---|---|
+| Skeleton Krew | WHDLoad v3.0 AGA | 42 to 46% (21 Dec) | **100%** | Clean | 64 | 23 Dec |
 | Banshee | WHDLoad v4.0 AGA | 43 to 45% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Aladdin | WHDLoad v1.8 AGA | 45 to 47% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
+| Putty Squad | WHDLoad v1.3 AGA | 46 to 47% (21 Dec) | **100%** | Clean | 64 | 23 Dec |
 | Shadow Fighter | WHDLoad v1.0 AGA | 49 to 51% (21 Dec) | **100%** | 7 to 10 short gaps in 78 s | 62 | 23 Dec |
 | State of the Art | Demo | 50% (21 Dec) | **100% (up to 124%)** |  | Development | 21 Dec |
 | Risky Woods | WHDLoad v1.2 | 37% (21 Dec) | **86%** | 211 short gaps in 24 s | 64 | 23 Dec |
@@ -31,6 +33,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Leander | WHDLoad v2.5 | 64 to 66% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Reshoot Proxima 3 | Saved state from THE A1200 | 42% (19 Dec) | **73%** | 212 short gaps in 12 s | 63 | 23 Dec |
 | 9 Fingers | Demo | 72% (21 Dec) | **100% (up to 154%)** |  | Development | 21 Dec |
+| Lion King | WHDLoad v1.0 AGA | 84 to 92% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Flink | CD32 | 84% (22 Dec) | **91%** |  | Development | 23 Dec |
 | Lionheart | WHDLoad | 96% (22 Dec) | **100% (up to 109%)** |  | Development | 23 Dec |
 
@@ -53,15 +56,12 @@ of titles that were 1.x with a real amiga 1200 performance.
 | James Pond 3 | WHDLoad AGA | 63 to 65%, 21 Dec | To be timed again |  | In play |  |  |
 | Jesus on E's | Demo |  | **100%** |  | Its opening |  | 2026-12-22 |
 | Jungle Strike | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
-| Lion King | WHDLoad v1.0 AGA |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Lotus 2 | WHDLoad v1.13 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Oscar | WHDLoad AGA | 86 to 100%, 21 Dec | To be timed again |  | In play |  |  |
 | Pinball Fantasies | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
-| Putty Squad | WHDLoad v1.3 AGA |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Roadkill | WHDLoad AGA | 74 to 76%, 21 Dec | To be timed again |  | In play |  |  |
 | Second Samurai | WHDLoad AGA | 57 to 58%, 21 Dec | To be timed again |  | In play |  |  |
 | Shadow Fighter | WHDLoad |  | **100% (up to 125%)** |  | In play |  | 2026-12-22 |
-| Skeleton Krew | WHDLoad v3.0 AGA |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Slam Tilt | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
 | Soccer Kid | WHDLoad AGA | 50 to 59%, 21 Dec | To be timed again |  | In play |  |  |
 | Stunt Car Racer | WHDLoad v1.4 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
