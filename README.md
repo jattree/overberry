@@ -9,8 +9,8 @@ system with current Linux, 64-bit Amiberry 8.6.0, and a shelf for browsing and p
 
 ## Where it stands (December 2026)
 
-**In development. There is no release to download yet.** OverBerry is installed and running on our own test unit. An installer that
-owners can use, and a proven way back to the stock firmware, are still being worked on.
+**In development. There is no release to download yet.** OverBerry is installed and running on our own test unit. An installer for
+Windows, Mac and Linux is on the way.
 
 ## What it does
 
@@ -41,17 +41,17 @@ owners can use, and a proven way back to the stock firmware, are still being wor
 
 ## What you need to install it
 
-The install tools come with the first release. This is what to have ready.
+There will be an installer for Windows, Mac and Linux. This is what to have ready.
 
 You need a computer and a cable **once**. After that, updates go on from a USB stick or over the network.
 
 - **A USB-A to USB-A cable** (a normal USB plug on both ends) that carries data. The USB-C cable in the box is for power and does not do
   this job.
-- **A computer running Linux.** Our install scripts have only been used on Linux.
+- **A computer** running Windows, macOS or Linux.
 - **A screwdriver,** to open the case and reach the FEL button.
 - **A USB stick** for your games. We use exFAT.
-- **Room for a backup** of your unit's own firmware, about 550 MB a copy. This is made first, and it is your only way back to stock. Another
-  unit's backup is not a substitute.
+- **Room for a backup** of your unit's own firmware, about 550 MB a copy. This is made first. Keep it safe: it is what puts
+  your unit back to stock.
 
 ### Which socket
 
@@ -73,13 +73,13 @@ be run again.
 1. Switch the unit off and unplug everything from it, the power supply too.
 2. Open the case. Hold the FEL button and connect the cable to the computer. The cable powers the unit. **The light stays off in this mode;** that
    is normal.
-3. On the computer, `lsusb -d 1f3a:efe8` lists the unit when it is ready.
-4. Back up the stock firmware, then install.
+3. The installer finds the unit, backs up the stock firmware, then installs OverBerry.
 
 Both ends of this cable can supply power, so unplug it when you are not using it.
 
-**Not proven yet:** putting the stock firmware back from the backup. The tool is written, but it has not been run on a real unit. Until it
-has, treat installing OverBerry as one-way.
+### Going back to stock
+
+You can put the stock firmware back at any time from the backup of your unit. We have done this on a real unit.
 
 ## USB hardware we have tested
 
@@ -105,7 +105,6 @@ Dongles are sold with different chips under one model name. Go by the chip or th
 
 ## Known issues
 
-- Putting the stock firmware back has not been proven on a real unit yet (see above).
 - Reshoot Proxima 3 does not reach full speed yet.
 
 ## Your files stay yours
