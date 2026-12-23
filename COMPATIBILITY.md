@@ -4,24 +4,77 @@
 |---|---|---|---|
 | **WHDLoad packages** | 4,007 | **3,960 (98.8%)** | [Every package](COMPATIBILITY-WHDLOAD.md) |
 | **Floppy titles** | 4,354 | **4,146 (95.2%)** | [Every title](COMPATIBILITY-FLOPPIES.md) |
+| **CD32 discs** | Being tried now | | |
+| **Demos** | Being tried now | | |
 
 We start each one in OverBerry's emulator on a computer, set up as the A1200 would be, press its buttons, and check that it gets to its picture. It is a
 test of what starts, not of whole games played to the end.
 
 About 100 of the floppies that do not start need Workbench first ([issue 18](https://github.com/jattree/overberry/issues/18)).
 
-## Timed on a real THE A1200
+## Progress on a real THE A1200
 
-Copies from a USB stick, played on the TV with sound. 100% is the speed of a real Amiga. "Work for each picture" is how long the A1200 needs for one, and how
-long it has: the difference is what it has to spare.
+What OverBerry has gained in days, biggest gains first. **Original** is the first time we timed it on OverBerry, and **current** the latest. 100% is the speed
+of a real Amiga. "Up to" is how fast it could go if it were not held to that.
 
-| Game | Copy | Speed in play | Work for each picture | Sound | Build | Date |
+| Title | Copy | Original | Current | Sound now | Build | Date |
 |---|---|---|---|---|---|---|
-| Banshee | WHDLoad v4.0 AGA | 100% | 13.7 of 20 ms | Clean | 63 | 2026-12-23 |
-| Reshoot Proxima 3 | Saved state from THE A1200 | 73% | 26.5 of 20 ms | 212 short gaps in 12 s | 63 | 2026-12-23 |
-| Shadow Fighter | WHDLoad v1.0 AGA | 100% |  | 7 to 10 short gaps in 78 s | 62 | 2026-12-23 |
+| Banshee | WHDLoad v4.0 AGA | 43 to 45% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
+| Aladdin | WHDLoad v1.8 AGA | 45 to 47% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
+| Risky Woods | WHDLoad | 37% (21 Dec) | **88%** |  | Development | 23 Dec |
+| Shadow Fighter | WHDLoad v1.0 AGA | 49 to 51% (21 Dec) | **100%** | 7 to 10 short gaps in 78 s | 62 | 23 Dec |
+| State of the Art | Demo | 50% (21 Dec) | **100% (up to 124%)** |  | Development | 21 Dec |
+| Brian The Lion | WHDLoad AGA | 56 to 63% (21 Dec) | **100% (up to 142%)** |  | Development | 22 Dec |
+| Jim Power | WHDLoad | 57% (21 Dec) | **100% (up to 104%)** |  | Development | 23 Dec |
+| Unreal | WHDLoad | 58% (22 Dec) | **100% (up to 134%)** |  | Development | 23 Dec |
+| Leander | WHDLoad | 64 to 66% (21 Dec) | **100% (up to 130%)** |  | Development | 22 Dec |
+| Reshoot Proxima 3 | Saved state from THE A1200 | 42% (19 Dec) | **73%** | 212 short gaps in 12 s | 63 | 23 Dec |
+| 9 Fingers | Demo | 72% (21 Dec) | **100% (up to 154%)** |  | Development | 21 Dec |
+| Flink | CD32 | 84% (22 Dec) | **91%** |  | Development | 23 Dec |
+| Lionheart | WHDLoad | 96% (22 Dec) | **100% (up to 109%)** |  | Development | 23 Dec |
 
-This table is growing: more games are being timed on the current build.
+## More titles timed on a real THE A1200
+
+| Title | Copy | Original | Current | Sound now | What was timed | Build | Date |
+|---|---|---|---|---|---|---|---|
+| Agony | WHDLoad |  | **100% (up to 150%)** |  | In play |  | 2026-12-22 |
+| Alien Breed 2 | WHDLoad AGA |  | **100%** |  | In play |  | 2026-12-22 |
+| Alien Breed 3D | WHDLoad AGA | 39 to 41%, 21 Dec | To be timed again |  | In play, processor at 25 MHz |  |  |
+| Apidya | WHDLoad |  | **100% (up to 136%)** |  | In play |  | 2026-12-22 |
+| Arte | Demo |  | **100% (up to 141%)** |  | Three parts of it |  | 2026-12-22 |
+| Breathless | WHDLoad AGA | 65 to 67%, 21 Dec | To be timed again |  | In play, processor at 25 MHz |  |  |
+| Bubble And Squeak | WHDLoad AGA | 41 to 50%, 21 Dec | To be timed again |  | In play |  |  |
+| Chaos Engine | WHDLoad AGA | 66 to 67%, 21 Dec | To be timed again |  | In play |  |  |
+| Desert Dream | Demo |  | **100% (up to 151%)** |  | Three parts of it |  | 2026-12-22 |
+| Elfmania | WHDLoad |  | **95 to 100%** |  | In a fight |  | 2026-12-23 |
+| Gloom | WHDLoad AGA | 43 to 44%, 21 Dec | To be timed again |  | In play, processor at 25 MHz |  |  |
+| Hardwired | Demo |  | **86 to 100%** |  | Three parts of it |  | 2026-12-22 |
+| James Pond 3 | WHDLoad AGA | 63 to 65%, 21 Dec | To be timed again |  | In play |  |  |
+| Jesus on E's | Demo |  | **100%** |  | Its opening |  | 2026-12-22 |
+| Jungle Strike | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
+| Lion King | WHDLoad AGA | 84 to 92%, 21 Dec | To be timed again |  | In play |  |  |
+| Oscar | WHDLoad AGA | 86 to 100%, 21 Dec | To be timed again |  | In play |  |  |
+| Pinball Fantasies | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
+| Putty Squad | WHDLoad AGA | 46 to 47%, 21 Dec | To be timed again |  | In play |  |  |
+| Roadkill | WHDLoad AGA | 74 to 76%, 21 Dec | To be timed again |  | In play |  |  |
+| Second Samurai | WHDLoad AGA | 57 to 58%, 21 Dec | To be timed again |  | In play |  |  |
+| Shadow Fighter | WHDLoad |  | **100% (up to 125%)** |  | In play |  | 2026-12-22 |
+| Skeleton Krew | WHDLoad AGA | 42 to 46%, 21 Dec | To be timed again |  | In play |  |  |
+| Slam Tilt | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
+| Soccer Kid | WHDLoad AGA | 50 to 59%, 21 Dec | To be timed again |  | In play |  |  |
+| Super Stardust | WHDLoad AGA | 91 to 98%, 21 Dec | To be timed again |  | In play |  |  |
+| Top Gear 2 | WHDLoad AGA |  | **100% (up to 120%)** |  | In play |  | 2026-12-22 |
+| Uridium 2 | WHDLoad |  | **100%** |  | In play |  | 2026-12-22 |
+| Virocop | WHDLoad AGA | 82 to 86%, 21 Dec | To be timed again |  | In play |  |  |
+| Wolfchild | WHDLoad |  | **100% (up to 158%)** |  | In play |  | 2026-12-22 |
+| Zool 2 | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
+
+- Results on a numbered build are from the TV with sound. Only fire, Space and Return are pressed, so in some games the player stands still; moving about
+  can ask for more. The original figures of 21 December were played by a person.
+- Where there is no build number it was a development build, and the date says which.
+- Current results for the rest, and more games, are being added now.
+
+91 more games were timed on 20 December as they start up: [Start-up speeds](COMPATIBILITY-SPEED.md).
 
 ## Builds
 
