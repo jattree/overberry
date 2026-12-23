@@ -392,7 +392,7 @@
 | Crash Test (1994)(Cryptoburners)\[G94#5] | **Does not start** |
 | Crashing Car (1994)(Christopher Langley) | Starts |
 | Cream (1994-04-07)(Absolute!)(AGA) | Starts |
-| Creators Compilation Disk #1 (1991)(Creators) | Starts |
+| Creators Compilation Disk #1 (1991)(Creators)\[cr Crashdisk] | Starts |
 | Creature Comforts (1991-08-17)(Pickerll, D.A. - Harris, M.T.)\[AMOS] | Starts |
 | Creatures Crack Intro (1993)(Melon Dezign)\[h zebra3.org] | Starts |
 | Creep (1995)(Artwork - Polka Brothers)(AGA)\[h BTTR] | Starts |
