@@ -70,9 +70,10 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Top Gear 2 | WHDLoad AGA |  | **100% (up to 120%)** |  | In play |  | 2026-12-22 |
 | Turrican 2 | WHDLoad v2.3 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Turrican 3 | WHDLoad v1.6 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
-| Uridium 2 | WHDLoad |  | **100%** |  | In play |  | 2026-12-22 |
+| Uridium 2 | WHDLoad v4.0.0 |  | **100%** | 2 short gaps in 24 s | In play | 64 | 2026-12-23 |
 | Virocop | WHDLoad AGA | 82 to 86%, 21 Dec | To be timed again |  | In play |  |  |
-| Wolfchild | WHDLoad |  | **100% (up to 158%)** |  | In play |  | 2026-12-22 |
+| Wolfchild | WHDLoad v1.2 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
+| Xenon 2 | WHDLoad v1.13 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Zool 2 | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
 
 - Results on a numbered build are from the TV with sound. Only fire, Space and Return are pressed, so in some games the player stands still; moving about
