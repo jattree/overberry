@@ -46,6 +46,7 @@ You need a computer and a cable **once**. After that, updates go on from a USB s
 - **A USB-A to USB-A cable** (a normal USB plug on both ends) that carries data. The USB-C cable in the box is for power and does not do
   this job.
 - **A computer running Linux.** Our install scripts have only been used on Linux.
+- **A screwdriver,** to open the case and reach the FEL button.
 - **A USB stick** for your games. We use exFAT.
 - **Room for a backup** of your unit's own firmware, about 550 MB a copy. This is made first, and it is your only way back to stock. Another
   unit's backup is not a substitute.
@@ -55,13 +56,20 @@ You need a computer and a cable **once**. After that, updates go on from a USB s
 **Use the USB socket closest to the HDMI port.** It is the only one that works for this. The other three share a hub inside the unit with the keyboard,
 and the chip's recovery mode cannot be reached through them.
 
+### Where the button is
+
+**The case has to come off.** The FEL button is on the main board, not on the outside: a small black push button on the board's edge, in the corner
+beside a screw. The board has "UBOOT" printed next to it. There is nothing to solder.
+
+<img src="images/fel-button.jpg" width="350" alt="The corner of THE A1200's main board: a small black push button on the edge, to the right of a silver screw, with UBOOT printed below it">
+
 ### How it works
 
 THE A1200's processor has a USB recovery mode built in, called FEL. It works whatever is in the unit's flash, so a failed install can
 be run again.
 
 1. Switch the unit off and unplug everything from it, the power supply too.
-2. Hold the unit's FEL button and connect the cable to the computer. The cable powers the unit. **The light stays off in this mode;** that
+2. Open the case. Hold the FEL button and connect the cable to the computer. The cable powers the unit. **The light stays off in this mode;** that
    is normal.
 3. On the computer, `lsusb -d 1f3a:efe8` lists the unit when it is ready.
 4. Back up the stock firmware, then install.
