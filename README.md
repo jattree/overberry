@@ -14,16 +14,54 @@ Windows, Mac and Linux is on the way.
 
 ## What it does
 
+### Your games
+
 - **Plays your own games** from a USB stick: floppy disks, WHDLoad, hard disks and CD32.
 - **Runs newer WHDLoad games.** Many of today's game packs need WHDLoad 19 or 20 and stop with an error on stock's 18.7. OverBerry comes with
   20.1. Of 150 games in our collection that asked for a newer version, 148 now start (tested in OverBerry on a PC).
 - **No games are included.** The 25 that came with your unit can be copied across from your own backup. All 25 start, and 23 of the 24 that
   start from a saved state hold full speed on the unit.
-- **A shelf to browse them,** with box art, screenshots, video clips, descriptions and magazine reviews where you have added them.
-- **Settings for each game:** Amiga model, Kickstart, memory, processor speed, picture and controller.
-- **Saved games, rewind,** and picking up where you left off after switching off.
-- **Your own Workbench,** from your unit or made on a PC.
-- **Wi-Fi with a USB dongle, and signed updates** that leave the previous version in place.
+- **Settings for each game:** Amiga model, Kickstart, memory, processor and its speed, floppy speed, picture and controller. Leave them on Auto and
+  the page shows what the game will get and where that came from.
+
+### The shelf
+
+- **Seven themes,** from Cinema Glass, with each game's video playing behind it, to a shelf of 3D boxes.
+- **Box art, screenshots, video clips, descriptions and magazine reviews,** where you have added them. A tool for your PC finds the real titles, years
+  and covers for the games on your stick.
+- **Game guides:** the manual, cheats, maps and solution, on the TV, made from your own collection by a tool for your PC.
+- **One place for each title.** Hold Enter to pick from its other versions.
+- **Search** by any word in a title.
+- **A museum tour** that moves through your collection by itself.
+- **In English, Spanish and Russian.**
+
+### Picture and sound
+
+- **4:3, 16:9, smart crop or the whole frame,** with scanlines or a CRT look if you want them.
+- **50 and 60 Hz:** the TV changes to match the game.
+- **Roland MT-32 and CM-32L music** in WHDLoad games made for it, such as King's Quest V, with your own Roland ROMs.
+
+### While you play
+
+- **Save, rewind, and restart the game** from the pause menu.
+- **Switch off in the middle of a game** and go back into it next time.
+- **Saves stay on your USB stick,** so they go where it goes.
+- **Plug a controller in at any time.** Its shoulder buttons are the mouse buttons too, for the intros that wait for a click.
+- **A performance overlay** shows how hard the machine is working, and **Save a report** keeps the details of a game that goes wrong.
+
+### Workbench
+
+- **Your own Workbench,** from your unit or made on a PC, with the Kickstart you choose. AmigaOS 3.1.4 and 3.2 are supported with your own copy
+  (3.2.3 has been started on a PC, not on the unit yet).
+- **A graphics card,** for Workbench in HD.
+- **The Amiga online:** its own web browser, FTP and IRC programs use the unit's network.
+- **Start straight into Workbench,** if you would rather not see the shelf.
+
+### The system
+
+- **Wi-Fi, wired network and Bluetooth controllers,** through USB adapters.
+- **Signed updates** from a USB stick, which leave the previous version in place.
+- **SSH,** with your own key. Off until you add one.
 - **A debugger for people who write Amiga programs,** which AI assistants can use too, through amiga-mcp.
 
 ## What is different from the stock firmware
@@ -33,6 +71,7 @@ Windows, Mac and Linux is on the way.
 | Emulator | Retro Games' version of Amiberry-Lite 5.8.10, 32-bit | Amiberry 8.6.0, 64-bit |
 | WHDLoad | 18.7, from 2021 | 20.1, from October 2026. Put a newer one on your stick and it is used instead |
 | Linux | 3.10, from 2015 | 7.4 (release candidate) |
+| MT-32 music | No | With your own Roland ROMs |
 | Network | Turned off | USB Wi-Fi and USB Ethernet adapters |
 | Bluetooth controllers | Turned off | With a USB Bluetooth dongle |
 | Updates | Signed by Retro Games, no going back to an older version | Signed by us; the previous version stays on the unit and can start again if the new one fails |
