@@ -32,8 +32,8 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Unreal | WHDLoad v1.2 | 58% (22 Dec) | **99%** | 15 short gaps in 24 s | 64 | 23 Dec |
 | Leander | WHDLoad v2.5 | 64 to 66% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Reshoot Proxima 3 | Saved state from THE A1200 | 42% (19 Dec) | **73%** | 212 short gaps in 12 s | 63 | 23 Dec |
-| 9 Fingers | Demo | 72% (21 Dec) | **100% (up to 154%)** |  | Development | 21 Dec |
 | Lion King | WHDLoad v1.0 AGA | 84 to 92% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
+| 9 Fingers | Demo | 72% (21 Dec) | **86 to 100%** | Breaks up in the slow part | 64 | 23 Dec |
 | Flink | CD32 | 84% (22 Dec) | **91%** |  | Development | 23 Dec |
 | Lionheart | WHDLoad | 96% (22 Dec) | **100% (up to 109%)** |  | Development | 23 Dec |
 
