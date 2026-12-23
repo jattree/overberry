@@ -121,6 +121,8 @@ You can put the stock firmware back at any time from the backup of your unit. We
 
 - Reshoot Proxima 3 does not reach full speed yet.
 
+Everything we are working on, with progress, is in the [list of issues](https://github.com/jattree/overberry/issues).
+
 ## For the technically minded
 
 <details>
