@@ -2,15 +2,15 @@
 
 | | Tried | Start | List |
 |---|---|---|---|
-| **WHDLoad packages** | 4,007 | **3,960 (98.8%)** | [Every package](COMPATIBILITY-WHDLOAD.md) |
+| **WHDLoad packages** | 4,007 | **3,947 (98.5%)** | [Every package](COMPATIBILITY-WHDLOAD.md) |
 | **Floppy titles** | 4,354 | **4,146 (95.2%)** | [Every title](COMPATIBILITY-FLOPPIES.md) |
 | **CD32 discs** | Being tried now | | |
-| **Demos** | Being tried now | | |
+| **Demos** | 2,026 | **1,878 (92.7%)** | [Every one](COMPATIBILITY-DEMOS.md) |
 
 We start each one in OverBerry's emulator on a computer, set up as the A1200 would be, press its buttons, and check that it gets to its picture. It is a
-test of what starts, not of whole games played to the end.
+test of what starts, not of whole games played to the end, and it does not check that every picture is drawn right.
 
-About 100 of the floppies that do not start need Workbench first ([issue 18](https://github.com/jattree/overberry/issues/18)).
+About 40 of the demos that do not start are disks to install on a hard disk or to run from Workbench. About 100 of the floppies that do not start need Workbench first ([issue 18](https://github.com/jattree/overberry/issues/18)).
 
 ## Progress on a real THE A1200
 
