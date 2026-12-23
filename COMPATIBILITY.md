@@ -22,12 +22,12 @@ of titles that were 1.x with a real amiga 1200 performance.
 |---|---|---|---|---|---|---|
 | Banshee | WHDLoad v4.0 AGA | 43 to 45% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Aladdin | WHDLoad v1.8 AGA | 45 to 47% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
-| Risky Woods | WHDLoad | 37% (21 Dec) | **88%** |  | Development | 23 Dec |
 | Shadow Fighter | WHDLoad v1.0 AGA | 49 to 51% (21 Dec) | **100%** | 7 to 10 short gaps in 78 s | 62 | 23 Dec |
 | State of the Art | Demo | 50% (21 Dec) | **100% (up to 124%)** |  | Development | 21 Dec |
+| Risky Woods | WHDLoad v1.2 | 37% (21 Dec) | **86%** | 211 short gaps in 24 s | 64 | 23 Dec |
 | Brian The Lion | WHDLoad v2.0 AGA | 56 to 63% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Jim Power | WHDLoad v3.3 | 57% (21 Dec) | **99%** | 8 short gaps in 24 s | 63 | 23 Dec |
-| Unreal | WHDLoad | 58% (22 Dec) | **100% (up to 134%)** |  | Development | 23 Dec |
+| Unreal | WHDLoad v1.2 | 58% (22 Dec) | **99%** | 15 short gaps in 24 s | 64 | 23 Dec |
 | Leander | WHDLoad v2.5 | 64 to 66% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Reshoot Proxima 3 | Saved state from THE A1200 | 42% (19 Dec) | **73%** | 212 short gaps in 12 s | 63 | 23 Dec |
 | 9 Fingers | Demo | 72% (21 Dec) | **100% (up to 154%)** |  | Development | 21 Dec |
@@ -57,15 +57,19 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Lotus 2 | WHDLoad v1.13 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Oscar | WHDLoad AGA | 86 to 100%, 21 Dec | To be timed again |  | In play |  |  |
 | Pinball Fantasies | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
-| Putty Squad | WHDLoad AGA | 46 to 47%, 21 Dec | To be timed again |  | In play |  |  |
+| Putty Squad | WHDLoad v1.3 AGA |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Roadkill | WHDLoad AGA | 74 to 76%, 21 Dec | To be timed again |  | In play |  |  |
 | Second Samurai | WHDLoad AGA | 57 to 58%, 21 Dec | To be timed again |  | In play |  |  |
 | Shadow Fighter | WHDLoad |  | **100% (up to 125%)** |  | In play |  | 2026-12-22 |
-| Skeleton Krew | WHDLoad AGA | 42 to 46%, 21 Dec | To be timed again |  | In play |  |  |
+| Skeleton Krew | WHDLoad v3.0 AGA |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Slam Tilt | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
 | Soccer Kid | WHDLoad AGA | 50 to 59%, 21 Dec | To be timed again |  | In play |  |  |
+| Stunt Car Racer | WHDLoad v1.4 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Super Stardust | WHDLoad AGA | 91 to 98%, 21 Dec | To be timed again |  | In play |  |  |
+| Superfrog | WHDLoad v1.9 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Top Gear 2 | WHDLoad AGA |  | **100% (up to 120%)** |  | In play |  | 2026-12-22 |
+| Turrican 2 | WHDLoad v2.3 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
+| Turrican 3 | WHDLoad v1.6 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Uridium 2 | WHDLoad |  | **100%** |  | In play |  | 2026-12-22 |
 | Virocop | WHDLoad AGA | 82 to 86%, 21 Dec | To be timed again |  | In play |  |  |
 | Wolfchild | WHDLoad |  | **100% (up to 158%)** |  | In play |  | 2026-12-22 |
@@ -84,6 +88,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 |---|---|---|---|
 | 62 | 2026-12-23 | 8.6.0 | `d17e40c2d3a1fda4` |
 | 63 | 2026-12-23 | 8.6.0 | `d959693b077b0208` |
+| 64 | 2026-12-23 | 8.6.0 | `281b53cd55759a6f` |
 
 All are version 0.8-dev, with the processor at 1320 MHz. The two lists were made with development builds that had no number, so they give the date.
 
