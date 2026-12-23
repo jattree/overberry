@@ -51,8 +51,8 @@ Windows, Mac and Linux is on the way.
 
 ### Workbench
 
-- **Your own Workbench,** from your unit or made on a PC, with the Kickstart you choose. AmigaOS 3.1.4 and 3.2 are supported with your own copy
-  (3.2.3 has been started on a PC, not on the unit yet).
+- **Your own Workbench,** from your unit or made on a PC, with the Kickstart you choose. AmigaOS 3.2.3 runs on the unit with your own copy,
+  and 3.1.4 is supported too.
 - **A graphics card,** for Workbench in HD.
 - **The Amiga online:** its own web browser, FTP and IRC programs use the unit's network.
 - **Start straight into Workbench,** if you would rather not see the shelf.
