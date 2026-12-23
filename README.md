@@ -15,6 +15,8 @@ owners can use, and a proven way back to the stock firmware, are still being wor
 ## What it does
 
 - **Plays your own games** from a USB stick: floppy disks, WHDLoad, hard disks and CD32.
+- **Runs newer WHDLoad games.** Many of today's game packs need WHDLoad 19 or 20 and stop with an error on stock's 18.7. OverBerry comes with
+  20.1. Of 150 games in our collection that asked for a newer version, 148 now start (tested in OverBerry on a PC).
 - **Keeps the games that came with your unit,** taken from your own backup. All 25 start, and 23 of
   the 24 that start from a saved state hold full speed on the unit.
 - **A shelf to browse them,** with box art, screenshots, video clips, descriptions and magazine reviews where you have added them.
@@ -29,6 +31,7 @@ owners can use, and a proven way back to the stock firmware, are still being wor
 | | Stock | OverBerry |
 |---|---|---|
 | Emulator | Retro Games' version of Amiberry-Lite 5.8.10, 32-bit | Amiberry 8.6, 64-bit |
+| WHDLoad | 18.7, from 2021 | 20.1, from October 2026. Put a newer one on your stick and it is used instead |
 | Linux | 3.10, from 2015 | 7.4 (release candidate) |
 | Network | Turned off | USB Wi-Fi and USB Ethernet adapters |
 | Bluetooth controllers | Turned off | With a USB Bluetooth dongle |
@@ -108,5 +111,6 @@ Dongles are sold with different chips under one model name. Go by the chip or th
 ## Your files stay yours
 
 Kickstarts, Workbench and games are read from your own unit's backup or your own USB stick, and are never part of OverBerry.
-OverBerry is built on open source software, including [Amiberry](https://github.com/BlitterStudio/amiberry), Linux and U-Boot. The source
+OverBerry is built on open source software, including [Amiberry](https://github.com/BlitterStudio/amiberry), Linux and U-Boot.
+[WHDLoad](https://whdload.de) is by Bert Jahn, and free for non-commercial use. The source
 of our changes will be published with the first release.
