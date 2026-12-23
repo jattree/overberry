@@ -25,10 +25,10 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Risky Woods | WHDLoad | 37% (21 Dec) | **88%** |  | Development | 23 Dec |
 | Shadow Fighter | WHDLoad v1.0 AGA | 49 to 51% (21 Dec) | **100%** | 7 to 10 short gaps in 78 s | 62 | 23 Dec |
 | State of the Art | Demo | 50% (21 Dec) | **100% (up to 124%)** |  | Development | 21 Dec |
-| Brian The Lion | WHDLoad AGA | 56 to 63% (21 Dec) | **100% (up to 142%)** |  | Development | 22 Dec |
-| Jim Power | WHDLoad | 57% (21 Dec) | **100% (up to 104%)** |  | Development | 23 Dec |
+| Brian The Lion | WHDLoad v2.0 AGA | 56 to 63% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
+| Jim Power | WHDLoad v3.3 | 57% (21 Dec) | **99%** | 8 short gaps in 24 s | 63 | 23 Dec |
 | Unreal | WHDLoad | 58% (22 Dec) | **100% (up to 134%)** |  | Development | 23 Dec |
-| Leander | WHDLoad | 64 to 66% (21 Dec) | **100% (up to 130%)** |  | Development | 22 Dec |
+| Leander | WHDLoad v2.5 | 64 to 66% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Reshoot Proxima 3 | Saved state from THE A1200 | 42% (19 Dec) | **73%** | 212 short gaps in 12 s | 63 | 23 Dec |
 | 9 Fingers | Demo | 72% (21 Dec) | **100% (up to 154%)** |  | Development | 21 Dec |
 | Flink | CD32 | 84% (22 Dec) | **91%** |  | Development | 23 Dec |
@@ -47,13 +47,14 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Bubble And Squeak | WHDLoad AGA | 41 to 50%, 21 Dec | To be timed again |  | In play |  |  |
 | Chaos Engine | WHDLoad AGA | 66 to 67%, 21 Dec | To be timed again |  | In play |  |  |
 | Desert Dream | Demo |  | **100% (up to 151%)** |  | Three parts of it |  | 2026-12-22 |
-| Elfmania | WHDLoad |  | **95 to 100%** |  | In a fight |  | 2026-12-23 |
+| Elfmania | WHDLoad v2.0 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Gloom | WHDLoad AGA | 43 to 44%, 21 Dec | To be timed again |  | In play, processor at 25 MHz |  |  |
 | Hardwired | Demo |  | **86 to 100%** |  | Three parts of it |  | 2026-12-22 |
 | James Pond 3 | WHDLoad AGA | 63 to 65%, 21 Dec | To be timed again |  | In play |  |  |
 | Jesus on E's | Demo |  | **100%** |  | Its opening |  | 2026-12-22 |
 | Jungle Strike | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
-| Lion King | WHDLoad AGA | 84 to 92%, 21 Dec | To be timed again |  | In play |  |  |
+| Lion King | WHDLoad v1.0 AGA |  | **100%** | Clean | In play | 63 | 2026-12-23 |
+| Lotus 2 | WHDLoad v1.13 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Oscar | WHDLoad AGA | 86 to 100%, 21 Dec | To be timed again |  | In play |  |  |
 | Pinball Fantasies | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
 | Putty Squad | WHDLoad AGA | 46 to 47%, 21 Dec | To be timed again |  | In play |  |  |
