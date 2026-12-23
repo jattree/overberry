@@ -52,7 +52,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Desert Dream | Demo |  | **100% (up to 151%)** |  | Three parts of it |  | 2026-12-22 |
 | Elfmania | WHDLoad v2.0 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Gloom | WHDLoad AGA | 43 to 44%, 21 Dec | To be timed again |  | In play, processor at 25 MHz |  |  |
-| Hardwired | Demo |  | **77 to 100%** | Breaks up in the slow part | In play | 64 | 2026-12-23 |
+| Hardwired | Demo |  | **77 to 100%** | Breaks up in the slow part, which is also [drawn wrongly](https://github.com/jattree/overberry/issues/12) | In play | 64 | 2026-12-23 |
 | James Pond 3 | WHDLoad AGA | 63 to 65%, 21 Dec | To be timed again |  | In play |  |  |
 | Jesus on E's | Demo |  | **100%** |  | Its opening |  | 2026-12-22 |
 | Jungle Strike | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
