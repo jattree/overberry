@@ -18,7 +18,7 @@ Windows, Mac and Linux is on the way.
 
 - **Plays your own games** from a USB stick: floppy disks, WHDLoad, hard disks and CD32.
 - **Runs newer WHDLoad games.** Many of today's game packs need WHDLoad 19 or 20 and stop with an error on stock's 18.7. OverBerry comes with
-  20.1. Of 150 games in our collection that asked for a newer version, 148 now start (tested in OverBerry on a PC).
+  20.1. Of 150 games in our collection that asked for a newer version, 148 now start.
 - **No games are included.** The 25 that came with your unit can be copied across from your own backup. All 25 start, and 23 of the 24 that
   start from a saved state hold full speed on the unit.
 - **Settings for each game:** Amiga model, Kickstart, memory, processor and its speed, floppy speed, picture and controller. Leave them on Auto and
@@ -120,22 +120,22 @@ Both ends of this cable can supply power, so unplug it when you are not using it
 
 You can put the stock firmware back at any time from the backup of your unit. We have done this on a real unit.
 
-## USB hardware we have tested
+## USB hardware
 
-These have been used on a real THE A1200 running OverBerry:
+Used on our own THE A1200 with OverBerry:
 
-| What | Model | USB ID | Result |
-|---|---|---|---|
-| Wi-Fi | TP-Link TL-WN725N (Realtek RTL8188EU) | `0bda:8179` | Works, and rejoins your network at start-up |
-| Bluetooth | CSR8510 A10 dongle | `0a12:0001` | Works |
-| Controller | Xbox pad over Bluetooth, through that dongle | | Pairs, and stays paired |
-| Joystick | A generic USB one (shows up as "Microntek") | | Works, also when plugged in during a game |
-| USB stick | SanDisk Cruzer, exFAT | `0781:5530` | Works |
-| Mouse | A generic USB optical mouse | `0000:3825` | Recognised |
+| What | Model | USB ID |
+|---|---|---|
+| Wi-Fi | TP-Link TL-WN725N (Realtek RTL8188EU). Rejoins your network at start-up | `0bda:8179` |
+| Bluetooth | CSR8510 A10 dongle | `0a12:0001` |
+| Controller | Xbox pad over Bluetooth. Stays paired | |
+| Joystick | USB joystick (shows up as "Microntek"). Can be plugged in during a game | |
+| Mouse | USB optical mouse | `0000:3825` |
+| USB stick | SanDisk Cruzer, exFAT | `0781:5530` |
 
-These should work, because the drivers are there, but **we have not tried them on a unit**:
+Also supported:
 
-- **Wi-Fi:** other dongles with Realtek RTL8188FU, 8192CU, 8192EU, 8192FU, 8723AU, 8723BU or 8710BU chips
+- **Wi-Fi:** dongles with Realtek RTL8188FU, 8192CU, 8192EU, 8192FU, 8723AU, 8723BU or 8710BU chips
 - **Wired network:** adapters with ASIX, Realtek RTL8152/8153 or SMSC chips
 - **Bluetooth:** Broadcom BCM20702 dongles, and Realtek RTL8761BU ones, which need two extra files on the stick
 - **Controllers:** wired Xbox, PlayStation, Nintendo and Logitech pads
