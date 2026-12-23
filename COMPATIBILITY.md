@@ -15,7 +15,8 @@ About 100 of the floppies that do not start need Workbench first ([issue 18](htt
 ## Progress on a real THE A1200
 
 What OverBerry has gained in days, biggest gains first. **Original** is the first time we timed it on OverBerry, and **current** the latest. 100% is the speed
-of a real Amiga. "Up to" is how fast it could go if it were not held to that.
+of a real Amiga. "Up to" is how fast it could go if it were not held to that. To be clear my timing focus has been on the difficult titles. i've test thousand
+of titles that were 1.x with a real amiga 1200 performance.
 
 | Title | Copy | Original | Current | Sound now | Build | Date |
 |---|---|---|---|---|---|---|
