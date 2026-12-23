@@ -2,8 +2,17 @@
 
 [![Support JonOverDoesIt on Ko-fi](https://img.shields.io/badge/Support%20JonOverDoesIt-Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/jonoverdoesit)
 
-OverBerry is open community firmware for Retro Games Ltd's THE A1200, the full-size Amiga 1200 replica. It replaces the stock
-system with current Linux, 64-bit Amiberry 8.6.0, and a shelf for browsing and playing your own Amiga games.
+**Your whole Amiga collection, on your TV, on THE A1200.**
+
+OverBerry is free community firmware for Retro Games Ltd's THE A1200. Put your games on a USB stick, plug it in, and browse them like a shelf of
+real boxes. Add box art, videos and manuals from your own collection to bring it to life. Pick a game and play.
+
+- **Play your own games,** not just the 25 that came with it: disks, WHDLoad, hard disks and CD32.
+- **Rewind** when it goes wrong, save anywhere, and switch off mid-game to carry on next time.
+- **Read the manual, the cheats and the maps** on the TV.
+- **Make it look like an old telly,** with scanlines or a CRT look.
+- **Open Workbench,** and take your Amiga online.
+- **Change your mind.** You can put the stock firmware back.
 
 > **Unofficial community project.** Independent and non-commercial. **Not affiliated with, endorsed by, or supported by Retro
 > Games Ltd, Amiga Corporation, Cloanto, or Plaion.** A modified unit is supported by the community, not by Retro Games. No
@@ -14,7 +23,7 @@ system with current Linux, 64-bit Amiberry 8.6.0, and a shelf for browsing and p
 **In development. There is no release to download yet.** OverBerry is installed and running on our own test unit. An installer for
 Windows, Mac and Linux is on the way.
 
-## What it does
+## Everything it does
 
 ### Your games
 
@@ -66,20 +75,6 @@ Windows, Mac and Linux is on the way.
 - **SSH,** with your own key. Off until you add one.
 - **A debugger for people who write Amiga programs,** which AI assistants can use too, through amiga-mcp.
 
-## What is different from the stock firmware
-
-| | Stock | OverBerry |
-|---|---|---|
-| Emulator | Retro Games' version of Amiberry-Lite 5.8.10, 32-bit | Amiberry 8.6.0, 64-bit |
-| WHDLoad | 18.7, from 2021 | 20.1, from October 2026. Put a newer one on your stick and it is used instead |
-| Linux | 3.10, from 2015 | 7.4 (release candidate) |
-| MT-32 music | No | With your own Roland ROMs |
-| Network | Turned off | USB Wi-Fi and USB Ethernet adapters |
-| Bluetooth controllers | Turned off | With a USB Bluetooth dongle |
-| Updates | Signed by Retro Games, no going back to an older version | Signed by us; the previous version stays on the unit and can start again if the new one fails |
-| Processor speed | Its tables go to 1488 MHz or more | 1320 MHz for now; 1488 MHz has passed first tests |
-| Games included | 25 | None. You can copy the 25 across from your own unit's backup |
-
 ## What you need to install it
 
 There will be an installer for Windows, Mac and Linux. This is what to have ready.
@@ -122,7 +117,31 @@ Both ends of this cable can supply power, so unplug it when you are not using it
 
 You can put the stock firmware back at any time from the backup of your unit. We have done this on a real unit.
 
-## USB hardware
+## Known issues
+
+- Reshoot Proxima 3 does not reach full speed yet.
+
+## For the technically minded
+
+<details>
+<summary><b>What is different from the stock firmware</b></summary>
+
+| | Stock | OverBerry |
+|---|---|---|
+| Emulator | Retro Games' version of Amiberry-Lite 5.8.10, 32-bit | Amiberry 8.6.0, 64-bit |
+| WHDLoad | 18.7, from 2021 | 20.1, from October 2026. Put a newer one on your stick and it is used instead |
+| Linux | 3.10, from 2015 | 7.4 (release candidate) |
+| MT-32 music | No | With your own Roland ROMs |
+| Network | Turned off | USB Wi-Fi and USB Ethernet adapters |
+| Bluetooth controllers | Turned off | With a USB Bluetooth dongle |
+| Updates | Signed by Retro Games, no going back to an older version | Signed by us; the previous version stays on the unit and can start again if the new one fails |
+| Processor speed | Its tables go to 1488 MHz or more | 1320 MHz for now; 1488 MHz has passed first tests |
+| Games included | 25 | None. You can copy the 25 across from your own unit's backup |
+
+</details>
+
+<details>
+<summary><b>USB hardware: what we use, and what is supported</b></summary>
 
 Used on our own THE A1200 with OverBerry:
 
@@ -144,9 +163,7 @@ Also supported:
 
 Dongles are sold with different chips under one model name. Go by the chip or the USB ID, not the name on the box.
 
-## Known issues
-
-- Reshoot Proxima 3 does not reach full speed yet.
+</details>
 
 ## Your files stay yours
 
