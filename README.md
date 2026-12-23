@@ -15,8 +15,8 @@ owners can use, and a proven way back to the stock firmware, are still being wor
 ## What it does
 
 - **Plays your own games** from a USB stick: floppy disks, WHDLoad, hard disks and CD32.
-- **Keeps the games that came with your unit,** taken from your own backup. Of the 24 that start from a saved state, 23 run at full
-  speed on the unit; Reshoot Proxima 3 does not yet.
+- **Keeps the games that came with your unit,** taken from your own backup. All 25 start, and 23 of
+  the 24 that start from a saved state hold full speed on the unit.
 - **A shelf to browse them,** with box art, screenshots, video clips, descriptions and magazine reviews where you have added them.
 - **Settings for each game:** Amiga model, Kickstart, memory, processor speed, picture and controller.
 - **Saved games, rewind,** and picking up where you left off after switching off.
@@ -35,7 +35,6 @@ owners can use, and a proven way back to the stock firmware, are still being wor
 | Updates | Signed by Retro Games, no going back to an older version | Signed by us; the previous version stays on the unit and can start again if the new one fails |
 | Processor speed | Its tables go to 1488 MHz or more | 1320 MHz for now; 1488 MHz has passed first tests |
 | Bundled games | 25 | The same 25, taken from your own backup |
-| Reshoot Proxima 3 | Not measured by us | Below full speed: about 65% at best |
 
 ## What you need to install it
 
@@ -100,6 +99,11 @@ These should work, because the drivers are there, but **we have not tried them o
 - **Controllers:** wired Xbox, PlayStation, Nintendo and Logitech pads
 
 Dongles are sold with different chips under one model name. Go by the chip or the USB ID, not the name on the box.
+
+## Known issues
+
+- Putting the stock firmware back has not been proven on a real unit yet (see above).
+- Reshoot Proxima 3 does not reach full speed yet.
 
 ## Your files stay yours
 
