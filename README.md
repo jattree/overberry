@@ -1,5 +1,7 @@
 # OverBerry for THE A1200
 
+[![Support JonOverDoesIt on Ko-fi](https://img.shields.io/badge/Support%20JonOverDoesIt-Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/jonoverdoesit)
+
 OverBerry is open community firmware for Retro Games Ltd's THE A1200, the full-size Amiga 1200 replica. It replaces the stock
 system with current Linux, 64-bit Amiberry 8.6.0, and a shelf for browsing and playing your own Amiga games.
 
