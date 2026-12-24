@@ -20,38 +20,42 @@ of titles that were 1.x with a real amiga 1200 performance.
 
 | Title | Copy | Original | Current | Sound now | Build | Date |
 |---|---|---|---|---|---|---|
-| Alien Breed 3D | WHDLoad v1.3 AGA | 39 to 41% (21 Dec) | **99%** | 4 short gaps in 24 s | 74 | 23 Dec |
-| Bubble And Squeak | WHDLoad v2.1 AGA | 41 to 50% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
-| Skeleton Krew | WHDLoad v3.0 AGA | 42 to 46% (21 Dec) | **100%** | Clean | 64 | 23 Dec |
-| Banshee | WHDLoad v4.0 AGA | 43 to 45% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
-| Aladdin | WHDLoad v1.8 AGA | 45 to 47% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
+| Alien Breed 3D | WHDLoad v1.3 AGA 0624 | 39 to 41% (21 Dec) | **99%** | 4 short gaps in 24 s | 74 | 23 Dec |
+| Bubble And Squeak | WHDLoad v2.1-B AGA 0210 | 41 to 50% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
+| Skeleton Krew | WHDLoad v3.0 AGA 0725 | 42 to 46% (21 Dec) | **100%** | Clean | 64 | 23 Dec |
+| Reshoot Proxima 3 | Saved state from THE A1200 | 42% (19 Dec) | **100% in its title, menus and levels, 45% in the wipes between them, 72% in its opening picture** | 179 short gaps in 37 s | 77 | 24 Dec |
+| Gloom | WHDLoad v1.4 AGA 0124 | 43 to 44% (21 Dec) | **100%** | 3 short gaps in 24 s | 75 | 24 Dec |
+| Banshee | WHDLoad v4.0 AGA 0633 | 43 to 45% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
+| Aladdin | WHDLoad v1.8 AGA 0420 | 45 to 47% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Putty Squad | WHDLoad v1.3 AGA | 46 to 47% (21 Dec) | **100%** | Clean | 64 | 23 Dec |
-| Shadow Fighter | WHDLoad v1.0 AGA | 49 to 51% (21 Dec) | **100%** | 7 to 10 short gaps in 78 s | 62 | 23 Dec |
-| Soccer Kid | WHDLoad v2.1 AGA | 50 to 59% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
-| Risky Woods | WHDLoad v1.2 | 37% (21 Dec) | **86%** | 207 short gaps in 24 s | 71 | 23 Dec |
+| Shadow Fighter | WHDLoad v1.0 AGA 0203 | 49 to 51% (21 Dec) | **100%** | 7 to 10 short gaps in 78 s | 62 | 23 Dec |
+| Soccer Kid | WHDLoad v2.1 AGA 1150 | 50 to 59% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
+| Risky Woods | WHDLoad v1.2 0571 | 37% (21 Dec) | **86%** | 207 short gaps in 24 s | 71 | 23 Dec |
 | Alien Breed 3D Demo Latest Demo | WHDLoad v1.0 AGA | 51% starting up (20 Dec) | **98%** | 23 short gaps in 24 s | 74 | 23 Dec |
-| Brian The Lion | WHDLoad v2.0 AGA | 56 to 63% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
-| Second Samurai | WHDLoad v1.3a AGA | 57 to 58% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
+| Brian The Lion | WHDLoad v2.0 AGA 0843 | 56 to 63% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
+| Second Samurai | WHDLoad v1.3a AGA 1624 | 57 to 58% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
+| Jim Power | WHDLoad v3.3 0068 | 57% (21 Dec) | **100%** | Clean | 77 | 24 Dec |
 | State of the Art | Demo | 50% (21 Dec) | **93 to 100%** | Breaks up in the slow part | 64 | 23 Dec |
-| Jim Power | WHDLoad v3.3 | 57% (21 Dec) | **98%** | 17 short gaps in 24 s | 71 | 23 Dec |
-| Unreal | WHDLoad v1.2 | 58% (22 Dec) | **98%** | 33 short gaps in 24 s | 71 | 23 Dec |
-| Leander | WHDLoad v2.5 | 64 to 66% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
-| Ultimate X Treme Racing | WHDLoad v1.1 AGA | 68% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
-| X Treme Racing | WHDLoad v1.1 AGA | 68% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
-| X Treme Racing&Data Disks | WHDLoad v1.1 AGA | 69% starting up (20 Dec) | **100%** | 2 short gaps in 24 s | 74 | 23 Dec |
-| Reshoot Proxima 3 | Saved state from THE A1200 | 42% (19 Dec) | **73%** | 212 short gaps in 12 s | 63 | 23 Dec |
-| Breathless | WHDLoad v1.1 AGA | 65 to 67% (21 Dec) | **95%** | 71 short gaps in 24 s | 74 | 23 Dec |
-| Gloom | WHDLoad v1.4 | 73% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
+| Unreal | WHDLoad v1.2 0033 | 58% (22 Dec) | **98%** | 33 short gaps in 24 s | 71 | 23 Dec |
+| James Pond 3 | WHDLoad v2.1 AGA 0688 | 63 to 65% (21 Dec) | **100%** | None in play, 50 short gaps before it | 76 | 24 Dec |
+| Leander | WHDLoad v2.5 0496 | 64 to 66% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
+| Chaos Engine | WHDLoad v2.1 AGA 1324 | 66 to 67% (21 Dec) | **100%** | None in play, 9 short gaps before it | 76 | 24 Dec |
+| Ultimate X Treme Racing | WHDLoad v1.1 AGA CD | 68% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
+| X Treme Racing | WHDLoad v1.1 AGA 0164 | 68% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
+| X Treme Racing&Data Disks | WHDLoad v1.1 AGA 0164&1807 | 69% starting up (20 Dec) | **100%** | 2 short gaps in 24 s | 74 | 23 Dec |
+| Breathless | WHDLoad v1.1 AGA 0178 | 65 to 67% (21 Dec) | **95%** | 71 short gaps in 24 s | 74 | 23 Dec |
+| Gloom | WHDLoad v1.4 1330 | 73% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
+| Roadkill | WHDLoad v2.2-B AGA 1108 | 74 to 76% (21 Dec) | **100%** | 1 short gap in 25 s of play, 66 before it | 76 | 24 Dec |
 | Gloom Demo | WHDLoad v1.1 AGA | 80% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
-| Alien Breed 3D2 | WHDLoad v1.1 AGA | 84% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
-| Lion King | WHDLoad v1.0 AGA | 84 to 92% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
+| Virocop | WHDLoad v1.6 AGA 1920 | 82 to 86% (21 Dec) | **100%** | None in play, 20 short gaps before it | 76 | 24 Dec |
+| Alien Breed 3D2 | WHDLoad v1.1 AGA 0280 | 84% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
+| Lion King | WHDLoad v1.0 AGA 0527 | 84 to 92% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Out Run Amiga Edition | WHDLoad v1.4 AGA | 85% starting up (20 Dec) | **100%** | Clean | 74 | 23 Dec |
-| Oscar | WHDLoad v2.5 AGA | 86 to 100% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
+| Oscar | WHDLoad v2.5 AGA 1095 | 86 to 100% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
 | 9 Fingers | Demo | 72% (21 Dec) | **86 to 100%** | Breaks up in the slow part | 64 | 23 Dec |
 | Breathless Demo | WHDLoad v1.1 AGA | 87% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
-| Gloom | WHDLoad v1.4 AGA | 43 to 44% (21 Dec) | **54%** | 858 short gaps in 20 s | 71 | 23 Dec |
-| Super Stardust | WHDLoad v1.2 AGA | 91 to 98% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
-| Street Racer | WHDLoad v2.0 AGA | 92% starting up (20 Dec) | **100%** | 2 short gaps in 24 s | 74 | 23 Dec |
+| Super Stardust | WHDLoad v1.2 AGA 0175 | 91 to 98% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
+| Street Racer | WHDLoad v2.0 AGA CD | 92% starting up (20 Dec) | **100%** | 2 short gaps in 24 s | 74 | 23 Dec |
 | Wheels On Fire | WHDLoad v1.0 AGA | 76% starting up (20 Dec) | **83%** | 258 short gaps in 24 s | 74 | 23 Dec |
 | Flink | CD32 | 84% (22 Dec) | **91%** |  | Development | 23 Dec |
 | Lionheart | WHDLoad | 96% (22 Dec) | **100% (up to 109%)** |  | Development | 23 Dec |
@@ -64,39 +68,36 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Alien Breed 2 | WHDLoad AGA |  | **100%** |  | In play |  | 2026-12-22 |
 | Apidya | WHDLoad |  | **100% (up to 136%)** |  | In play |  | 2026-12-22 |
 | Arte | Demo |  | **100% (up to 141%)** |  | Three parts of it |  | 2026-12-22 |
-| Breathless | WHDLoad v1.1 AGA 68060 |  | **100%** | 3 short gaps in 24 s | In play | 74 | 2026-12-23 |
-| Chaos Engine | WHDLoad AGA | 66 to 67%, 21 Dec | To be timed again |  | In play |  |  |
+| Breathless | WHDLoad v1.1 AGA 68060 0178 |  | **100%** | 3 short gaps in 24 s | In play | 74 | 2026-12-23 |
 | Desert Dream | Demo |  | **100% (up to 151%)** |  | Three parts of it |  | 2026-12-22 |
-| Disposable Hero | WHDLoad v1.7 |  | **100%** | Clean | In play | 71 | 2026-12-23 |
-| Elfmania | WHDLoad v2.0 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
+| Disposable Hero | WHDLoad v1.7 1367 |  | **100%** | Clean | In play | 71 | 2026-12-23 |
+| Elfmania | WHDLoad v2.0 0114 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Hardwired | Demo |  | **77 to 100%** | Breaks up in the slow part, which is also [drawn wrongly](https://github.com/jattree/overberry/issues/12) | In play | 64 | 2026-12-23 |
-| It Came From The Desert | WHDLoad v2.2 |  | **100%** | 3 short gaps in 24 s | In play | 74 | 2026-12-23 |
-| It Came From The Desert 2 | WHDLoad v2.2 |  | **100%** | 2 short gaps in 24 s | In play | 74 | 2026-12-23 |
-| James Pond 3 | WHDLoad AGA | 63 to 65%, 21 Dec | To be timed again |  | In play |  |  |
+| It Came From The Desert | WHDLoad v2.2 0014 |  | **100%** | 3 short gaps in 24 s | In play | 74 | 2026-12-23 |
+| It Came From The Desert 2 | WHDLoad v2.2 0014&0262 |  | **100%** | 2 short gaps in 24 s | In play | 74 | 2026-12-23 |
 | Jesus on E's | Demo |  | **100%** |  | Its opening |  | 2026-12-22 |
-| Jungle Strike | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
-| Kid Chaos | WHDLoad v1.0 |  | **100%** | Clean | In play | 71 | 2026-12-23 |
-| Lotus 2 | WHDLoad v1.13 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
-| Pinball Fantasies | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
+| Jungle Strike | WHDLoad v1.1 AGA 2581 | 100%, 21 Dec | **100%** | None in play, 32 short gaps before it | In play | 76 | 2026-12-24 |
+| Kid Chaos | WHDLoad v1.0 1140 |  | **100%** | Clean | In play | 71 | 2026-12-23 |
+| Lotus 2 | WHDLoad v1.13 0497 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
+| Pinball Fantasies | WHDLoad v3.2 AGA 0047 | 100%, 21 Dec | **100%** | None in play, 12 short gaps before it | In play | 76 | 2026-12-24 |
 | Rescue On Fractalus | WHDLoad v1.3 | 100% starting up, 20 Dec | **100%** | 3 short gaps in 24 s | In play | 74 | 2026-12-23 |
-| Roadkill | WHDLoad AGA | 74 to 76%, 21 Dec | To be timed again |  | In play |  |  |
 | Shadow Fighter | WHDLoad |  | **100% (up to 125%)** |  | In play |  | 2026-12-22 |
-| Slam Tilt | WHDLoad v3.6 AGA | 100%, 21 Dec | **100%** | 1 short gap in 24 s | In play | 71 | 2026-12-23 |
-| Stunt Car Racer | WHDLoad v1.4 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
-| Stunt Car Racer Unleashed | WHDLoad v1.1 | 100% starting up, 20 Dec | **100%** | 1 short gap in 24 s | In play | 74 | 2026-12-23 |
-| Stunt Track Racer Unleashed | WHDLoad v1.1 | 100% starting up, 20 Dec | **99%** | 3 short gaps in 20 s | In play | 74 | 2026-12-23 |
-| Superfrog | WHDLoad v1.9 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
+| Slam Tilt | WHDLoad v3.6 AGA 1151 | 100%, 21 Dec | **100%** | 1 short gap in 24 s | In play | 71 | 2026-12-23 |
+| Stunt Car Racer | WHDLoad v1.4 0222 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
+| Stunt Car Racer Unleashed | WHDLoad v1.1 0222 | 100% starting up, 20 Dec | **100%** | 1 short gap in 24 s | In play | 74 | 2026-12-23 |
+| Stunt Track Racer Unleashed | WHDLoad v1.1 NTSC 0222 | 100% starting up, 20 Dec | **99%** | 3 short gaps in 20 s | In play | 74 | 2026-12-23 |
+| Superfrog | WHDLoad v1.9 0035 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Top Gear 2 | WHDLoad AGA |  | **100% (up to 120%)** |  | In play |  | 2026-12-22 |
-| Turrican 2 | WHDLoad v2.3 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
-| Turrican 3 | WHDLoad v1.6 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
-| Uridium 2 | WHDLoad v4.0.0 |  | **100%** | 2 short gaps in 24 s | In play | 64 | 2026-12-23 |
-| Virocop | WHDLoad AGA | 82 to 86%, 21 Dec | To be timed again |  | In play |  |  |
-| Wolfchild | WHDLoad v1.2 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
-| Xenon 2 | WHDLoad v1.13 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
-| Zool 2 | WHDLoad AGA | 100%, 21 Dec | To be timed again |  | In play |  |  |
+| Turrican 2 | WHDLoad v2.3 0029 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
+| Turrican 3 | WHDLoad v1.6 Files 2633 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
+| Uridium 2 | WHDLoad v4.0.0 0276 |  | **100%** | 2 short gaps in 24 s | In play | 64 | 2026-12-23 |
+| Wolfchild | WHDLoad v1.2 0411 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
+| Xenon 2 | WHDLoad v1.13 2Disk 0297 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
+| Zool 2 | WHDLoad v1.0 AGA 0415 | 100%, 21 Dec | **100%** | 1 short gap in 42 s of play, 25 before it | In play | 76 | 2026-12-24 |
 
-- Results on a numbered build are from the TV with sound. Only fire, Space and Return are pressed, so in some games the player stands still; moving about
-  can ask for more. The original figures of 21 December were played by a person.
+- Results on a numbered build are from the TV with sound. In most of them only fire, Space and Return are pressed, so in some games the player stands
+  still; moving about can ask for more. The original figures of 21 December, and those of build 76, were played by a person, and those of
+  build 77 with a controller worked by a script.
 - "Starting up" is a first figure from 20 to 32 seconds after the game's start, and not from play.
 - Where there is no build number it was a development build, and the date says which.
 - Current results for the rest, and more games, are being added now.
@@ -112,6 +113,9 @@ of titles that were 1.x with a real amiga 1200 performance.
 | 64 | 2026-12-23 | 8.6.0 | `281b53cd55759a6f` |
 | 71 | 2026-12-23 | 8.6.0 | `250f7a209ce852aa` |
 | 74 | 2026-12-23 | 8.6.0 | `a925988bd499ba29` |
+| 75 | 2026-12-24 | 8.6.0 | `d3998cc32cb9d590` |
+| 76 | 2026-12-24 | 8.6.0 | `42cb7f178e999611` |
+| 77 | 2026-12-24 | 8.6.0 | `f37332e00a9a2214` |
 
 All are version 0.8-dev, with the processor at 1320 MHz. The lists were made with development builds that had no number, so they give the date.
 
