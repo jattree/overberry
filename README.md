@@ -122,7 +122,7 @@ You can put the stock firmware back at any time from the backup of your unit. We
 - Reshoot Proxima 3 does not reach full speed yet.
 
 Everything we are working on, with progress, is in the [list of issues](https://github.com/jattree/overberry/issues).
-**[What runs on OverBerry](COMPATIBILITY.md):** more than 8,000 WHDLoad packages and floppy titles tried, and more than 130 timed on a real A1200, with the progress we are making.
+**[What runs on OverBerry](COMPATIBILITY.md):** more than 10,000 WHDLoad packages, floppy titles, CD32 discs and demos tried, and more than 130 timed on a real A1200, with the progress we are making.
 
 ## For the technically minded
 
