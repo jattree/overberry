@@ -1,6 +1,6 @@
 # WHDLoad packages
 
-3,947 of 4,007 start. Tried on a computer with OverBerry's emulator, 90 seconds each. The date is that of the development build it was tried on. Use your
+3,948 of 4,007 start. Tried on a computer with OverBerry's emulator, 90 seconds each. The date is that of the development build it was tried on. Use your
 browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 
 ## 0-9
@@ -433,7 +433,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | BlackTiger\_v1.2\_1221 | Starts | 2026-12-23 |
 | BlackViper\_v1.1 | Starts | 2026-12-23 |
 | BlackViper\_v1.1\_AGA | Starts | 2026-12-23 |
-| BlackViper\_v1.1\_CD32 | Starts | 2026-12-23 |
+| BlackViper\_v1.1\_CD32 | **Crashes** | 2026-12-23 |
 | Blade\_v1.0\_1801 | Starts | 2026-12-23 |
 | Blade\_v1.0\_AGA\_1801 | Starts | 2026-12-23 |
 | BladesOfSteel\_v1.01 | Starts | 2026-12-23 |
@@ -626,7 +626,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | CastleMaster&TheCrypt\_v2.0\_0612 | Starts | 2026-12-23 |
 | CastleMaster2\_v2.0b\_0612 | Starts | 2026-12-23 |
 | CastleMaster\_v2.0\_0447 | Starts | 2026-12-23 |
-| CastleOfDrBrain\_v1.1\_De\_0304 | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| CastleOfDrBrain\_v1.1\_De\_0304 | Starts | 2026-12-23 |
 | CastleOfDrBrain\_v1.1\_De\_MT32\_0304 | Starts | 2026-12-23 |
 | CastleOfDrBrain\_v1.1\_NTSC\_1287 | Starts | 2026-12-23 |
 | CastleOfDrBrain\_v1.1\_NTSC\_MT32\_1287 | Starts | 2026-12-23 |
@@ -2311,7 +2311,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | MegaMotion\_v0.1 | Starts | 2026-12-23 |
 | MegaPhoenix\_v1.2 | Starts | 2026-12-23 |
 | MegaTwins\_v1.4.1 | Starts | 2026-12-23 |
-| MegaTyphoon\_v1.5 | **Black screen** | 2026-12-23 |
+| MegaTyphoon\_v1.5 | Starts | 2026-12-23 |
 | Menace\_v1.3\_0823 | Starts | 2026-12-23 |
 | MentalImage1\_v1.0 | Starts | 2026-12-23 |
 | MentalImage2\_v1.2.1 | Starts | 2026-12-23 |
