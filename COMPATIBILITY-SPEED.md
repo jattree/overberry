@@ -1,6 +1,6 @@
 # Start-up speeds on a real THE A1200
 
-90 WHDLoad games from a USB stick, timed from 20 to 32 seconds after their start, on the development build of 2026-12-20. 72 ran at full speed (100%, the
+82 WHDLoad games from a USB stick, timed from 20 to 32 seconds after their start, on the development build of 2026-12-20. 72 ran at full speed (100%, the
 speed of a real Amiga). Most were chosen because they ask for a faster processor than the usual A1200's. OverBerry has become faster since.
 [Back to the summary](COMPATIBILITY.md)
 
@@ -15,7 +15,6 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 | Package | Speed | Build of |
 |---|---|---|
 | AlienBreed3D\_v1.3\_NoMusic\_CD32 | 51% | 2026-12-20 |
-| AlienBreed3DDemoLatestDemo\_v1.0\_AGA | 51% | 2026-12-20 |
 | AlienBreed3DDemoPlayableDemo\_v1.0\_AGA | 52% | 2026-12-20 |
 | AlienBreed3DDemoRollingDemo\_v1.0\_AGA | 100% | 2026-12-20 |
 | AllTerrainRacing\_v1.6 | 100% | 2026-12-20 |
@@ -34,7 +33,6 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 | BlackViper\_v1.1\_AGA | 100% | 2026-12-20 |
 | Blobz\_v1.0\_AGA | 97% | 2026-12-20 |
 | BloodNet\_v2.1\_AGA\_1667 | 100% | 2026-12-20 |
-| BreathlessDemo\_v1.1\_AGA | 87% | 2026-12-20 |
 
 ## C
 
@@ -69,6 +67,7 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 | Fears\_v4.0.2\_CD32 | 42% | 2026-12-20 |
 | FIFAInternationalSoccer\_v1.0\_0501 | 100% | 2026-12-20 |
 | FormulaOneGrandPrix\_v1.0\_4Disk\_0325 | 100% | 2026-12-20 |
+| Frontier\_v1.3\_CD32 | 100% | 2026-12-20 |
 | Frontier\_v1.3\_Fr\_2745 | 100% | 2026-12-20 |
 
 ## G
@@ -77,8 +76,8 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 |---|---|---|
 | GhostsNGoblins\_v1.4 | 100% | 2026-12-20 |
 | Gloom\_v1.4\_CD32 | 72% | 2026-12-20 |
-| GloomDemo\_v1.1\_AGA | 80% | 2026-12-20 |
 | GoldenAxe\_v1.7\_0017 | 100% | 2026-12-20 |
+| Gunship2000\_v3.1\_0808 | 100% | 2026-12-20 |
 | Gunship2000\_v3.1\_AGA\_0371 | 100% | 2026-12-20 |
 | Gunship2000\_v3.1\_CD32 | 100% | 2026-12-20 |
 
@@ -97,8 +96,6 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 |---|---|---|
 | Ishar2\_v1.4\_AGA\_0787 | 100% | 2026-12-20 |
 | Ishar3\_v1.5\_AGA\_2245 | 100% | 2026-12-20 |
-| ItCameFromTheDesert2\_v2.2\_It | 100% | 2026-12-20 |
-| ItCameFromTheDesert\_v2.2\_It | 100% | 2026-12-20 |
 
 ## L
 
@@ -144,7 +141,6 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 | RatTrap\_v1.0 | 100% | 2026-12-20 |
 | RedBaron\_v2.1\_De\_2068 | 100% | 2026-12-20 |
 | RedZone\_v3.1\_NTSC | 100% | 2026-12-20 |
-| RescueOnFractalus\_v1.3 | 100% | 2026-12-20 |
 | Roadkill\_v2.2-B\_CD32 | 100% | 2026-12-20 |
 
 ## S
@@ -156,9 +152,6 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 | SpaceHarrier\_v1.3\_1600 | 89% | 2026-12-20 |
 | StarCrusader\_v1.0\_AGA\_2349 | 100% | 2026-12-20 |
 | StarTrek25thAnniversary\_v1.0\_AGA\_Fr\_1752 | 100% | 2026-12-20 |
-| StreetRacer\_v2.0\_AGA\_CD | 92% | 2026-12-20 |
-| StuntCarRacerUnleashed\_v1.1\_0222 | 100% | 2026-12-20 |
-| StuntTrackRacerUnleashed\_v1.1\_NTSC\_0222 | 100% | 2026-12-20 |
 | SuperStreetFighter2Turbo\_v1.1\_AGA\_0735 | 100% | 2026-12-20 |
 
 ## T
@@ -167,6 +160,7 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 |---|---|---|
 | TFX\_v2.1\_AGA | 100% | 2026-12-20 |
 | ThemePark\_v3.0\_AGA\_0153 | 100% | 2026-12-20 |
+| ThemePark\_v3.0\_CD32 | 100% | 2026-12-20 |
 | ThemePark\_v3.1\_0090 | 100% | 2026-12-20 |
 | Tornado\_v2.0\_AGA | 100% | 2026-12-20 |
 | Turrican3Demo\_v1.0 | 100% | 2026-12-20 |
@@ -175,10 +169,10 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 
 | Package | Speed | Build of |
 |---|---|---|
+| UFOEnemyUnknown\_v1.1\_1677 | 100% | 2026-12-20 |
 | UFOEnemyUnknown\_v1.2\_AGA\_0157 | 100% | 2026-12-20 |
 | UFOEnemyUnknown\_v1.2\_CD32 | 100% | 2026-12-20 |
 | Ultima4\_v1.1\_NTSC\_1390 | 100% | 2026-12-20 |
-| UltimateXTremeRacing\_v1.1\_AGA\_CD | 68% | 2026-12-20 |
 
 ## V
 
@@ -191,15 +185,8 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 
 | Package | Speed | Build of |
 |---|---|---|
-| WheelsOnFire\_v1.0\_AGA | 76% | 2026-12-20 |
+| WingCommander\_v1.0\_CD32 | 100% | 2026-12-20 |
 | WingCommander\_v1.0\_De\_0824 | 94% | 2026-12-20 |
-
-## X
-
-| Package | Speed | Build of |
-|---|---|---|
-| XTremeRacing&DataDisks\_v1.1\_AGA\_0164&1807 | 69% | 2026-12-20 |
-| XTremeRacing\_v1.1\_AGA\_0164 | 68% | 2026-12-20 |
 
 ## Y
 
