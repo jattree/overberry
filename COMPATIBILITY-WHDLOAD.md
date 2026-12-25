@@ -1,6 +1,6 @@
 # WHDLoad packages
 
-3,986 of 4,007 start. Tried on a computer with OverBerry's emulator, 90 seconds each. The date is that of the development build it was tried on. Use your
+3,989 of 4,007 start. Tried on a computer with OverBerry's emulator, 90 seconds each. The date is that of the development build it was tried on. Use your
 browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 
 ## 0-9
@@ -47,7 +47,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | A10TankKillerExtraMissions\_v2.0\_1396 | Starts | 2026-12-23 |
 | A320Airbus\_v1.3 | Starts | 2026-12-24 |
 | A320AirbusEditionEuropa\_v1.3 | Starts | 2026-12-24 |
-| A320AirbusEditionUSA\_v1.1 | **Stops at the AmigaDOS prompt** | 2026-12-24 |
+| A320AirbusEditionUSA\_v1.1 | Starts | 2026-12-24 |
 | A320AirbusVol2\_v1.1\_1592 | Starts | 2026-12-24 |
 | Aaargh!\_v0.1\_Arcadia | Starts | 2026-12-23 |
 | Aaargh!\_v1.0a\_0511 | Starts | 2026-12-23 |
@@ -3404,7 +3404,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | StoriaAncestrale\_v1.0 | Starts | 2026-12-24 |
 | StoriaInfinita2\_v1.4\_It | Starts | 2026-12-23 |
 | Stormball\_v1.2\_0404 | Starts | 2026-12-23 |
-| Stormlord\_v1.2\_0874 | **Stops at the AmigaDOS prompt** | 2026-12-24 |
+| Stormlord\_v1.2\_0874 | Starts | 2026-12-24 |
 | Stormlord\_v1.2\_NTSC | Starts | 2026-12-23 |
 | Stormlord\_v1.2\_Prerelease | Starts | 2026-12-23 |
 | StormMaster\_v1.7\_0620 | Starts | 2026-12-23 |
@@ -4000,7 +4000,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | WingCommander\_v1.0\_CD32 | Starts | 2026-12-23 |
 | WingCommander\_v1.0\_De\_0824 | Starts | 2026-12-23 |
 | Wings\_v1.0\_0410 | Starts | 2026-12-23 |
-| WingsOfDeath\_v1.03\_3022 | **Stops at the AmigaDOS prompt** | 2026-12-24 |
+| WingsOfDeath\_v1.03\_3022 | Starts | 2026-12-24 |
 | WingsOfFury\_v1.2a\_0599 | Starts | 2026-12-24 |
 | WingsOfFury\_v1.2a\_Fast\_0599 | Starts | 2026-12-24 |
 | WinnieThePooh\_v1.0 | Starts | 2026-12-23 |

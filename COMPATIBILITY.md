@@ -2,7 +2,7 @@
 
 | | Tried | Start | List |
 |---|---|---|---|
-| **WHDLoad packages** | 4,007 | **3,986 (99.5%)** | [Every package](COMPATIBILITY-WHDLOAD.md) |
+| **WHDLoad packages** | 4,007 | **3,989 (99.6%)** | [Every package](COMPATIBILITY-WHDLOAD.md) |
 | **Floppy titles** | 4,354 | **4,146 (95.2%)** | [Every title](COMPATIBILITY-FLOPPIES.md) |
 | **CD32 discs** | 208 | **204 (98.1%)** | [Every one](COMPATIBILITY-CD32.md) |
 | **Demos** | 2,026 | **1,878 (92.7%)** | [Every one](COMPATIBILITY-DEMOS.md) |
