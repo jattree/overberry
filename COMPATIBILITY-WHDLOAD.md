@@ -1,6 +1,6 @@
 # WHDLoad packages
 
-3,950 of 4,007 start. Tried on a computer with OverBerry's emulator, 90 seconds each. The date is that of the development build it was tried on. Use your
+3,986 of 4,007 start. Tried on a computer with OverBerry's emulator, 90 seconds each. The date is that of the development build it was tried on. Use your
 browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 
 ## 0-9
@@ -105,7 +105,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | AlfabetSmierci\_v1.0a\_AGA\_Pl | Starts | 2026-12-23 |
 | AlfredChicken\_v1.01\_AGA\_0623 | Starts | 2026-12-23 |
 | AlfredChicken\_v1.01\_CD32 | Starts | 2026-12-23 |
-| AlfredChicken\_v1.0\_0422 | **Black screen** | 2026-12-23 |
+| AlfredChicken\_v1.0\_0422 | **Black screen** | 2026-12-24 |
 | Alianator\_v1.0\_1905 | Starts | 2026-12-23 |
 | Alien3\_v2.1\_0261 | Starts | 2026-12-23 |
 | AlienBash2\_v1.2 | Starts | 2026-12-23 |
@@ -140,7 +140,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | AllTerrainRacing\_v1.6 | Starts | 2026-12-23 |
 | AllTerrainRacing\_v1.6\_CD32 | Starts | 2026-12-23 |
 | AllTerrainRacingXmasDemo\_v1.2 | Starts | 2026-12-23 |
-| AloneInTheDark\_v0.93\_AGA | **Black screen** | 2026-12-23 |
+| AloneInTheDark\_v0.93\_AGA | Starts | 2026-12-24 |
 | Alpha1\_v1.0\_1921 | Starts | 2026-12-23 |
 | AlphaWaves\_v1.0\_0626 | Starts | 2026-12-23 |
 | AlteredBeast\_v2.2\_0819 | Starts | 2026-12-23 |
@@ -227,7 +227,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | ArtificialDreams\_v1.1\_0493 | Starts | 2026-12-24 |
 | ArtOfChess\_v1.2\_1008 | Starts | 2026-12-24 |
 | Artura\_v1.1\_1086 | Starts | 2026-12-23 |
-| AshesOfEmpire\_v1.0 | **Black screen** | 2026-12-23 |
+| AshesOfEmpire\_v1.0 | Starts | 2026-12-24 |
 | AshesOfEmpire\_v1.0\_De\_0794 | Starts | 2026-12-23 |
 | Assassin\_v1.2c\_1214 | Starts | 2026-12-23 |
 | AssassinSpecialEdition\_v3.0b\_0766 | Starts | 2026-12-23 |
@@ -272,7 +272,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | AventuraEspacial\_v1.0\_Es | Starts | 2026-12-23 |
 | AventuraOriginal\_v1.0\_Es | Starts | 2026-12-23 |
 | AventuresDeMoktar\_v2.3\_Fr\_1636 | Starts | 2026-12-24 |
-| Awesome\_v2.5\_0431 | **Black screen** | 2026-12-23 |
+| Awesome\_v2.5\_0431 | Starts | 2026-12-24 |
 | AwesomeDemo\_v1.0\_1450 | Starts | 2026-12-23 |
 | AxelsMagicHammer\_v1.1\_0432 | Starts | 2026-12-23 |
 | AxeOfRage\_v1.2\_NTSC\_2018 | Starts | 2026-12-23 |
@@ -386,7 +386,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | BeneathASteelSky\_v2.1\_Fr\_2340 | Starts | 2026-12-24 |
 | BeneathASteelSky\_v2.1\_It | Starts | 2026-12-24 |
 | BeneathASteelSky\_v2.1\_Se | Starts | 2026-12-24 |
-| BeneathASteelSky\_v2.2\_CD32 | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| BeneathASteelSky\_v2.2\_CD32 | Starts | 2026-12-24 |
 | BeneathASteelSky\_v2.2\_CD32\_NoVoice | Starts | 2026-12-23 |
 | Benefactor\_v1.2\_0636 | Starts | 2026-12-23 |
 | Benefactor\_v1.2a\_CD32 | Starts | 2026-12-24 |
@@ -404,7 +404,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | BigBusiness\_v1.01\_2816 | Starts | 2026-12-23 |
 | BigNoseTheCaveman\_v1.0 | Starts | 2026-12-23 |
 | BigRun\_v1.1\_0301 | Starts | 2026-12-23 |
-| Biing\_v1.2\_AGA\_De\_0442 | **Black screen** | 2026-12-23 |
+| Biing\_v1.2\_AGA\_De\_0442 | Starts | 2026-12-24 |
 | Bill&TedsExcellentAdventure\_v1.2\_NTSC | Starts | 2026-12-23 |
 | Billiards2Simulator\_v1.0\_1865 | Starts | 2026-12-24 |
 | BilliardsSimulator\_v1.0\_1806 | Starts | 2026-12-24 |
@@ -546,7 +546,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | BuggyBoy\_v1.3\_0465 | Starts | 2026-12-23 |
 | Builderland\_v1.1\_1923 | Starts | 2026-12-24 |
 | BumpNBurn\_v1.2\_2920 | Starts | 2026-12-23 |
-| BumpNBurn\_v1.2\_CD32 | **Black screen** | 2026-12-24 |
+| BumpNBurn\_v1.2\_CD32 | Starts | 2026-12-24 |
 | BumpysArcadeFantasy\_v1.0\_1604 | Starts | 2026-12-23 |
 | BundesligaManagerHattrick\_v1.0\_AGA\_De | Starts | 2026-12-24 |
 | BundesligaManagerProfessional\_v1.02\_De | Starts | 2026-12-23 |
@@ -555,7 +555,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | BurgerMan\_v1.0 | Starts | 2026-12-23 |
 | BurningRubber\_v1.5a | Starts | 2026-12-23 |
 | BurningRubber\_v1.5a\_Enhanced\_2181 | Starts | 2026-12-23 |
-| Burnout\_v1.0\_AGA | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| Burnout\_v1.0\_AGA | Starts | 2026-12-24 |
 | Burntime\_v1.2\_2266 | Starts | 2026-12-23 |
 | Burntime\_v1.2\_AGA\_2213 | Starts | 2026-12-23 |
 | Burntime\_v1.2\_AGA\_De\_2348 | Starts | 2026-12-23 |
@@ -704,7 +704,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | ChronoQuest\_v1.5\_De\_0792 | Starts | 2026-12-24 |
 | ChubbyGristle\_v1.2 | Starts | 2026-12-23 |
 | ChuckieEgg2\_v1.1 | Starts | 2026-12-23 |
-| ChuckieEgg\_v1.1 | **Black screen** | 2026-12-23 |
+| ChuckieEgg\_v1.1 | Starts | 2026-12-24 |
 | ChuckRock2\_v3.1\_0282 | Starts | 2026-12-23 |
 | ChuckRock2\_v3.1\_CD32 | Starts | 2026-12-23 |
 | ChuckRock\_v1.2\_0767 | Starts | 2026-12-23 |
@@ -749,7 +749,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | ColonelsBequest\_v2.2\_0796 | Starts | 2026-12-23 |
 | Colonization\_v1.1\_0452 | Starts | 2026-12-24 |
 | Colonization\_v1.1\_AGA\_0452 | Starts | 2026-12-24 |
-| Colony\_v1.0\_0673 | **Black screen** | 2026-12-23 |
+| Colony\_v1.0\_0673 | **Black screen** | 2026-12-24 |
 | Colorado\_v1.5\_1743 | Starts | 2026-12-24 |
 | Colorado\_v1.5\_Es | Starts | 2026-12-24 |
 | Colorado\_v1.5\_Fr | Starts | 2026-12-24 |
@@ -825,8 +825,8 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | CruiseForACorpse\_v2.4\_It\_Unofficial | Starts | 2026-12-24 |
 | CruiseForACorpse\_v2.4\_NTSC | Starts | 2026-12-24 |
 | CruncherFactory\_v1.1 | Starts | 2026-12-23 |
-| CrystalDragon\_v1.3\_1830 | **Stops at the AmigaDOS prompt** | 2026-12-23 |
-| CrystalDragon\_v1.3\_De | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| CrystalDragon\_v1.3\_1830 | Starts | 2026-12-24 |
+| CrystalDragon\_v1.3\_De | Starts | 2026-12-24 |
 | CrystalHammer\_v1.2\_V1 | Starts | 2026-12-23 |
 | CrystalHammer\_v1.2\_V2 | Starts | 2026-12-23 |
 | CrystalKingdomDizzy\_v2.0a\_0109 | Starts | 2026-12-23 |
@@ -852,7 +852,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | CyberCop\_v1.0 | Starts | 2026-12-23 |
 | CyberEmpires\_v1.1\_NTSC | Starts | 2026-12-23 |
 | CyberGames\_v1.0 | Starts | 2026-12-23 |
-| Cybernetix\_v1.0 | **Black screen** | 2026-12-23 |
+| Cybernetix\_v1.0 | Starts | 2026-12-24 |
 | Cybernoid2\_v1.3\_0003 | Starts | 2026-12-23 |
 | Cybernoid\_v1.3\_1088 | Starts | 2026-12-23 |
 | Cybernoid\_v1.3\_OldTileSet | Starts | 2026-12-23 |
@@ -1002,9 +1002,9 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | DinoWars\_v1.1\_De | Starts | 2026-12-23 |
 | DiosaDeCozumel\_v1.0\_Es | Starts | 2026-12-23 |
 | Disc\_v2.0\_1503 | Starts | 2026-12-23 |
-| Discovery&DataDisks\_v1.0\_MicroIllusions | **Asks for a disk** | 2026-12-23 |
+| Discovery&DataDisks\_v1.0\_MicroIllusions | Starts | 2026-12-24 |
 | Discovery\_v1.0\_2175 | Starts | 2026-12-23 |
-| Discovery\_v1.0\_MicroIllusions | **Asks for a disk** | 2026-12-23 |
+| Discovery\_v1.0\_MicroIllusions | Starts | 2026-12-24 |
 | DisposableHero\_v1.7\_1367 | Starts | 2026-12-23 |
 | DisposableHero\_v1.7\_CD32 | Starts | 2026-12-24 |
 | DisposableHero\_v1.7\_Fast\_1367 | Starts | 2026-12-23 |
@@ -1039,7 +1039,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | DownAtTheTrolls\_v1.2\_3009 | Starts | 2026-12-24 |
 | DownhillChallenge\_v1.2\_NTSC | Starts | 2026-12-23 |
 | DrachenVonLaas\_v1.01\_De | Starts | 2026-12-23 |
-| DragonBreed\_v1.2\_0441 | **Black screen** | 2026-12-23 |
+| DragonBreed\_v1.2\_0441 | Starts | 2026-12-24 |
 | DragonFighter\_v1.2\_1023 | Starts | 2026-12-24 |
 | Dragonflight\_v1.5\_2098 | Starts | 2026-12-23 |
 | Dragonflight\_v1.5\_De\_0058 | Starts | 2026-12-23 |
@@ -1080,7 +1080,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | Drakkhen\_v1.4\_NTSC\_Files\_1843 | Starts | 2026-12-24 |
 | Drakkhen\_v1.4\_NTSC\_Image\_1843 | Starts | 2026-12-24 |
 | DrCubesMagicLands\_v1.1 | Starts | 2026-12-24 |
-| DrDoomsRevenge\_v1.1\_1Disk\_2501 | **Black screen** | 2026-12-23 |
+| DrDoomsRevenge\_v1.1\_1Disk\_2501 | Starts | 2026-12-24 |
 | DrDoomsRevenge\_v1.1\_NTSC\_2Disk\_1496 | Starts | 2026-12-23 |
 | DreamWeb\_v1.1\_1660 | Starts | 2026-12-23 |
 | DreamWeb\_v1.1\_AGA\_1815 | Starts | 2026-12-23 |
@@ -1095,7 +1095,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | DuckTales\_v1.1\_0299 | Starts | 2026-12-23 |
 | Dugger\_v1.0\_0322 | Starts | 2026-12-23 |
 | Dune2\_v1.1\_1548 | Starts | 2026-12-23 |
-| Dune2\_v1.1\_It | **Black screen** | 2026-12-23 |
+| Dune2\_v1.1\_It | Starts | 2026-12-24 |
 | Dune2\_v1.1\_NTSC | Starts | 2026-12-23 |
 | Dune\_v3.1\_1156 | Starts | 2026-12-24 |
 | Dune\_v3.1\_De\_0459 | Starts | 2026-12-24 |
@@ -1183,7 +1183,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | EmeraldMine2\_v1.0\_1520 | Starts | 2026-12-24 |
 | EmeraldMine3\_v1.2\_2707 | Starts | 2026-12-24 |
 | EmeraldMine\_v1.2\_1525 | Starts | 2026-12-24 |
-| EmeraldMines\_v2.0\_CD | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| EmeraldMines\_v2.0\_CD | **Stops at the AmigaDOS prompt** | 2026-12-24 |
 | EmeticSkimmer\_v1.0a | Starts | 2026-12-24 |
 | EmlynHughesInternationalSoccer\_v1.1\_1077 | Starts | 2026-12-23 |
 | Emmanuelle\_v1.2 | Starts | 2026-12-24 |
@@ -1387,7 +1387,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | FlightSimulator2&SceneryDisk14\_v1.2\_0329 | Starts | 2026-12-24 |
 | FlightSimulator2\_v1.2\_0329 | Starts | 2026-12-24 |
 | FlimbosQuest\_v2.3\_0121 | Starts | 2026-12-23 |
-| Flink\_v2.5\_CD32 | **Asks for a newer WHDLoad** | 2026-12-23 |
+| Flink\_v2.5\_CD32 | **Asks for a newer WHDLoad** | 2026-12-24 |
 | Flintstones\_v1.0\_0503 | Starts | 2026-12-23 |
 | FlipFlop\_v1.0 | Starts | 2026-12-23 |
 | Flipit&Magnose\_v1.0\_0827 | Starts | 2026-12-23 |
@@ -1416,7 +1416,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | FormulaOneGrandPrix\_v1.0\_3Disk | Starts | 2026-12-23 |
 | FormulaOneGrandPrix\_v1.0\_4Disk\_0325 | Starts | 2026-12-23 |
 | FortressUnderground\_v1.0 | Starts | 2026-12-24 |
-| FoundationsWaste\_v1.2 | **Black screen** | 2026-12-23 |
+| FoundationsWaste\_v1.2 | Starts | 2026-12-24 |
 | FourCrystalsOfTrazere\_v1.2\_NTSC | Starts | 2026-12-23 |
 | FractionAction\_v1.01 | Starts | 2026-12-23 |
 | FrancoBaresiWorldCup\_v1.2\_It\_2366 | Starts | 2026-12-23 |
@@ -1503,8 +1503,8 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | GeminiWing\_v1.1\_0486 | Starts | 2026-12-24 |
 | GemStoneLegend\_v1.1 | Starts | 2026-12-23 |
 | GemX\_v1.6\_1181 | Starts | 2026-12-23 |
-| Genesia\_v1.4\_1808 | **Asks for a disk** | 2026-12-23 |
-| Genesia\_v1.4\_Fr | **Black screen** | 2026-12-23 |
+| Genesia\_v1.4\_1808 | **Asks for a disk** | 2026-12-24 |
+| Genesia\_v1.4\_Fr | **Black screen** | 2026-12-24 |
 | GermCrazy\_v1.0\_De\_0507 | Starts | 2026-12-24 |
 | Gettysburg\_v1.01\_1937 | Starts | 2026-12-23 |
 | GhostBattle\_v1.5 | Starts | 2026-12-23 |
@@ -1647,10 +1647,10 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | Heimdall2\_v1.6\_1165 | Starts | 2026-12-23 |
 | Heimdall2\_v1.6\_AGA\_1166 | Starts | 2026-12-23 |
 | Heimdall2\_v1.6\_CD32 | Starts | 2026-12-23 |
-| Heimdall\_v2.3\_0234 | **Black screen** | 2026-12-23 |
-| Heimdall\_v2.3\_De | **Black screen** | 2026-12-23 |
-| Heimdall\_v2.3\_Es | **Black screen** | 2026-12-23 |
-| Heimdall\_v2.3\_Fr | **Black screen** | 2026-12-23 |
+| Heimdall\_v2.3\_0234 | Starts | 2026-12-24 |
+| Heimdall\_v2.3\_De | Starts | 2026-12-24 |
+| Heimdall\_v2.3\_Es | Starts | 2026-12-24 |
+| Heimdall\_v2.3\_Fr | Starts | 2026-12-24 |
 | Hellbent\_v1.0\_1119 | Starts | 2026-12-23 |
 | HellfireAttack\_v1.0 | Starts | 2026-12-23 |
 | Hellowoon\_v1.0\_De | Starts | 2026-12-23 |
@@ -1773,7 +1773,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | IndianMission\_v1.0\_Fr | Starts | 2026-12-24 |
 | Indigo\_v1.1\_Files | Starts | 2026-12-23 |
 | Indigo\_v1.1\_Image | Starts | 2026-12-23 |
-| IndoorSports\_v1.1 | **Black screen** | 2026-12-23 |
+| IndoorSports\_v1.1 | Starts | 2026-12-24 |
 | IndyHeat\_v1.21\_2436 | Starts | 2026-12-23 |
 | InertiaDrive\_v1.1 | Starts | 2026-12-24 |
 | InertiaDrive\_v1.1\_MegaPak | Starts | 2026-12-24 |
@@ -1796,7 +1796,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | InternationalSoccer\_v1.0\_2429 | Starts | 2026-12-23 |
 | InternationalSoccerChallenge\_v1.0\_0866 | Starts | 2026-12-24 |
 | InternationalSportsChallenge\_v1.02\_2815 | Starts | 2026-12-23 |
-| InternationalTennis\_v1.0 | **Black screen** | 2026-12-23 |
+| InternationalTennis\_v1.0 | Starts | 2026-12-24 |
 | InternationalTruckRacing\_v1.2 | Starts | 2026-12-23 |
 | Interphase\_v1.9\_0067 | Starts | 2026-12-23 |
 | Interphase\_v1.9\_AmigaFormat | Starts | 2026-12-23 |
@@ -2126,7 +2126,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | LethalWeapon\_v2.1\_0814 | Starts | 2026-12-23 |
 | LethalXcess\_v1.3\_0814 | Starts | 2026-12-23 |
 | LethalZone\_v1.2\_2321 | Starts | 2026-12-23 |
-| Lettrix\_v1.0\_De | **Black screen** | 2026-12-23 |
+| Lettrix\_v1.0\_De | **Black screen** | 2026-12-24 |
 | Leviathan\_v1.0 | Starts | 2026-12-23 |
 | LicenceToKill\_v1.2\_0772 | Starts | 2026-12-23 |
 | Life&Death\_v1.2\_1126 | Starts | 2026-12-23 |
@@ -2634,7 +2634,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | Pawn\_v1.0\_0709 | Starts | 2026-12-23 |
 | Pegasus\_v1.1\_1645 | Starts | 2026-12-23 |
 | PenthouseHotNumbers\_v1.0 | Starts | 2026-12-23 |
-| PenthouseHotNumbersDeluxe\_v1.0\_AGA\_De | **Black screen** | 2026-12-23 |
+| PenthouseHotNumbersDeluxe\_v1.0\_AGA\_De | **Black screen** | 2026-12-24 |
 | PenthouseHotNumbersDeluxe\_v1.0\_De\_2900 | Starts | 2026-12-23 |
 | Perihelion\_v1.4\_0799 | Starts | 2026-12-23 |
 | PersianGulfInferno\_v1.0 | Starts | 2026-12-23 |
@@ -2643,9 +2643,9 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | PeterPan\_v1.0\_De\_0078 | Starts | 2026-12-24 |
 | PeterPan\_v1.0\_Fr | Starts | 2026-12-24 |
 | PeterSchmeichelSoccer\_v1.0 | Starts | 2026-12-23 |
-| PGAEuropeanTour\_v1.1\_0550 | **Black screen** | 2026-12-23 |
+| PGAEuropeanTour\_v1.1\_0550 | Starts | 2026-12-24 |
 | PGAEuropeanTour\_v1.1\_AGA\_2435 | Starts | 2026-12-23 |
-| PGAEuropeanTour\_v1.1\_CD32 | **Black screen** | 2026-12-23 |
+| PGAEuropeanTour\_v1.1\_CD32 | Starts | 2026-12-24 |
 | PGATourGolf&TournamentCourseDisk\_v1.02\_0891&0892 | Starts | 2026-12-23 |
 | PGATourGolf\_v1.02\_0891 | Starts | 2026-12-23 |
 | Phalanx2\_v1.0\_2709 | Starts | 2026-12-24 |
@@ -2791,7 +2791,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | PrimeMover\_v1.1\_0694 | Starts | 2026-12-23 |
 | Prince\_v1.01\_1729 | Starts | 2026-12-23 |
 | PrinceDePerse\_v5.2\_Fr\_2290 | Starts | 2026-12-23 |
-| PrinceOfPersia2\_v0.92\_AGA | **Black screen** | 2026-12-23 |
+| PrinceOfPersia2\_v0.92\_AGA | Starts | 2026-12-24 |
 | PrinceOfPersia\_v5.2\_1823 | Starts | 2026-12-23 |
 | PrinceOfPersia\_v5.2\_De\_0082 | Starts | 2026-12-23 |
 | PrinceOfPersia\_v5.2\_NTSC\_1407 | Starts | 2026-12-23 |
@@ -2821,7 +2821,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | PuffysSaga\_v1.1\_1651 | Starts | 2026-12-23 |
 | Puggsy\_v2.0\_1113 | Starts | 2026-12-23 |
 | Pulsar\_v1.01\_Pl | Starts | 2026-12-23 |
-| PulsatorDemo\_v1.1\_AGA | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| PulsatorDemo\_v1.1\_AGA | **Stops at the AmigaDOS prompt** | 2026-12-24 |
 | PurpleSaturnDay\_v2.1\_0562 | Starts | 2026-12-24 |
 | PurpleSaturnDay\_v2.1\_NTSC\_0945 | Starts | 2026-12-24 |
 | PursuitToEarth\_v1.0 | Starts | 2026-12-23 |
@@ -2867,7 +2867,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 |---|---|---|
 | RaceDrivin\_v2.01 | Starts | 2026-12-23 |
 | RackneysIsland\_v1.1 | Starts | 2026-12-23 |
-| Racter\_v1.1 | **Does not start** | 2026-12-24 |
+| Racter\_v1.1 | Starts | 2026-12-24 |
 | Raffles\_v1.1\_0021 | Starts | 2026-12-24 |
 | Raffles\_v1.1\_CDTV | Starts | 2026-12-24 |
 | RageV1\_v1.1 | Starts | 2026-12-23 |
@@ -2890,7 +2890,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | RanX\_v1.4\_De | Starts | 2026-12-23 |
 | RanX\_v1.4\_Fr\_1637 | Starts | 2026-12-23 |
 | RatTrap\_v1.0 | Starts | 2026-12-23 |
-| RAYPokeri\_v0.91\_Fi | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| RAYPokeri\_v0.91\_Fi | **Stops at the AmigaDOS prompt** | 2026-12-24 |
 | RBI2Baseball\_v1.2\_2116 | Starts | 2026-12-23 |
 | Read&Rhyme\_v1.0 | Starts | 2026-12-23 |
 | RealGhostbusters\_v1.0\_0198 | Starts | 2026-12-23 |
@@ -2969,7 +2969,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | RoboCop2\_v1.2\_1220 | Starts | 2026-12-23 |
 | RoboCop2\_v1.2\_NTSC | Starts | 2026-12-23 |
 | RoboCop3\_v1.3\_0979 | Starts | 2026-12-23 |
-| RoboCop3\_v1.3\_NTSC\_0978 | **Black screen** | 2026-12-23 |
+| RoboCop3\_v1.3\_NTSC\_0978 | **Black screen** | 2026-12-24 |
 | RoboCop\_v1.3\_2066 | Starts | 2026-12-23 |
 | RoboCop\_v1.3\_NTSC | Starts | 2026-12-23 |
 | RoboSport\_v1.0\_2592 | Starts | 2026-12-23 |
@@ -3047,7 +3047,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | Scapeghost\_v1.0 | Starts | 2026-12-23 |
 | ScaryMutantSpaceAliensFromMars\_v1.0\_1549 | Starts | 2026-12-24 |
 | SchmutzigeErbe\_v1.0\_De | Starts | 2026-12-23 |
-| SchwarzeAuge\_v1.2\_De\_0806 | **Black screen** | 2026-12-23 |
+| SchwarzeAuge\_v1.2\_De\_0806 | Starts | 2026-12-24 |
 | SciFi\_v1.0\_2464 | Starts | 2026-12-24 |
 | ScoobyDoo&ScrappyDoo\_v2.01\_0062 | Starts | 2026-12-23 |
 | Scorpio\_v1.0 | Starts | 2026-12-23 |
@@ -3168,10 +3168,10 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | SimAnt\_v1.01a\_LoRes\_2221 | Starts | 2026-12-23 |
 | SimAnt\_v1.01a\_LoRes\_De\_0084 | Starts | 2026-12-23 |
 | SimAnt\_v1.01a\_LoRes\_Fr\_2665 | Starts | 2026-12-23 |
-| SimCity\_v2.1\_2193&1954&1987&1993 | **Stops at the AmigaDOS prompt** | 2026-12-24 |
+| SimCity\_v2.1\_2193&1954&1987&1993 | Starts | 2026-12-24 |
 | SimCity\_v2.1\_512KB\_0888&1954 | Starts | 2026-12-24 |
 | SimCity\_v2.1\_CDTV | **Does not start** | 2026-12-24 |
-| SimCity\_v2.1\_NTSC\_1953&1954&1987&1993 | **Stops at the AmigaDOS prompt** | 2026-12-24 |
+| SimCity\_v2.1\_NTSC\_1953&1954&1987&1993 | Starts | 2026-12-24 |
 | SimEarth\_v1.0\_HiRes\_1066 | Starts | 2026-12-23 |
 | SimEarth\_v1.0\_HiRes\_De | Starts | 2026-12-23 |
 | SimEarth\_v1.0\_HiRes\_Fr\_2645 | Starts | 2026-12-23 |
@@ -3239,7 +3239,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | Sleepwalker\_v1.2\_AGA\_ComicRelief\_1880 | Starts | 2026-12-23 |
 | Sleepwalker\_v1.2\_ComicRelief\_0291 | Starts | 2026-12-23 |
 | SlicksNSlide\_v1.0\_AGA | Starts | 2026-12-23 |
-| Sliders\_v1.1 | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| Sliders\_v1.1 | **Stops at the AmigaDOS prompt** | 2026-12-24 |
 | SlightlyMagic\_v1.0\_2174 | Starts | 2026-12-23 |
 | SlipStream\_v1.0\_1629 | Starts | 2026-12-23 |
 | SlySpySecretAgent\_v1.1\_1259 | Starts | 2026-12-23 |
@@ -3284,7 +3284,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | SpaceBattle\_v1.0\_2705 | Starts | 2026-12-24 |
 | SpaceCrusade&TheVoyageBeyond\_v3.1\_1535 | Starts | 2026-12-23 |
 | SpaceCrusade\_v3.1\_1535 | Starts | 2026-12-23 |
-| Spacecutter\_v1.0\_NTSC\_1408 | **Black screen** | 2026-12-23 |
+| Spacecutter\_v1.0\_NTSC\_1408 | Starts | 2026-12-24 |
 | SpaceGun\_v1.2\_2004 | Starts | 2026-12-23 |
 | SpaceHarrier&ReturnToFantasyZone\_v1.3 | Starts | 2026-12-23 |
 | SpaceHarrier2\_v2.1\_1121 | Starts | 2026-12-23 |
@@ -3346,7 +3346,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | SpikeInTransylvania\_v1.0 | Starts | 2026-12-23 |
 | SpindizzyWorlds\_v1.1\_1179 | Starts | 2026-12-23 |
 | Spirilon\_v1.0\_AGA | Starts | 2026-12-23 |
-| SpiritOfAdventure\_v1.2\_De\_1Disk | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| SpiritOfAdventure\_v1.2\_De\_1Disk | **Stops at the AmigaDOS prompt** | 2026-12-24 |
 | SpiritOfAdventure\_v1.2\_De\_3Disk | Starts | 2026-12-23 |
 | SpiritOfExcalibur\_v1.02\_1586 | Starts | 2026-12-23 |
 | SpiritOfExcalibur\_v1.02\_NTSC\_2852 | Starts | 2026-12-23 |
@@ -3404,7 +3404,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | StoriaAncestrale\_v1.0 | Starts | 2026-12-24 |
 | StoriaInfinita2\_v1.4\_It | Starts | 2026-12-23 |
 | Stormball\_v1.2\_0404 | Starts | 2026-12-23 |
-| Stormlord\_v1.2\_0874 | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| Stormlord\_v1.2\_0874 | **Stops at the AmigaDOS prompt** | 2026-12-24 |
 | Stormlord\_v1.2\_NTSC | Starts | 2026-12-23 |
 | Stormlord\_v1.2\_Prerelease | Starts | 2026-12-23 |
 | StormMaster\_v1.7\_0620 | Starts | 2026-12-23 |
@@ -3510,7 +3510,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | SuperSpaceInvaders\_v2.0\_0585 | Starts | 2026-12-23 |
 | SuperSpaceInvaders\_v2.0\_NTSC | Starts | 2026-12-23 |
 | SuperStardust\_v1.2\_AGA\_0175 | Starts | 2026-12-23 |
-| SuperstarIceHockey\_v1.0\_0088 | **Black screen** | 2026-12-23 |
+| SuperstarIceHockey\_v1.0\_0088 | Starts | 2026-12-24 |
 | SuperStreetFighter2\_v1.2\_0147 | Starts | 2026-12-23 |
 | SuperStreetFighter2\_v1.2\_AGA | Starts | 2026-12-23 |
 | SuperStreetFighter2DX\_v1.2\_AGA | Starts | 2026-12-23 |
@@ -3572,10 +3572,10 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | Technocop\_v1.2\_NTSC | Starts | 2026-12-23 |
 | Technology2\_v1.0 | Starts | 2026-12-23 |
 | Tecnoball\_v1.2 | Starts | 2026-12-23 |
-| TeenageMutantHeroTurtles\_v1.2\_0587 | **Black screen** | 2026-12-23 |
+| TeenageMutantHeroTurtles\_v1.2\_0587 | Starts | 2026-12-24 |
 | TeenageMutantHeroTurtlesCoinOp\_v1.1\_2301 | Starts | 2026-12-23 |
 | TeenageMutantNinjaTurtles\_v1.2\_2994 | Starts | 2026-12-24 |
-| TeenageQueen\_v1.1\_0225 | **Black screen** | 2026-12-23 |
+| TeenageQueen\_v1.1\_0225 | Starts | 2026-12-24 |
 | Teller\_v1.2\_Fr | Starts | 2026-12-23 |
 | TempleOfApshaiTrilogy\_v1.0 | Starts | 2026-12-23 |
 | TempleOfTheEnlightenedSouls\_v1.1 | Starts | 2026-12-24 |
@@ -3628,7 +3628,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | ThinkTwice\_v1.0\_1695 | Starts | 2026-12-23 |
 | ThirdCourier\_v1.0\_0593 | Starts | 2026-12-23 |
 | ThomasTheTankEngine2\_v1.2\_2204 | Starts | 2026-12-23 |
-| ThomasTheTankEngine\_v1.2\_2203 | **Black screen** | 2026-12-23 |
+| ThomasTheTankEngine\_v1.2\_2203 | **Black screen** | 2026-12-24 |
 | ThomasTheTankEnginePinball\_v1.2\_AGA\_2629 | Starts | 2026-12-23 |
 | ThomasTheTankEnginePinball\_v1.2\_CD32 | Starts | 2026-12-23 |
 | ThreeStooges\_v2.0\_0741 | Starts | 2026-12-24 |
@@ -3858,7 +3858,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | UNSquadron\_v1.2\_1606 | Starts | 2026-12-23 |
 | Untouchables\_v2.0\_2392 | Starts | 2026-12-23 |
 | UpScope\_v0.1 | Starts | 2026-12-23 |
-| UpScope\_v1.01\_Arcadia | **Black screen** | 2026-12-23 |
+| UpScope\_v1.01\_Arcadia | Starts | 2026-12-24 |
 | Uridium2\_v4.0.0\_0276 | Starts | 2026-12-23 |
 | USSJohnYoung\_v1.0 | Starts | 2026-12-23 |
 | Utopia&NewWorlds\_v1.3\_0757&2576 | Starts | 2026-12-23 |
@@ -3894,7 +3894,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | VideoKid\_v2.1\_2555 | Starts | 2026-12-23 |
 | Vigilante\_v1.1\_1188 | Starts | 2026-12-23 |
 | Vindex\_v1.0\_2806 | Starts | 2026-12-23 |
-| Vindicators\_v1.1\_0158 | **Black screen** | 2026-12-23 |
+| Vindicators\_v1.1\_0158 | Starts | 2026-12-24 |
 | Violator\_v2.1\_2658 | Starts | 2026-12-23 |
 | Virocop\_v1.0\_1836 | Starts | 2026-12-23 |
 | Virocop\_v1.6\_AGA\_1920 | Starts | 2026-12-23 |
@@ -4000,7 +4000,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | WingCommander\_v1.0\_CD32 | Starts | 2026-12-23 |
 | WingCommander\_v1.0\_De\_0824 | Starts | 2026-12-23 |
 | Wings\_v1.0\_0410 | Starts | 2026-12-23 |
-| WingsOfDeath\_v1.03\_3022 | **Stops at the AmigaDOS prompt** | 2026-12-23 |
+| WingsOfDeath\_v1.03\_3022 | **Stops at the AmigaDOS prompt** | 2026-12-24 |
 | WingsOfFury\_v1.2a\_0599 | Starts | 2026-12-24 |
 | WingsOfFury\_v1.2a\_Fast\_0599 | Starts | 2026-12-24 |
 | WinnieThePooh\_v1.0 | Starts | 2026-12-23 |
@@ -4080,7 +4080,7 @@ browser's search to find a game. [Back to the summary](COMPATIBILITY.md)
 | Xenon2\_v1.13\_1Disk\_2234 | Starts | 2026-12-23 |
 | Xenon2\_v1.13\_2Disk\_0297 | Starts | 2026-12-23 |
 | Xenon2\_v1.13\_NTSC | Starts | 2026-12-23 |
-| Xenon2\_v1.8\_CDTV | **Asks for a newer WHDLoad** | 2026-12-23 |
+| Xenon2\_v1.8\_CDTV | **Asks for a newer WHDLoad** | 2026-12-24 |
 | Xenon2Demo\_v1.0 | Starts | 2026-12-23 |
 | Xenon\_v0.2\_Arcadia | Starts | 2026-12-23 |
 | Xenon\_v1.2\_0399 | Starts | 2026-12-23 |

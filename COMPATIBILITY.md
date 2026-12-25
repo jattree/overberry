@@ -2,7 +2,7 @@
 
 | | Tried | Start | List |
 |---|---|---|---|
-| **WHDLoad packages** | 4,007 | **3,950 (98.6%)** | [Every package](COMPATIBILITY-WHDLOAD.md) |
+| **WHDLoad packages** | 4,007 | **3,986 (99.5%)** | [Every package](COMPATIBILITY-WHDLOAD.md) |
 | **Floppy titles** | 4,354 | **4,146 (95.2%)** | [Every title](COMPATIBILITY-FLOPPIES.md) |
 | **CD32 discs** | 208 | **204 (98.1%)** | [Every one](COMPATIBILITY-CD32.md) |
 | **Demos** | 2,026 | **1,878 (92.7%)** | [Every one](COMPATIBILITY-DEMOS.md) |
@@ -23,7 +23,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Alien Breed 3D | WHDLoad v1.3 AGA 0624 | 39 to 41% (21 Dec) | **99%** | 4 short gaps in 24 s | 74 | 23 Dec |
 | Bubble And Squeak | WHDLoad v2.1-B AGA 0210 | 41 to 50% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
 | Skeleton Krew | WHDLoad v3.0 AGA 0725 | 42 to 46% (21 Dec) | **100%** | Clean | 64 | 23 Dec |
-| Reshoot Proxima 3 | Saved state from THE A1200 | 42% (19 Dec) | **100% in its title, menus and levels, 45% in the wipes between them, 72% in its opening picture** | 179 short gaps in 37 s | 77 | 24 Dec |
+| Reshoot Proxima 3 | Saved state from THE A1200 | 42% (19 Dec) | **100%** | Clean | 78 | 24 Dec |
 | Gloom | WHDLoad v1.4 AGA 0124 | 43 to 44% (21 Dec) | **100%** | 3 short gaps in 24 s | 75 | 24 Dec |
 | Banshee | WHDLoad v4.0 AGA 0633 | 43 to 45% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Aladdin | WHDLoad v1.8 AGA 0420 | 45 to 47% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
@@ -34,7 +34,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Alien Breed 3D Demo Latest Demo | WHDLoad v1.0 AGA | 51% starting up (20 Dec) | **98%** | 23 short gaps in 24 s | 74 | 23 Dec |
 | Brian The Lion | WHDLoad v2.0 AGA 0843 | 56 to 63% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Second Samurai | WHDLoad v1.3a AGA 1624 | 57 to 58% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
-| Jim Power | WHDLoad v3.3 0068 | 57% (21 Dec) | **100%** | Clean | 77 | 24 Dec |
+| Jim Power | WHDLoad v3.3 0068 | 57% (21 Dec) | **100%** | Clean | 78 | 24 Dec |
 | State of the Art | Demo | 50% (21 Dec) | **93 to 100%** | Breaks up in the slow part | 64 | 23 Dec |
 | Unreal | WHDLoad v1.2 0033 | 58% (22 Dec) | **98%** | 33 short gaps in 24 s | 71 | 23 Dec |
 | James Pond 3 | WHDLoad v2.1 AGA 0688 | 63 to 65% (21 Dec) | **100%** | None in play, 50 short gaps before it | 76 | 24 Dec |
@@ -86,6 +86,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Stunt Car Racer | WHDLoad v1.4 0222 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Stunt Car Racer Unleashed | WHDLoad v1.1 0222 | 100% starting up, 20 Dec | **100%** | 1 short gap in 24 s | In play | 74 | 2026-12-23 |
 | Stunt Track Racer Unleashed | WHDLoad v1.1 NTSC 0222 | 100% starting up, 20 Dec | **99%** | 3 short gaps in 20 s | In play | 74 | 2026-12-23 |
+| Super Street Fighter 2 Turbo | WHDLoad v1.1 AGA 0735 |  | **55%** | Breaks up in the fight | In play | 78 | 2026-12-24 |
 | Superfrog | WHDLoad v1.9 0035 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Top Gear 2 | WHDLoad AGA |  | **100% (up to 120%)** |  | In play |  | 2026-12-22 |
 | Turrican 2 | WHDLoad v2.3 0029 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
@@ -97,12 +98,12 @@ of titles that were 1.x with a real amiga 1200 performance.
 
 - Results on a numbered build are from the TV with sound. In most of them only fire, Space and Return are pressed, so in some games the player stands
   still; moving about can ask for more. The original figures of 21 December, and those of build 76, were played by a person, and those of
-  build 77 with a controller worked by a script.
+  builds 77 and 78 with a controller worked by a script.
 - "Starting up" is a first figure from 20 to 32 seconds after the game's start, and not from play.
 - Where there is no build number it was a development build, and the date says which.
 - Current results for the rest, and more games, are being added now.
 
-82 more games were timed on 20 December as they start up: [Start-up speeds](COMPATIBILITY-SPEED.md).
+81 more games were timed on 20 December as they start up: [Start-up speeds](COMPATIBILITY-SPEED.md).
 
 ## Builds
 
@@ -115,7 +116,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | 74 | 2026-12-23 | 8.6.0 | `a925988bd499ba29` |
 | 75 | 2026-12-24 | 8.6.0 | `d3998cc32cb9d590` |
 | 76 | 2026-12-24 | 8.6.0 | `42cb7f178e999611` |
-| 77 | 2026-12-24 | 8.6.0 | `f37332e00a9a2214` |
+| 78 | 2026-12-24 | 8.6.0 | `70d5144f0431c941` |
 
 All are version 0.8-dev, with the processor at 1320 MHz. The lists were made with development builds that had no number, so they give the date.
 

@@ -1,6 +1,6 @@
 # Start-up speeds on a real THE A1200
 
-82 WHDLoad games from a USB stick, timed from 20 to 32 seconds after their start, on the development build of 2026-12-20. 72 ran at full speed (100%, the
+81 WHDLoad games from a USB stick, timed from 20 to 32 seconds after their start, on the development build of 2026-12-20. 71 ran at full speed (100%, the
 speed of a real Amiga). Most were chosen because they ask for a faster processor than the usual A1200's. OverBerry has become faster since.
 [Back to the summary](COMPATIBILITY.md)
 
@@ -152,7 +152,6 @@ speed of a real Amiga). Most were chosen because they ask for a faster processor
 | SpaceHarrier\_v1.3\_1600 | 89% | 2026-12-20 |
 | StarCrusader\_v1.0\_AGA\_2349 | 100% | 2026-12-20 |
 | StarTrek25thAnniversary\_v1.0\_AGA\_Fr\_1752 | 100% | 2026-12-20 |
-| SuperStreetFighter2Turbo\_v1.1\_AGA\_0735 | 100% | 2026-12-20 |
 
 ## T
 
