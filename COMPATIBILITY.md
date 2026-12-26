@@ -20,6 +20,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 
 | Title | Copy | Original | Current | Sound now | Build | Date |
 |---|---|---|---|---|---|---|
+| Risky Woods | WHDLoad v1.2 0571 | 37% (21 Dec) | **100%** | Clean | 89 | 26 Dec |
 | Alien Breed 3D | WHDLoad v1.3 AGA 0624 | 39 to 41% (21 Dec) | **100%** | Clean | 78 | 24 Dec |
 | Bubble And Squeak | WHDLoad v2.1-B AGA 0210 | 41 to 50% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
 | Skeleton Krew | WHDLoad v3.0 AGA 0725 | 42 to 46% (21 Dec) | **100%** | Clean | 64 | 23 Dec |
@@ -30,12 +31,11 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Putty Squad | WHDLoad v1.3 AGA | 46 to 47% (21 Dec) | **100%** | Clean | 64 | 23 Dec |
 | Shadow Fighter | WHDLoad v1.0 AGA 0203 | 49 to 51% (21 Dec) | **100%** | 7 to 10 short gaps in 78 s | 62 | 23 Dec |
 | Soccer Kid | WHDLoad v2.1 AGA 1150 | 50 to 59% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
-| Risky Woods | WHDLoad v1.2 0571 | 37% (21 Dec) | **86%** | 207 short gaps in 24 s | 71 | 23 Dec |
 | Alien Breed 3D Demo Latest Demo | WHDLoad v1.0 AGA | 51% starting up (20 Dec) | **98%** | 23 short gaps in 24 s | 74 | 23 Dec |
+| State of the Art | Demo | 50% (21 Dec) | **96 to 100%** | 49 short gaps in 220 s | 89 | 26 Dec |
 | Brian The Lion | WHDLoad v2.0 AGA 0843 | 56 to 63% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Second Samurai | WHDLoad v1.3a AGA 1624 | 57 to 58% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
 | Jim Power | WHDLoad v3.3 0068 | 57% (21 Dec) | **100%** | Clean | 78 | 24 Dec |
-| State of the Art | Demo | 50% (21 Dec) | **93 to 100%** | Breaks up in the slow part | 64 | 23 Dec |
 | Unreal | WHDLoad v1.2 0033 | 58% (22 Dec) | **98%** | 33 short gaps in 24 s | 71 | 23 Dec |
 | James Pond 3 | WHDLoad v2.1 AGA 0688 | 63 to 65% (21 Dec) | **100%** | None in play, 50 short gaps before it | 76 | 24 Dec |
 | Leander | WHDLoad v2.5 0496 | 64 to 66% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
@@ -45,6 +45,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | X Treme Racing&Data Disks | WHDLoad v1.1 AGA 0164&1807 | 69% starting up (20 Dec) | **100%** | 2 short gaps in 24 s | 74 | 23 Dec |
 | Breathless | WHDLoad v1.1 AGA 0178 | 65 to 67% (21 Dec) | **95%** | 71 short gaps in 24 s | 74 | 23 Dec |
 | Gloom | WHDLoad v1.4 1330 | 73% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
+| 9 Fingers | Demo | 72% (21 Dec) | **99 to 100%** | 19 short gaps in 85 s | 89 | 26 Dec |
 | Roadkill | WHDLoad v2.2-B AGA 1108 | 74 to 76% (21 Dec) | **100%** | 1 short gap in 25 s of play, 66 before it | 76 | 24 Dec |
 | Gloom Demo | WHDLoad v1.1 AGA | 80% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
 | Virocop | WHDLoad v1.6 AGA 1920 | 82 to 86% (21 Dec) | **100%** | None in play, 20 short gaps before it | 76 | 24 Dec |
@@ -52,7 +53,6 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Lion King | WHDLoad v1.0 AGA 0527 | 84 to 92% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Out Run Amiga Edition | WHDLoad v1.4 AGA | 85% starting up (20 Dec) | **100%** | Clean | 74 | 23 Dec |
 | Oscar | WHDLoad v2.5 AGA 1095 | 86 to 100% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
-| 9 Fingers | Demo | 72% (21 Dec) | **86 to 100%** | Breaks up in the slow part | 64 | 23 Dec |
 | Breathless Demo | WHDLoad v1.1 AGA | 87% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
 | Super Stardust | WHDLoad v1.2 AGA 0175 | 91 to 98% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
 | Street Racer | WHDLoad v2.0 AGA CD | 92% starting up (20 Dec) | **100%** | 2 short gaps in 24 s | 74 | 23 Dec |
@@ -74,7 +74,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Disposable Hero | WHDLoad v1.7 1367 |  | **100%** | Clean | In play | 71 | 2026-12-23 |
 | Elfmania | WHDLoad v2.0 0114 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Fuzzball | WHDLoad v1.0 1940 |  | **100%** | Clean | In play | 78 | 2026-12-24 |
-| Hardwired | Demo |  | **77 to 100%** | Breaks up in the slow part, which is also [drawn wrongly](https://github.com/jattree/overberry/issues/12) | In play | 64 | 2026-12-23 |
+| Hardwired | Demo |  | **80 to 100%** | Breaks up in the slow part | In play | 89 | 2026-12-26 |
 | International Tennis | WHDLoad v1.0 |  | **100%** | Clean | In play | 78 | 2026-12-24 |
 | It Came From The Desert | WHDLoad v2.2 0014 |  | **100%** | 3 short gaps in 24 s | In play | 74 | 2026-12-23 |
 | It Came From The Desert 2 | WHDLoad v2.2 0014&0262 |  | **100%** | 2 short gaps in 24 s | In play | 74 | 2026-12-23 |
