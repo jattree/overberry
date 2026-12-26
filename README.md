@@ -23,7 +23,7 @@ real boxes. Add box art, videos and manuals from your own collection to bring it
 **In development. There is no release to download yet.** OverBerry is installed and running on our own test unit. An installer for
 Windows, Mac and Linux is on the way.
 
-Also being built, each with a screen of its own beside the Amiga's:
+The Amiga comes first. Two more screens are being built as an optional add-on. Without it, or with only Amiga games on your stick, all you see is the Amiga:
 
 - **[OverSpec](https://github.com/jattree/overberry/issues/37)** for the ZX Spectrum and the Spectrum Next.
 - **[OverArch](https://github.com/jattree/overberry/issues/35)** for consoles, other home computers and arcade games. The first Nintendo 64 games already run at close to full speed on our test unit.
