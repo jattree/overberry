@@ -23,10 +23,10 @@ real boxes. Add box art, videos and manuals from your own collection to bring it
 **In development. There is no release to download yet.** OverBerry is installed and running on our own test unit. An installer for
 Windows, Mac and Linux is on the way.
 
-The Amiga comes first. Two more screens are being built and will come with OverBerry. Each shows up only if you put games for it on your stick, so with Amiga games alone all you see is the Amiga:
+The Amiga comes first. Two more screens come with OverBerry and run in the same build on our test unit. Each shows up only if you put games for it on your stick, so with Amiga games alone all you see is the Amiga:
 
 - **[OverSpec](https://github.com/jattree/overberry/issues/37)** for the ZX Spectrum and the Spectrum Next.
-- **[OverArch](https://github.com/jattree/overberry/issues/35)** for consoles, other home computers and arcade games. The first Nintendo 64 games already run at close to full speed on our test unit.
+- **[OverArch](https://github.com/jattree/overberry/issues/35)** for consoles, other home computers and arcade games. Most of the Nintendo 64 games we timed run at close to full speed.
 
 ## Everything it does
 
@@ -63,6 +63,7 @@ The Amiga comes first. Two more screens are being built and will come with OverB
 - **Switch off in the middle of a game** and go back into it next time.
 - **Saves stay on your USB stick,** so they go where it goes.
 - **Plug a controller in at any time.** Its shoulder buttons are the mouse buttons too, for the intros that wait for a click.
+- **Teach it any joystick.** Press left, right, up, down and fire once on the Controller Setup page, or bring your own `gamecontrollerdb.txt`, and it works that way in the shelf and in every game.
 - **A performance overlay** shows how hard the machine is working, and **Save a report** keeps the details of a game that goes wrong.
 
 ### Workbench
