@@ -23,6 +23,9 @@ real boxes. Add box art, videos and manuals from your own collection to bring it
 **In development. There is no release to download yet.** OverBerry is installed and running on our own test unit. An installer for
 Windows, Mac and Linux is on the way.
 
+Also being built: **[OverArch](https://github.com/jattree/overberry/issues/35)**, which puts consoles, home computers and arcade games on the same shelf. The first
+Nintendo 64 games already run at close to full speed on our test unit.
+
 ## Everything it does
 
 ### Your games
