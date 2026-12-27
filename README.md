@@ -25,8 +25,10 @@ Windows, Mac and Linux is on the way.
 
 The Amiga comes first. Two more screens come with OverBerry and run in the same build on our test unit. Each shows up only if you put games for it on your stick, so with Amiga games alone all you see is the Amiga:
 
-- **[OverSpec](https://github.com/jattree/overberry/issues/37)** for the ZX Spectrum and the Spectrum Next.
+- **[OverSpec](https://github.com/jattree/overberry/issues/37)** for the ZX Spectrum and the Spectrum Next. It opens on the Top 500, the best rated Spectrum games among the ones you have.
 - **[OverArch](https://github.com/jattree/overberry/issues/35)** for consoles, other home computers and arcade games. Most of the Nintendo 64 games we timed run at close to full speed.
+
+Some of those machines need ROMs of their own, which are not included. Copy yours into `overarch/roms` on the stick, under any name.
 
 ## Everything it does
 
@@ -125,7 +127,9 @@ You can put the stock firmware back at any time from the backup of your unit. We
 
 ## Known issues
 
-- Reshoot Proxima 3 plays at full speed, but its opening picture and the wipes between its screens are still slow.
+- A few of the heaviest games and demos still drop below full speed in places: the forest level of The Adventures of Flink on CD32 (94 to 97%), the menu of
+  Disposable Hero on CD32 (53%), and parts of the demos State of the Art and Hardwired.
+- Hostages needs exact timing, and its intro and menu run at about half speed.
 
 Everything we are working on, with progress, is in the [list of issues](https://github.com/jattree/overberry/issues).
 **[What runs on OverBerry](COMPATIBILITY.md):** more than 10,000 WHDLoad packages, floppy titles, CD32 discs and demos tried, and more than 130 timed on a real A1200, with the progress we are making.
