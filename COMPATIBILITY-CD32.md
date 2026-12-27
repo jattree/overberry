@@ -1,6 +1,6 @@
 # CD32 discs
 
-204 of 208 start. Each was run for at least a minute on a real THE A1200, on the build of 2026-12-23, with fire, Space, Return and the mouse button pressed. Of the 206 that gave a timing, all but Kid Chaos ran at a real Amiga's speed or faster, measured without the TV. The opening of Disposable Hero is slow as well (85%). [Back to the summary](COMPATIBILITY.md)
+204 of 208 start. Each was run for at least a minute on a real THE A1200, on the build of 2026-12-23, with fire, Space, Return and the mouse button pressed. Of the 206 that gave a timing, all but Kid Chaos ran at a real Amiga's speed or faster, measured without the TV. The opening of Disposable Hero was slow as well (85%). On build 90, on the TV, Kid Chaos (Europe) runs at full speed in its title, its menu and through its first level, and so do Disposable Hero's opening and levels. Its menu, with the turning ship, runs at 53%. [Back to the summary](COMPATIBILITY.md)
 
 ## A
 

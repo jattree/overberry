@@ -53,11 +53,12 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Lion King | WHDLoad v1.0 AGA 0527 | 84 to 92% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Out Run Amiga Edition | WHDLoad v1.4 AGA | 85% starting up (20 Dec) | **100%** | Clean | 74 | 23 Dec |
 | Oscar | WHDLoad v2.5 AGA 1095 | 86 to 100% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
+| Kid Chaos | CD32 | 86% (23 Dec) | **100%** | Clean | 90 | 26 Dec |
 | Breathless Demo | WHDLoad v1.1 AGA | 87% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
+| Flink | CD32 | 84% (22 Dec) | **94 to 100%** | 54 short gaps in 120 s | 90 | 26 Dec |
 | Super Stardust | WHDLoad v1.2 AGA 0175 | 91 to 98% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
 | Street Racer | WHDLoad v2.0 AGA CD | 92% starting up (20 Dec) | **100%** | 2 short gaps in 24 s | 74 | 23 Dec |
 | Wheels On Fire | WHDLoad v1.0 AGA | 76% starting up (20 Dec) | **83%** | 258 short gaps in 24 s | 74 | 23 Dec |
-| Flink | CD32 | 84% (22 Dec) | **91%** |  | Development | 23 Dec |
 | Lionheart | WHDLoad | 96% (22 Dec) | **100% (up to 109%)** |  | Development | 23 Dec |
 
 ## More titles timed on a real THE A1200
@@ -72,6 +73,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Breathless | WHDLoad v1.1 AGA 68060 0178 |  | **100%** | 3 short gaps in 24 s | In play | 74 | 2026-12-23 |
 | Desert Dream | Demo |  | **100% (up to 151%)** |  | Three parts of it |  | 2026-12-22 |
 | Disposable Hero | WHDLoad v1.7 1367 |  | **100%** | Clean | In play | 71 | 2026-12-23 |
+| Disposable Hero | CD32 |  | **100%, but 53% in its menu** | None in play, breaks up in the menu | In play | 90 | 2026-12-26 |
 | Elfmania | WHDLoad v2.0 0114 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Fuzzball | WHDLoad v1.0 1940 |  | **100%** | Clean | In play | 78 | 2026-12-24 |
 | Hardwired | Demo |  | **80 to 100%** | Breaks up in the slow part | In play | 89 | 2026-12-26 |
@@ -119,6 +121,8 @@ of titles that were 1.x with a real amiga 1200 performance.
 | 74 | 2026-12-23 | 8.6.0 | `a925988bd499ba29` |
 | 76 | 2026-12-24 | 8.6.0 | `42cb7f178e999611` |
 | 78 | 2026-12-24 | 8.6.0 | `70d5144f0431c941` |
+| 89 | 2026-12-26 | 8.6.0 | `8ddd11e3ef96e9d5` |
+| 90 | 2026-12-26 | 8.6.0 | `791289c882319b7e` |
 
 All are version 0.8-dev, with the processor at 1320 MHz. The lists were made with development builds that had no number, so they give the date.
 
