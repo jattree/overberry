@@ -1,6 +1,6 @@
 # CD32 discs
 
-204 of 208 start. Each was run for at least a minute on a real THE A1200, on the build of 2026-12-23, with fire, Space, Return and the mouse button pressed. Of the 206 that gave a timing, all but Kid Chaos ran at a real Amiga's speed or faster, measured without the TV. The opening of Disposable Hero was slow as well (85%). On build 90, on the TV, Kid Chaos (Europe) runs at full speed in its title, its menu and through its first level, and so do Disposable Hero's opening and levels. Its menu, with the turning ship, runs at 53%. [Back to the summary](COMPATIBILITY.md)
+208 of 208 start. Each was run for at least a minute on a real THE A1200, on the build of 2026-12-23, with fire, Space, Return and the mouse button pressed. Of the 206 that gave a timing, all but Kid Chaos ran at a real Amiga's speed or faster, measured without the TV. The opening of Disposable Hero was slow as well (85%). On build 90, on the TV, Kid Chaos (Europe) runs at full speed in its title, its menu and through its first level, and so do Disposable Hero's opening and levels. Its menu, with the turning ship, runs at 53%. Project-X (all three discs) and Total Carnage were black screens on that build. On build 0.8.92, on the TV, each plays its first level at full speed, 50 pictures a second, with no gap in the sound. [Back to the summary](COMPATIBILITY.md)
 
 ## A
 
@@ -231,9 +231,9 @@
 | Power-Games (Europe) (En,De) | Starts |
 | Premiere (Europe) | Starts |
 | Prey - An Alien Encounter (Europe) | Starts |
-| Project-X & F17 Challenge (Europe) (En,Fr,De,It,Da) | **Black screen** |
-| Project-X & F17 Challenge (Europe) (En,Fr,De,It,Da) (v2.0) | **Black screen** |
-| Project-X & Ultimate Body Blows (Europe) | **Black screen** |
+| Project-X & F17 Challenge (Europe) (En,Fr,De,It,Da) | Starts |
+| Project-X & F17 Challenge (Europe) (En,Fr,De,It,Da) (v2.0) | Starts |
+| Project-X & Ultimate Body Blows (Europe) | Starts |
 | Projekt - Lila (Germany) | Starts |
 | Projekt - Lila (Germany) (Remastered) | Starts |
 
@@ -291,7 +291,7 @@
 |---|---|
 | Theme Park (Europe) (En,Fr,De,It) | Starts |
 | Top Gear 2 (Europe) | Starts |
-| Total Carnage (Europe) | **Black screen** |
+| Total Carnage (Europe) | Starts |
 | Trivial Pursuit - The CD32 Edition (Europe) | Starts |
 | Trolls (Europe) | Starts |
 
