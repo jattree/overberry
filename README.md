@@ -45,6 +45,7 @@ Some of those machines need ROMs of their own, which are not included. Copy your
 ### The shelf
 
 - **Seven themes,** from Cinema Glass, with each game's video playing behind it, to a shelf of 3D boxes.
+- **Opens in seconds,** however large your collection: 4.5 seconds on our unit with 38,539 games. New games on the stick join it by themselves.
 - **Box art, screenshots, video clips, descriptions and magazine reviews,** where you have added them. A tool for your PC finds the real titles, years
   and covers for the games on your stick.
 - **Game guides:** the manual, cheats, maps and solution, on the TV, made from your own collection by a tool for your PC.
@@ -160,8 +161,11 @@ Used on our own THE A1200 with OverBerry:
 
 | What | Model | USB ID |
 |---|---|---|
-| Wi-Fi | TP-Link TL-WN725N (Realtek RTL8188EU). Rejoins your network at start-up | `0bda:8179` |
+| Wi-Fi 6 | UGREEN AX900 (AIC AIC8800D80). 5 GHz, 15 MB/s to THE A1200 and 14 MB/s from it. Needs its own files on the stick once, see below | `a69c:8d80` |
+| Wi-Fi 5 | "Dual Band + Bluetooth USB Adapter", BT+AC600 (Realtek RTL8821CU). 5 GHz, 19 MB/s to THE A1200 and 14 MB/s from it. Joined our network by itself when plugged in | `0bda:c820` |
+| Wi-Fi 4 | TP-Link TL-WN725N (Realtek RTL8188EU). 2.4 GHz, 5 MB/s and 3 MB/s. Rejoins your network at start-up | `0bda:8179` |
 | Bluetooth | CSR8510 A10 dongle | `0a12:0001` |
+| Bluetooth | UGREEN Bluetooth 6.0 adapter (Barrot chip). Found at once, needs no files | `33fa:0012` |
 | Controller | Xbox pad over Bluetooth. Stays paired | |
 | Joystick | USB joystick (shows up as "Microntek"). Can be plugged in during a game | |
 | Mouse | USB optical mouse | `0000:3825` |
@@ -169,10 +173,20 @@ Used on our own THE A1200 with OverBerry:
 
 Also supported:
 
-- **Wi-Fi:** dongles with Realtek RTL8188FU, 8192CU, 8192EU, 8192FU, 8723AU, 8723BU or 8710BU chips
-- **Wired network:** adapters with ASIX, Realtek RTL8152/8153 or SMSC chips
-- **Bluetooth:** Broadcom BCM20702 dongles, and Realtek RTL8761BU ones, which need two extra files on the stick
+- **Wi-Fi 6:** adapters with Realtek RTL8851BU or RTL8852BU, or MediaTek MT7921U chips
+- **Wi-Fi 5:** Realtek RTL8811AU, 8811CU, 8812AU, 8814AU, 8821AU, 8821CU, 8822BU or 8822CU, or MediaTek MT7610U or MT7612U
+- **Wi-Fi 4:** Realtek RTL8188FU, 8192CU, 8192EU, 8192FU, 8723AU, 8723BU, 8723DU or 8710BU, MediaTek MT7601U, Ralink RT2870, RT3070 or RT73, or Atheros AR9271 or AR7010
+- **Wired network:** adapters with ASIX, Realtek RTL8152/8153/8156 or SMSC chips
+- **Bluetooth:** Broadcom BCM20702, Realtek RTL8761BU and Realtek RTL8821CU, which has Wi-Fi in the same dongle
 - **Controllers:** wired Xbox, PlayStation, Nintendo and Logitech pads
+
+**UGREEN AX900:** the adapter runs a few files that we may not pass on, so you copy them to your stick once.
+
+1. Plug the adapter in and open **Settings > Devices & Connections > Network**. It says which folder the files go in: `aic8800D80` or `aic8800D80-legacy`. There are two
+   versions of the chip.
+2. Get the files from the driver's page. For `aic8800D80` they are [here](https://github.com/shenmintao/aic8800d80/tree/main/fw/aic8800D80), for
+   `aic8800D80-legacy` they are [here](https://github.com/shenmintao/aic8800d80/tree/legacy-mcu1/fw/aic8800D80).
+3. Put them in that folder in `OVERBERRY/Firmware` on your stick. The adapter starts within a few seconds.
 
 Dongles are sold with different chips under one model name. Go by the chip or the USB ID, not the name on the box.
 
