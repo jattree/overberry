@@ -149,7 +149,7 @@ Everything we are working on, with progress, is in the [list of issues](https://
 | Network | Turned off | USB Wi-Fi and USB Ethernet adapters |
 | Bluetooth controllers | Turned off | With a USB Bluetooth dongle |
 | Updates | Signed by Retro Games, no going back to an older version | Signed by us; the previous version stays on the unit and can start again if the new one fails |
-| Processor speed | Its tables go to 1488 MHz or more | 1320 MHz for now; 1488 MHz has passed first tests |
+| Processor speed | Its tables go to 1488 MHz or more | 1488 MHz. 1320 MHz, the coolest, can be chosen instead |
 | Games included | 25 | None. You can copy the 25 across from your own unit's backup |
 
 </details>

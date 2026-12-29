@@ -31,8 +31,8 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Putty Squad | WHDLoad v1.3 AGA | 46 to 47% (21 Dec) | **100%** | Clean | 64 | 23 Dec |
 | Shadow Fighter | WHDLoad v1.0 AGA 0203 | 49 to 51% (21 Dec) | **100%** | 7 to 10 short gaps in 78 s | 62 | 23 Dec |
 | Soccer Kid | WHDLoad v2.1 AGA 1150 | 50 to 59% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
+| State of the Art | Demo | 50% (21 Dec) | **100%** | Clean | 101 | 29 Dec |
 | Alien Breed 3D Demo Latest Demo | WHDLoad v1.0 AGA | 51% starting up (20 Dec) | **98%** | 23 short gaps in 24 s | 74 | 23 Dec |
-| State of the Art | Demo | 50% (21 Dec) | **96 to 100%** | 49 short gaps in 220 s | 89 | 26 Dec |
 | Brian The Lion | WHDLoad v2.0 AGA 0843 | 56 to 63% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Second Samurai | WHDLoad v1.3a AGA 1624 | 57 to 58% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
 | Jim Power | WHDLoad v3.3 0068 | 57% (21 Dec) | **100%** | Clean | 78 | 24 Dec |
@@ -45,7 +45,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | X Treme Racing&Data Disks | WHDLoad v1.1 AGA 0164&1807 | 69% starting up (20 Dec) | **100%** | 2 short gaps in 24 s | 74 | 23 Dec |
 | Breathless | WHDLoad v1.1 AGA 0178 | 65 to 67% (21 Dec) | **95%** | 71 short gaps in 24 s | 74 | 23 Dec |
 | Gloom | WHDLoad v1.4 1330 | 73% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
-| 9 Fingers | Demo | 72% (21 Dec) | **99 to 100%** | 19 short gaps in 85 s | 89 | 26 Dec |
+| 9 Fingers | Demo | 72% (21 Dec) | **99 to 100%** | 8 short gaps in 110 s | 101 | 29 Dec |
 | Roadkill | WHDLoad v2.2-B AGA 1108 | 74 to 76% (21 Dec) | **100%** | 1 short gap in 25 s of play, 66 before it | 76 | 24 Dec |
 | Gloom Demo | WHDLoad v1.1 AGA | 80% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
 | Virocop | WHDLoad v1.6 AGA 1920 | 82 to 86% (21 Dec) | **100%** | None in play, 20 short gaps before it | 76 | 24 Dec |
@@ -76,7 +76,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Disposable Hero | CD32 |  | **100%, but 53% in its menu** | None in play, breaks up in the menu | In play | 90 | 2026-12-26 |
 | Elfmania | WHDLoad v2.0 0114 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Fuzzball | WHDLoad v1.0 1940 |  | **100%** | Clean | In play | 78 | 2026-12-24 |
-| Hardwired | Demo |  | **80 to 100%** | Breaks up in the slow part | In play | 89 | 2026-12-26 |
+| Hardwired | Demo |  | **97 to 100%** | 23 short gaps in 220 s | In play | 101 | 2026-12-29 |
 | International Tennis | WHDLoad v1.0 |  | **100%** | Clean | In play | 78 | 2026-12-24 |
 | It Came From The Desert | WHDLoad v2.2 0014 |  | **100%** | 3 short gaps in 24 s | In play | 74 | 2026-12-23 |
 | It Came From The Desert 2 | WHDLoad v2.2 0014&0262 |  | **100%** | 2 short gaps in 24 s | In play | 74 | 2026-12-23 |
@@ -97,6 +97,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Turrican 2 | WHDLoad v2.3 0029 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Turrican 3 | WHDLoad v1.6 Files 2633 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Uridium 2 | WHDLoad v4.0.0 0276 |  | **100%** | 2 short gaps in 24 s | In play | 64 | 2026-12-23 |
+| Wild Copper's Megalo Demos (preview) | Demo |  | **100%** | 6 short gaps in 75 s | In play | 101 | 2026-12-29 |
 | Wolfchild | WHDLoad v1.2 0411 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Xenon 2 | WHDLoad v1.13 2Disk 0297 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Zool 2 | WHDLoad v1.0 AGA 0415 | 100%, 21 Dec | **100%** | 1 short gap in 42 s of play, 25 before it | In play | 76 | 2026-12-24 |
