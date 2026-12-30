@@ -118,7 +118,7 @@ the same frame drawn the slow way, clock by clock, and the game was played again
 
 | Game | Copy | Played | Result | Date |
 |---|---|---|---|---|
-| Apidya | Apidya\_v2.06\_Audios\_2465, Apidya\_v2.06\_Kaiko\_0764 | first level, 1,000 frames | **Fault found.** At the top of the screen the bee is cut to pieces or missing. A setting for the game cures it: the bee is whole again, as on the exact A1200. The setting comes with the first update. Beside that, one line is different in 7 frames of the one copy and 14 of the other | 2026-12-30 |
+| Apidya | Apidya\_v2.06\_Audios\_2465, Apidya\_v2.06\_Kaiko\_0764 | first level, 1,000 frames | **Fault found and put right.** At the top of the screen the bee was cut to pieces or missing. A setting for the game cures it, and the first release has it: the bee is whole, as on the exact A1200. Beside that, one line is different in 7 frames of the one copy and 14 of the other | 2026-12-30 |
 | Chuck Rock 2 | ChuckRock2\_v3.1\_CD32 | on the back of the diplodocus, 1,150 frames | Right. Every frame is the same, and the diplodocus and its colours are as on the exact A1200 | 2026-12-30 |
 | Fire and Ice | FireAndIce\_v3.4\_0502, FireAndIce\_v3.4\_CD32 | first level, 1,100 frames each | Right. Every frame is the same, and so is the map at the bottom, against the exact A1200's (in the floppy version without its blinking marker, which was at another point of its blinking) | 2026-12-30 |
 | Second Samurai | SecondSamurai\_v1.3a\_AGA\_1624 | menu and first level, 1,300 frames | Right in play, where every frame is the same. The hero's flicker when hit is the game's own, on the exact A1200 too. In the menu one line of the title is a shade off in 6 frames | 2026-12-30 |
