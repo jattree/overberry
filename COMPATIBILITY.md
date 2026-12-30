@@ -8,7 +8,7 @@
 | **Demos** | 2,026 | **1,878 (92.7%)** | [Every one](COMPATIBILITY-DEMOS.md) |
 
 We start each one in OverBerry's emulator on a computer, set up as the A1200 would be, press its buttons, and check that it gets to its picture. It is a
-test of what starts, not of whole games played to the end, and it does not check that every picture is drawn right.
+test of what starts, not of whole games played to the end, and it does not check that every picture is drawn right. For some games we did: [pictures compared](#pictures-compared-with-an-exact-a1200).
 
 About 40 of the demos that do not start are disks to install on a hard disk or to run from Workbench. About 100 of the floppies that do not start need Workbench first ([issue 18](https://github.com/jattree/overberry/issues/18)).
 
@@ -110,6 +110,19 @@ of titles that were 1.x with a real amiga 1200 performance.
 - Current results for the rest, and more games, are being added now.
 
 81 more games were timed on 20 December as they start up: [Start-up speeds](COMPATIBILITY-SPEED.md).
+
+## Pictures compared with an exact A1200
+
+Games whose picture people have asked about. Each was played on a computer by a script, in OverBerry's emulator as THE A1200 runs it. Every frame was compared with
+the same frame drawn the slow way, clock by clock, and the game was played again on an emulated A1200 that is exact to the clock, to see if it looks and moves alike.
+
+| Game | Copy | Played | Result | Date |
+|---|---|---|---|---|
+| Apidya | Apidya\_v2.06\_Audios\_2465, Apidya\_v2.06\_Kaiko\_0764 | first level, 1,000 frames | **Fault found.** At the top of the screen the bee is cut to pieces or missing. A setting for the game cures it: the bee is whole again, as on the exact A1200. The setting comes with the first update. Beside that, one line is different in 7 frames of the one copy and 14 of the other | 2026-12-30 |
+| Chuck Rock 2 | ChuckRock2\_v3.1\_CD32 | on the back of the diplodocus, 1,150 frames | Right. Every frame is the same, and the diplodocus and its colours are as on the exact A1200 | 2026-12-30 |
+| Fire and Ice | FireAndIce\_v3.4\_0502, FireAndIce\_v3.4\_CD32 | first level, 1,100 frames each | Right. Every frame is the same, and so is the map at the bottom, against the exact A1200's (in the floppy version without its blinking marker, which was at another point of its blinking) | 2026-12-30 |
+| Second Samurai | SecondSamurai\_v1.3a\_AGA\_1624 | menu and first level, 1,300 frames | Right in play, where every frame is the same. The hero's flicker when hit is the game's own, on the exact A1200 too. In the menu one line of the title is a shade off in 6 frames | 2026-12-30 |
+| Zool 2 | Zool2\_v1.0\_AGA\_0415 | first level, 1,100 frames | Every frame is the same, and it moves more smoothly than the exact A1200: 50 new pictures a second against 39. When the picture moves down fast, up to 6 lines at the bottom edge can be wrong for a frame or two (3 times in 14 seconds) | 2026-12-30 |
 
 ## Builds
 
