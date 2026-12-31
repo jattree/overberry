@@ -18,12 +18,12 @@ real boxes. Add box art, videos and manuals from your own collection to bring it
 > Games Ltd, Amiga Corporation, Cloanto, or Plaion.** A modified unit is supported by the community, not by Retro Games. No
 > Retro Games programs, official firmware images, Kickstart ROMs, AmigaOS/Workbench, or commercial games are distributed here.
 
-## Where it stands (December 2026)
+## Download
 
-**In development. There is no release to download yet.** OverBerry is installed and running on our own test unit. An installer for
-Windows, Mac and Linux is on the way.
+**[The first release is here](https://github.com/jattree/overberry/releases/latest)**, with an installer for Windows, Mac and Linux. Read how to install it on that page first: your original firmware is saved before
+anything is written. It has run on very few A1200s so far, so please [tell us](https://github.com/jattree/overberry/issues) how it goes on yours.
 
-The Amiga comes first. Two more screens come with OverBerry and run in the same build on our test unit. Each shows up only if you put games for it on your stick, so with Amiga games alone all you see is the Amiga:
+The Amiga comes first. Two more screens come with OverBerry. Each shows up only if you put games for it on your stick, so with Amiga games alone all you see is the Amiga:
 
 - **[OverSpec](https://github.com/jattree/overberry/issues/37)** for the ZX Spectrum and the Spectrum Next. It opens on the Top 500, the best rated Spectrum games among the ones you have.
 - **[OverArch](https://github.com/jattree/overberry/issues/35)** for consoles, other home computers and arcade games. Most of the Nintendo 64 games we timed run at close to full speed.
@@ -51,6 +51,7 @@ Some of those machines need ROMs of their own, which are not included. Copy your
 - **Game guides:** the manual, cheats, maps and solution, on the TV, made from your own collection by a tool for your PC.
 - **One place for each title.** Hold Enter to pick from its other versions.
 - **Search** by any word in a title.
+- **Genres & Years:** how many Platform, Racing or Puzzle games you have, which are for two players, and which year they are from.
 - **A museum tour** that moves through your collection by itself.
 - **In English, Spanish and Russian.**
 
@@ -65,6 +66,7 @@ Some of those machines need ROMs of their own, which are not included. Copy your
 - **Save, rewind, and restart the game** from the pause menu.
 - **Switch off in the middle of a game** and go back into it next time.
 - **Saves stay on your USB stick,** so they go where it goes.
+- **Two controllers plugged in, and the one you pick up plays.** The first you press is player 1.
 - **Plug a controller in at any time.** Its shoulder buttons are the mouse buttons too, for the intros that wait for a click.
 - **Teach it any joystick.** Press left, right, up, down and fire once on the Controller Setup page, or bring your own `gamecontrollerdb.txt`, and it works that way in the shelf and in every game.
 - **A performance overlay** shows how hard the machine is working, and **Save a report** keeps the details of a game that goes wrong.
@@ -80,15 +82,13 @@ Some of those machines need ROMs of their own, which are not included. Copy your
 ### The system
 
 - **Wi-Fi, wired network and Bluetooth controllers,** through USB adapters.
-- **Signed updates** from a USB stick, which leave the previous version in place.
+- **Signed updates**, over the internet or from a USB stick, which leave the previous version in place.
 - **SSH,** with your own key. Off until you add one.
 - **A debugger for people who write Amiga programs,** which AI assistants can use too, through amiga-mcp.
 
 ## What you need to install it
 
-There will be an installer for Windows, Mac and Linux. This is what to have ready.
-
-You need a computer and a cable **once**. After that, updates go on from a USB stick or over the network.
+You need a computer and a cable **once**. After that, updates come over the internet or from a USB stick. This is what to have ready.
 
 - **A USB-A to USB-A cable** (a normal USB plug on both ends) that carries data. The USB-C cable in the box is for power and does not do
   this job.
@@ -197,4 +197,4 @@ Dongles are sold with different chips under one model name. Go by the chip or th
 
 Kickstarts, Workbench and games are read from your own unit's backup or your own USB stick, and are never part of OverBerry.
 OverBerry is built on open source software, including [Amiberry](https://github.com/BlitterStudio/amiberry), Linux and U-Boot.
-[WHDLoad](https://whdload.de) is by Bert Jahn. The source of our changes will be published with the first release.
+[WHDLoad](https://whdload.de) is by Bert Jahn. The source of our changes to it is on the [download page](https://github.com/jattree/overberry/releases/latest).
