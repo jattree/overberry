@@ -1,20 +1,22 @@
 # Demos
 
-1,878 of 2,026 start. Tried on a computer with OverBerry's emulator, 90 seconds each, on the development build of 2026-12-23. [Back to the summary](COMPATIBILITY.md)
+1,954 of 2,026 start, and 44 more open in your own Workbench. 28 do not start. Tried on a computer with OverBerry's emulator, 90 seconds each, on the
+development build of 2026-12-23. The 148 that did not start then were tried again on 2026-12-31, on 0.9.117.
+[Back to the summary](COMPATIBILITY.md)
 
 ## 0-9
 
 | Demo | Result |
 |---|---|
-| $623 (19xx)(Clique)\[WB] | **Asks for a disk** |
-| 1 Week (2001)(Contraz)(AGA)\[h BTTR] | **Black screen** |
+| $623 (19xx)(Clique)\[WB] | **Does not start** |
+| 1 Week (2001)(Contraz)(AGA)\[h BTTR] | **Does not start** |
 | 1000 Wasted Dreams (1991-10-19)(Panic) | Starts |
 | 1000% (1998-12-27)(Scoopex)(AGA)\[h BTTR] | Starts |
 | 1024 bytes Bootblock (1992-12-29)(Oxygen)\[TP2#24]\[boot intro] | Starts |
 | 15 Years of Fame (2013-02-10)(Up Rough) | Starts |
 | 1824 Overture (1992-06-05)(Alarm)\[h Warlock] | Starts |
 | 1k Boing (2013-12-07)(Piru)\[boot intro] | Starts |
-| 1Klang (2013-02-10)(Scoopex)\[boot intro] | **Black screen** |
+| 1Klang (2013-02-10)(Scoopex)\[boot intro] | **Does not start** |
 | 1st Attempt (1992)(Wave) | Starts |
 | 1st Intro (1991-12)(Ability)\[h BTTR] | Starts |
 | 1st Year Anniversary Intro (1996-06-04)(Oops)(AGA)\[WB] | Starts |
@@ -33,14 +35,14 @@
 | 40 and a Blunt (2012-12-29)(Y-Crew) | Starts |
 | 40k Trackmo (1994-07)(Infect) | Starts |
 | 40kb Intro (1993-11-19)(Suspect)\[final release] | Starts |
-| 40kb Tracktro (1993-07-27)(Arise - Drinks) | **Black screen** |
+| 40kb Tracktro (1993-07-27)(Arise - Drinks) | Starts |
 | 420 Bobs (1989-11-02)(Phenomena)\[h Warlock] | Starts |
 | 4D Sports Driving Crack Intro (1992)(Melon Dezign)\[h zebra3.org] | Starts |
 | 4th Dimension (1995-03-12)(Lamers)(AGA) | Starts |
 | 5 to 12 (1993-12-27)(Syndicate)\[TP3#8] | Starts |
 | 5 Years Intro (1993-08-10)(Beyond Force)\[h Warlock] | Starts |
 | 5th Years Anniversary Intro (19xx)(Sonic)(AGA) | Starts |
-| 6-Days (1994-09-22)(Krypton Force) | **Does not start** |
+| 6-Days (1994-09-22)(Krypton Force) | Starts |
 | 666 the Intro - The Number of the Beast (1995-11-01)(Scoopex)(AGA)\[h Warlock] | Starts |
 | 7 Days (1993)(Darkness - Spanish Archer) | Starts |
 | 7th Heaven (1994)(Digital Dreams)(AGA) | Starts |
@@ -52,10 +54,10 @@
 
 | Demo | Result |
 |---|---|
-| A.N.D.I.S. Demo (1993-08-05)(Classic)(Disk 1 of 2) | **Asks for a disk** |
+| A.N.D.I.S. Demo (1993-08-05)(Classic)(Disk 1 of 2) | Starts, then asks for its next disk |
 | A.S.S. - Antediluvian Sloppy Spectacle (1993-08)(Essence) | Starts |
 | A000 Intro, The (1994-06-24)(Focus Design) | Starts |
-| A1200 Demo, The (1993)(Commodore)(AGA)(Disk 1 of 5)\[HD] | **Does not start** |
+| A1200 Demo, The (1993)(Commodore)(AGA)(Disk 1 of 5)\[HD] | Opens in your Workbench |
 | A320 Airbus II Crack Intro (19xx)(TRSI) | Starts |
 | A500 Homage (1994-12-27)(Complex)\[h BTTR] | Starts |
 | A90 (1990-09)(Crusaders)\[h demondownload.dk] | Starts |
@@ -70,14 +72,14 @@
 | Abnormeda (1994-05-29)(Banana Dezign)(AGA) | Starts |
 | Abrels Nagima (2015-06-07)(Fit) | Starts |
 | Abstract & Oxygen Summer Conference (1992)(Abstract - Oxygen)(Disk 1 of 2) | Starts |
-| Abstract (1995)(Interactive)(AGA)(Disk 1 of 2)\[HD]\[SIH95#6] | **Does not start** |
+| Abstract (1995)(Interactive)(AGA)(Disk 1 of 2)\[HD]\[SIH95#6] | Opens in your Workbench |
 | Abstrax Pig - An Adventure in AGA! v1.4 (1993-08-11)(Vivid)(AGA) | Starts |
 | Abstrax Pig - An Adventure in AGA! v1.5 (1993-10-09)(Vivid)(AGA) | Starts |
 | Achallamahalla (1993-12-28)(Insane)(AGA)\[TP3#12] | Starts |
 | Achtung! (1994)(Los Angeles Lamers)(AGA)\[h Pazza] | Starts |
 | Acid Demo (1990)(Bounty)\[KS2.0] | Starts |
 | Acid or Acid Nich 2 (1989)(Cascade 1733)\[h Warlock] | Starts |
-| Acid Trip (1994-04-22)(Melon Dezign)\[h zebra3.org] | **Does not start** |
+| Acid Trip (1994-04-22)(Melon Dezign)\[h zebra3.org] | Starts |
 | Acit Collection, The #2 (19xx)(Outsider) | Starts |
 | Ackernews Intro (1992-06-12)(Zenith)\[h Warlock] | Starts |
 | Acme Megademo (1990-12-21)(Acme) | Starts |
@@ -93,14 +95,14 @@
 | AGA-Intro (1993-07-05)(Disknet)(AGA) | Starts |
 | Agatha (1993-11-12)(Sceptic)(AGA) | Starts |
 | Aha (2000)(Apathy)(AGA)\[h BTTR] | Starts |
-| Aimless (1999)(Weipz)(AGA)\[h BTTR] | **Black screen** |
+| Aimless (1999)(Weipz)(AGA)\[h BTTR] | **Stops at the AmigaDOS prompt** |
 | Airwolf (1993-07-23)(The Silents)\[h The Last Generation] | Starts |
 | Alcatraz Megademo (1988-10-23)(Alcatraz) | Starts |
 | Alcatraz Megademo II (1988-12-19)(Alcatraz) | Starts |
 | Alcatraz Megademo III (1989-02-19)(Alcatraz) | Starts |
 | Alien (1995-06-11)(Scoopex)(AGA) | Starts |
 | Alien and Genesis' First Demo (19xx)(Bloodsuckers)\[inc. RattleCopy v2.2 - Secret Transfer v2.0] | Starts |
-| Alien Dream (1995-01-03)(Passion)(AGA)\[WB] | **Does not start** |
+| Alien Dream (1995-01-03)(Passion)(AGA)\[WB] | Opens in your Workbench |
 | Alien Inspiration (1995-05-16)(Passion)(AGA) | Starts |
 | Alien Ultrasonic Experience (19xx)(Psycore Active PD) | Starts |
 | All Square (2012-02)(Digital Dalmatian) | Starts |
@@ -114,7 +116,7 @@
 | Amiga 1000 Demo (19xx)(-)(de)(Disk 1 of 2) | Starts |
 | Amiga 1200 (1992)(Commodore - Digital)(AGA)(fr) | Starts |
 | Amiga 500 Revision 2015 Party Invitation (2015-01-31)(Nah-Kolor) | Starts |
-| Amiga 600 Demo, L (19xx)(Commodore)(fr) | **Black screen** |
+| Amiga 600 Demo, L (19xx)(Commodore)(fr) | Starts |
 | Amiga 90 (1990-11-08)(Byte Busters) | Starts |
 | Amiga 90 Compo (1990)(Paradise) | Starts |
 | Amiga Dealer Demo (1989)(Commodore) | Starts |
@@ -132,7 +134,7 @@
 | Amused to Death (1994-11-12)(Flying Cows Inc)(AGA)\[GE94#6] | Starts |
 | Analogy's Hi-tech Party Invitation (1992)(Analogy)(en-fi) | Starts |
 | Anarchy Incorporated (1992-04)(Crass) | Starts |
-| Anathema (1992-07)(Bitbuster) | **Does not start** |
+| Anathema (1992-07)(Bitbuster) | Starts |
 | And Love for All (1995-01-14)(Scoopex)(AGA)\[h BTTR] | Starts |
 | Angels Megademo 1 (19xx)(Angels) | Starts |
 | Anhalonium Lewini (1995-03-12)(TRSI)(AGA)\[P95#4] | Starts |
@@ -147,7 +149,7 @@
 | Another New Release Intro (1994)(Melon Dezign)\[h zebra3.org] | Starts |
 | Another Revolution (1992-12-29)(Shining)\[h Warlock] | Starts |
 | Anti Atari ST Demo (1991-09-29)(Digital Dreams) | Starts |
-| Antimators (1992-01-19)(The Face Inc)\[FFS] | **Does not start** |
+| Antimators (1992-01-19)(The Face Inc)\[FFS] | Starts |
 | Antistatic (1993)(Men of Science)\[h BTTR] | Starts |
 | Antyfaszystowskie (1995-09-06)(Turnips) | Starts |
 | Anvend Handkle (1993-04)(Dual Crew Shining)\[h Warlock] | Starts |
@@ -232,14 +234,14 @@
 | Bier (2000)(Ephidrena)(AGA)\[h BTTR] | Starts |
 | Big (1989-06)(Scoopex)\[h Warlock] | Starts |
 | Big Bang (1992-04-18)(Wildfire) | Starts |
-| Big Demo, The (1997-08-31)(Mr Styrc) | **Black screen** |
+| Big Demo, The (1997-08-31)(Mr Styrc) | Starts |
 | Big Jump, The (1992-10-10)(Prestige)\[h Warlock] | Starts |
 | Bignonia Megademo (1989-12-26)(Bignonia) | Starts |
 | Biologic (2003)(Veezya)(AGA)\[h BTTR] | Starts |
-| Bioman (1994)(Isch Crew)(fr)\[1Mb Chip] | **Black screen** |
-| Biouman (1992)(Psykotrope)\[Final] | **Black screen** |
+| Bioman (1994)(Isch Crew)(fr)\[1Mb Chip] | Starts |
+| Biouman (1992)(Psykotrope)\[Final] | Starts |
 | Birthday Party Intro (1994-03-05)(Amblin - Aptx - Argon - Data - Dream Design - Tuner) | Starts |
-| Birthday Party Invitation (1993-09-01)(Melon Dezign)\[h zebra3.org]\[FFS] | **Does not start** |
+| Birthday Party Invitation (1993-09-01)(Melon Dezign)\[h zebra3.org]\[FFS] | Starts |
 | Bit of Rotation, A (1988-12)(Destiny Seven) | Starts |
 | Bizarre '95 Party Invitation (1995)(Effect)\[KS2.0] | Starts |
 | Bizing (1993-12-29)(Ivory)(AGA)\[TP3#13] | Starts |
@@ -260,8 +262,8 @@
 | Blu Sky (2015-09-03)(Scoopex)\[final version] | Starts |
 | Blue (1995-03-12)(The Interceptors)(AGA) | Starts |
 | Blue Lagoon (1994-09-04)(Melon Dezign - Movement)(AGA) | Starts |
-| Blur (1995)(Sonik)(AGA)\[h BTTR] | **Does not start** |
-| Bobble Trouble (1994-06-24)(Polka Brothers)(AGA) | **Black screen** |
+| Blur (1995)(Sonik)(AGA)\[h BTTR] | Starts |
+| Bobble Trouble (1994-06-24)(Polka Brothers)(AGA) | Starts |
 | Bobtails (1991)(Coast)\[m doscopy] | Starts |
 | Bodil (1992-10-31)(Melon Dezign)\[h Warlock] | Starts |
 | BoggleDop (1993-12-12)(Sanity) | Starts |
@@ -289,10 +291,10 @@
 | Brain Drain (1991)(Dual Crew) | Starts |
 | Brain Snatcher (1992-04-10)(Genocide) | Starts |
 | Brain State in a Box (1994-04-03)(Cryptoburners)(AGA)\[G94#2] | Starts |
-| Braincell (1995-08-30)(Union)\[FFS]\[IO95#2] | **Does not start** |
+| Braincell (1995-08-30)(Union)\[FFS]\[IO95#2] | **Stops at the AmigaDOS prompt** |
 | Brainstorm Megademo 1 (1990-04-21)(Brainstorm)(Disk 1 of 2) | Starts |
 | Breakfast Club Megademo (19xx)(Breakfast Club) | Starts |
-| Breath of Muse, The (1993)(Chryseis)(AGA)\[S94#7] | **Black screen** |
+| Breath of Muse, The (1993)(Chryseis)(AGA)\[S94#7] | **Does not start** |
 | Breathing Vectors (1991-01)(Zero Defects) | Starts |
 | Brilliance (1993-04-20)(Faculty) | Starts |
 | Bring Tha Noize (1995)(Bronx)(AGA) | Starts |
@@ -313,7 +315,7 @@
 | Demo | Result |
 |---|---|
 | C42 (1995-08-13)(Case - Groo - Juliet)(AGA)\[A95#5] | Starts |
-| C64 Demo (1990)(Rebels)\[WB] | **Does not start** |
+| C64 Demo (1990)(Rebels)\[WB] | **Stops at the AmigaDOS prompt** |
 | Calimero (1993-12-28)(Paradox)\[h BTTR] | Starts |
 | Can't Be (1991-10-02)(Vision) | Starts |
 | Candy Fart (2013-02-10)(Boozoholics)\[boot intro] | Starts |
@@ -338,14 +340,14 @@
 | Check the Penis (1995-02-04)(Da Jormas)\[h MC Wildstyle]\[KS2.0] | Starts |
 | Childhood (1993)(KKI) | Starts |
 | Choke (2001)(Spaceballs)(AGA)\[h BTTR] | Starts |
-| Choubidou (1995-08)(Drifters)\[h Warlock] | **Stops at the AmigaDOS prompt** |
+| Choubidou (1995-08)(Drifters)\[h Warlock] | Starts |
 | Chrchl (1995-05-06)(Conspiracy - Division - Pici - Vectors) | Starts |
 | Christmas 1991 (1991-12-25)(Mega Watts) | Starts |
 | Christmas and New Year Little Demo (1990-12)(Drifters)\[h BTTR] | Starts |
 | Chromium (1990-11-04)(Scoopex) | Starts |
 | Chronic (1996-07-06)(Passion)(AGA)\[68030-68040]\[SS96#1] | Starts |
 | Chrzeszczace Chrzaszcze (2000)(Spy)(AGA)\[h BTTR] | Starts |
-| Chucky Wanna Play (1994)(Reality) | **Does not start** |
+| Chucky Wanna Play (1994)(Reality) | Starts |
 | Chuffer's Delight, A (1990)(Accumulators)(Disk 1 of 2) | Starts |
 | Chunky (1994)(Division) | Starts |
 | Clairvoyance (1993-09-30)(Absolute!) | Starts |
@@ -355,7 +357,7 @@
 | Claustrophobia (1993-02-10)(Future Mirror) | Starts |
 | Closed Apart II (1994-04-01)(Equinox) | Starts |
 | Closer (1995-12-28)(Carillon and Cyberiad)(AGA)(Disk 1 of 3)\[HD]\[TP5#1] | Starts |
-| Clouds (1996)(Impact)(AGA)\[HD] | **Does not start** |
+| Clouds (1996)(Impact)(AGA)\[HD] | Opens in your Workbench |
 | Clownmania (1995)(Devious Dezigns)(AGA) | Starts |
 | Cobalt (1994)(Paradox) | Starts |
 | Cobalt - Calimero's Return (1994-04-22)(Paradox)\[h Warlock] | Starts |
@@ -364,7 +366,7 @@
 | Colorado Crack Intro (1990-05-20)(Scoopex)\[h Warlock] | Starts |
 | Colorful Underwear (1993)(Buddha on the Edge of the World) | Starts |
 | Colorpulator (1990)(Beyond Force)\[h Warlock] | Starts |
-| Colors in 1289 (1993-06-26)(Damones) | **Does not start** |
+| Colors in 1289 (1993-06-26)(Damones) | Starts |
 | Comeback-Demo, The (1991)(Shining 8) | Starts |
 | Compo Intro (1992-12-28)(Complex)\[h BTTR] | Starts |
 | Compotro - Jong Snel Wild #9 (1994-01-08)(Da Bagger Production Posse) | Starts |
@@ -376,20 +378,20 @@
 | Contac'tro (1995)(Illusion)(AGA) | Starts |
 | Contact Has Been Made (1992-03-16)(Vark) | Starts |
 | Converse (1996)(Bad Zone)\[a removed files]\[AMOS] | Starts |
-| Cooky (1993-09-03)(Movement)\[h Warlock] | **Stops at the AmigaDOS prompt** |
+| Cooky (1993-09-03)(Movement)\[h Warlock] | Starts |
 | Cool Sinus (1990)(Paradise) | Starts |
 | Cooperation is Dead (1989)(Subway - The Dream Team)\[aka Lazer Party Demo] | Starts |
 | Copper (1990)(Demons)\[h BTTR] | Starts |
 | Copper Chaos (1992-08-09)(End of Century 1999) | Starts |
 | Copper Intro (1990-06-07)(Zero Defects) | Starts |
 | Coppershit (2009-12)(Extend)\[boot intro] | Starts |
-| CopperSines Demo 1 (1990)(Harman Kardon)\[FFS] | **Does not start** |
+| CopperSines Demo 1 (1990)(Harman Kardon)\[FFS] | **Stops at the AmigaDOS prompt** |
 | CoreDump (1994)(Moranet)\[h Pazza]\[68020, 2Mb RAM, KS2.0] | Starts |
 | Corona (1995-12-28)(Embassy)(AGA)(Disk 1 of 3)\[m bamcopy]\[HD]\[TP5#6] | Starts |
 | Cosmic Rain (1998)(Sector B - Rave Network - Overscan)(AGA)\[h BTTR] | Starts |
 | Cowboy (1996)(Neo)(AGA) | Starts |
 | Crash (1997-09-06)(Darkage)(AGA)\[h BTTR] | Starts |
-| Crash Test (1994)(Cryptoburners)\[G94#5] | **Does not start** |
+| Crash Test (1994)(Cryptoburners)\[G94#5] | Starts |
 | Crashing Car (1994)(Christopher Langley) | Starts |
 | Cream (1994-04-07)(Absolute!)(AGA) | Starts |
 | Creators Compilation Disk #1 (1991)(Creators)\[cr Crashdisk] | Starts |
@@ -400,7 +402,7 @@
 | Crime against Humanity (1992-12-10)(Paradise) | Starts |
 | Criminal No.1 Crack Intro (1988)(Red Sector Inc)\[h Warlock] | Starts |
 | Crionics Megademo (1990-02-17)(Crionics) | Starts |
-| Cronos (1995)(Retire - Supreme)(AGA)\[HD]\[SY95#2] | **Does not start** |
+| Cronos (1995)(Retire - Supreme)(AGA)\[HD]\[SY95#2] | Opens in your Workbench |
 | Crossing the Deadline (1999)(Network)(AGA)\[h BTTR] | **Stops at the AmigaDOS prompt** |
 | Crossover (1994)(Mystic) | Starts |
 | Cruisin' (1995)(Abyss)(AGA)\[h BTTR] | Starts |
@@ -414,8 +416,8 @@
 | Cult Megademo (1990-03)(Cult) | Starts |
 | Cult Megademo 2 (1990-11)(Cult) | Starts |
 | Culture (1993-10-25)(Spasm)\[inc. Sun Is Back] | Starts |
-| Cyberdick (1993-06-06)(Insane) | **Does not start** |
-| Cybernetic (1995-04)(The Black Lotus)(Disk 1 of 4)\[WB]\[TG#3] | **Does not start** |
+| Cyberdick (1993-06-06)(Insane) | Starts |
+| Cybernetic (1995-04)(The Black Lotus)(Disk 1 of 4)\[WB]\[TG#3] | Opens in your Workbench |
 | Cyberspace BBS Demo'95 (1995)(Giark) | Starts |
 | Cyclic (1992)(James Newcomb)\[h 17-Bit Software] | Starts |
 | Cyclone Zone BBS (1994-07-31)(Excalibur)(AGA) | Starts |
@@ -451,7 +453,7 @@
 | Deadtro - Say Good Bye (1992-08-07)(Deffpaccers) | Starts |
 | Debut Demo (1994-01-02)(Citadel) | Starts |
 | Dee Groove (1990-12-26)(Sanity) | Starts |
-| Deep - The Psilocybin Mix (1995-10-13)(Carillon and Cyberiad - Parallax)(AGA)(Disk 1 of 3)\[HD] | **Does not start** |
+| Deep - The Psilocybin Mix (1995-10-13)(Carillon and Cyberiad - Parallax)(AGA)(Disk 1 of 3)\[HD] | Opens in your Workbench |
 | Deep Pan - The Final Slice (1997)(Efreet)(AGA)\[h BTTR] | Starts |
 | Deep Shit 1 (1990-01)(Cascade)\[h Warlock] | Starts |
 | Deep Shit 2 (1990)(Cascade)\[h Warlock] | Starts |
@@ -467,7 +469,7 @@
 | Demo 2 (1993)(Parasite) | Starts |
 | Demo Competition (1991-04-27)(Endless Piracy - Extensors) | Starts |
 | Demo Competition Results (1992-10-07)(Alchemy)\[KS2.0] | Starts |
-| Demo Compilation IV (1989-05-16)(Alibi)\[v SystemZ v5.3] | **Crashes** |
+| Demo Compilation IV (1989-05-16)(Alibi)\[v SystemZ v5.3] | Starts |
 | Demo Disk (1989)(Subway) | Starts |
 | Demo Disk 2 (19xx)(Ram Byter) | Starts |
 | Demo No.1 (1988-12-19)(The Special Brothers) | Starts |
@@ -475,11 +477,11 @@
 | Demo-Disk 1000 (1992-12)(Lunatic Earls)\[KS2.0] | Starts |
 | Demo-History-Disk I (1988-06)(The Unknown Five) | Starts |
 | Denaturation (1994-07)(Lasol 1911)(preview) | Starts |
-| Denis (1994-10-04)(Amiga Personal EXpression - Virtual Design Inc)\[FFS] | **Does not start** |
+| Denis (1994-10-04)(Amiga Personal EXpression - Virtual Design Inc)\[FFS] | **Stops at the AmigaDOS prompt** |
 | Dentisty (2001)(Nature)(AGA)\[h BTTR] | Starts |
 | Dentro (1992-11-07)(Dynamic Technologies) | Starts |
 | Dentro (1994)(Virtual Dreams - Fairlight)\[h BTTR] | Starts |
-| Dentro (1995)(Bronx)(AGA) | **Does not start** |
+| Dentro (1995)(Bronx)(AGA) | Starts |
 | Dentro - Los Huivos (1993-02-03)(Virtual Dreams - Fairlight)\[h Warlock] | Starts |
 | Derryn Hinch (1990-07-19)(Decay AU) | Starts |
 | Desert Island Dick (1994)(Dee)\[h 17-Bit Software] | Starts |
@@ -500,7 +502,7 @@
 | Digital Orgasm (199x)(Cubic)\[AMOS] | Starts |
 | Digital Surgery (1992)(Encore)\[G92#4] | Starts |
 | Digitech Megademo (1989)(Digital Technology - Italian Bad Boys)\[KS1.2] | Starts |
-| Disasters Megademo 1 (19xx)(Disasters)\[KS2.0] | **Black screen** |
+| Disasters Megademo 1 (19xx)(Disasters)\[KS2.0] | Starts |
 | Disco 2000 (1998)(Darkage)(AGA)\[h BTTR] | Starts |
 | Disk Number One (1991)(Hysteria) | Starts |
 | Disney Presents the Animation Studio Crack Intro (1990-08-04)(Paradox)\[h Warlock] | Starts |
@@ -522,7 +524,7 @@
 | Doktor's Special (1993)(Fun Factory) | Starts |
 | Dolle Demo (1989)(It) | Starts |
 | Dolly Mixture Pack #01 - Intro (1991)(Anarchy) | Starts |
-| Dome, The (1995-05-19)(Cyclone)(AGA)\[WB] | **Does not start** |
+| Dome, The (1995-05-19)(Cyclone)(AGA)\[WB] | Opens in your Workbench |
 | Domination Dentro II (1995)(Domination)\[KS2.0] | Starts |
 | Don't Laugh - Pink (1993-10)(Digital)\[h demondownload.dk] | Starts |
 | Don't Reset (1992)(2000 A.D.)\[h BTTR] | Starts |
@@ -542,9 +544,9 @@
 | Dreamland Megademo, The (1992)(Underwurlde) | Starts |
 | Dreams (1992)(NCA)\[aka Rambo is Dead] | Starts |
 | Droid's Mini Demo (1990)(2000 A.D.)\[h Warlock] | Starts |
-| Drool This (1994-08)(Parallax)(Disk 1 of 2)\[HD] | **Does not start** |
+| Drool This (1994-08)(Parallax)(Disk 1 of 2)\[HD] | Opens in your Workbench |
 | Dunxxadelia II - The Revenge (1991-05)(Alarm)\[h Warlock] | Starts |
-| Dutch Dreams BBStro (1994-09-08)(Genetic)(AGA) | **Black screen** |
+| Dutch Dreams BBStro (1994-09-08)(Genetic)(AGA) | Starts |
 | Dynamic Illusions (1992-08-08)(Quartz) | Starts |
 | Dynamite Fonts 2 (1991-05-17)(Stryx) | Starts |
 
@@ -582,7 +584,7 @@
 | End of Misery (1993-12-29)(Sagazity)(Disk 1 of 2)\[TP3#11] | Starts |
 | Endless Piracy (19xx)(Manic Raves)(Disk 1 of 2) | Starts |
 | Endless Piracy Megademo (1991-03-04)(Endless Piracy) | Starts |
-| Endolymfa (1997)(Balance)(AGA)\[WB]\[TP6#3] | **Black screen** |
+| Endolymfa (1997)(Balance)(AGA)\[WB]\[TP6#3] | **Does not start** |
 | Enforcement (1990-12)(Zero Defects) | Starts |
 | Eniac (1995-05-18)(Disorder)(AGA)\[h The Scene Archives] | Starts |
 | Enigma 2 (19xx)(Phenomena) | Starts |
@@ -593,8 +595,8 @@
 | Equipose (1993-04-10)(Complex) | Starts |
 | Eradication (1993-12-29)(Insane) | Starts |
 | ESWAT - Cyber Police Crackro (1990-11-28)(Paradox)\[h Warlock] | Starts |
-| Eternal Madness (19xx)(Digital Dreams)(AGA)(Disk 1 of 2)\[HD] | **Asks for a disk** |
-| Eternity (1994-04-22)(Spasm)\[inc. Bim Bam 2]\[FFS-DC] | **Does not start** |
+| Eternal Madness (19xx)(Digital Dreams)(AGA)(Disk 1 of 2)\[HD] | **Does not start** |
+| Eternity (1994-04-22)(Spasm)\[inc. Bim Bam 2]\[FFS-DC] | Starts |
 | Euphoria (1991)(The Giants)\[h Subway PD] | Starts |
 | Euphoria (1998)(Picco)(AGA)\[h BTTR] | Starts |
 | Eurotica - The Demo (1996-06-23)(Erotic Design)(AGA) | Starts |
@@ -609,7 +611,7 @@
 | Exit Megademo 3 (1991)(Exit) | Starts |
 | Exodus (1993-09-04)(Agony) | Starts |
 | Exodus on Lard (1994)(Exodus) | Starts |
-| Exorcism (1996)(Oxyron)(AGA)(Disk 1 of 2)\[HD]\[TP5] | **Does not start** |
+| Exorcism (1996)(Oxyron)(AGA)(Disk 1 of 2)\[HD]\[TP5] | Opens in your Workbench |
 | Exotic (1994)(Ram Jam)(AGA) | Starts |
 | Exoticripper v1.99 Intro - The Party Edition (1992-12)(Infect)\[h Warlock] | Starts |
 | Expiration (1994-04-16)(Mayhem) | Starts |
@@ -672,7 +674,7 @@
 | First Amiga Demo (1988-06-14)(Deathstar - Beyond Force)\[h Warlock] | Starts |
 | First Blood (1991)(Analog) | Starts |
 | First Cascade Denmark (1988)(Cascade 1733)\[h Warlock] | Starts |
-| First Commercial Intro (1993)(Krypton Force)(de-en) | **Black screen** |
+| First Commercial Intro (1993)(Krypton Force)(de-en) | **Does not start** |
 | First Comming (1993-05-03)(Blasphemy)(Disk 1 of 2) | Starts |
 | First Crimes (1991)(Sodomisators)(Disk 1 of 2)\[v Saddam] | Starts |
 | First Intro (1988-02-20)(Magnificent Force) | Starts |
@@ -694,9 +696,9 @@
 | Flying Saucer BBS (1993)(Dreamdealers)\[h BTTR] | Starts |
 | Fogroom (2001)(Spaceballs)(AGA)\[h BTTR] | Starts |
 | FootSteps (1994-11-08)(Suburban Base) | Starts |
-| For Rent - Crystal Is Dead (1994-02)(Melon Dezign)\[h zebra3.org] | **Does not start** |
+| For Rent - Crystal Is Dead (1994-02)(Melon Dezign)\[h zebra3.org] | Starts |
 | Forces of the Pyramid (1989-02-11)(Kefrens)\[KS1.3] | Starts |
-| Forever (1996)(Cirion)(AGA)(Disk 1 of 2)\[HD]\[D96#3] | **Does not start** |
+| Forever (1996)(Cirion)(AGA)(Disk 1 of 2)\[HD]\[D96#3] | Opens in your Workbench |
 | Foundation (1995)(Anadune)(AGA)(Disk 1 of 2) | Starts |
 | Fractal Attraction (1994)(Aesthetica)\[h BTTR] | Starts |
 | Fractal Frenzy (1990-08-10)(Accession)\[h Warlock] | Starts |
@@ -704,7 +706,7 @@
 | Fractale (1991)(Addonic) | Starts |
 | Fragile Intensity - Intruder Megademo (1991-06)(Aurora) | Starts |
 | Fraqtal (1993-06)(Magic) | Starts |
-| Freddy Is Back (1990-06-02)(Paradox)\[FFS] | **Does not start** |
+| Freddy Is Back (1990-06-02)(Paradox)\[FFS] | Starts |
 | Freddy the Demo (1990-07-18)(Dexion) | Starts |
 | Free Spirit (1995-10-21)(Maniacs) | Starts |
 | Free Your Mind (1993-03)(Nuance) | Starts |
@@ -714,19 +716,19 @@
 | Fresh Flavour - Is That da Fresh Flava (1994-05-19)(Eskimos) | Starts |
 | Friday at Eight - The Aftertouche (1994-04-05)(Polka Brothers)(AGA)\[G94#3] | Starts |
 | Fruit Drop (1991-03-11)(Control) | Starts |
-| Fruit Kitchen (1995-08-13)(The Silents)(AGA)\[HD, lha archive]\[A95#4] | **Does not start** |
-| Fubar (1993-12-28)(Pacman Productions)(AGA)\[WB] | **Does not start** |
+| Fruit Kitchen (1995-08-13)(The Silents)(AGA)\[HD, lha archive]\[A95#4] | Opens in your Workbench |
+| Fubar (1993-12-28)(Pacman Productions)(AGA)\[WB] | Opens in your Workbench |
 | Fuck Shop BBS Announcement Intro (1991)(Fairlight)\[h Warlock] | Starts |
 | Fuck the PC! (1995)(Anorganic - Promise!)(AGA) | Starts |
 | Fucking Elite Cool (1995-10-15)(Poro)(AGA) | Starts |
 | Fucking Hardcore (19xx)(Mental)\[KS2.0] | Starts |
 | Fugazi (1992)(Old Bulls)(Disk 1 of 2) | Starts |
-| Full Power (1991)(Paranoid) | **Does not start** |
+| Full Power (1991)(Paranoid) | Starts |
 | Funky Cartoons - Crossroads Hit Single (1994-08-12)(Jewels)(AGA) | Starts |
 | Funky Pixels (1993)(Spaceballs)(AGA)\[h BTTR] | Starts |
 | Funky Room (2013-09-07)(Y-Crew) | Starts |
 | Fury, The (1991-08-31)(Anarchy)\[h Warlock] | Starts |
-| Fusion Is My Energy (1998)(Ephidrena)(AGA)\[h BTTR] | **Black screen** |
+| Fusion Is My Energy (1998)(Ephidrena)(AGA)\[h BTTR] | Starts |
 | Future (1995-08-25)(Gods)(AGA) | Starts |
 | Futuristic Mind (1993-12-29)(Impact DK)(AGA)\[TP3#17] | Starts |
 
@@ -750,7 +752,7 @@
 | Gate Megademo (1989)(Gate) | Starts |
 | Gate Megademo II (1990-03)(Gate) | Starts |
 | Gathering 1993 Invitation (1993-03-05)(Crusaders)\[h Warlock] | Starts |
-| Geloween (1994-11-12)(Ozone Free)\[h BTTR] | **Stops at the AmigaDOS prompt** |
+| Geloween (1994-11-12)(Ozone Free)\[h BTTR] | Starts |
 | Generation-X (1995)(Haujobb)(AGA)(Disk 1 of 2) | Starts |
 | Generations (1999)(HCS) | Starts |
 | Genesis (1991)(Paradise) | Starts |
@@ -763,7 +765,7 @@
 | Get Frogged (1992)(Decay) | Starts |
 | Get it Going (1990)(Fairlight)\[AMOS] | Starts |
 | Gettin' Tired of... (19xx)(Barking Mad Hedgehogs)\[KS2.0] | Starts |
-| GFB Megademo $A - Workbench 96 (1996)(Gunnars Farvebio)\[FFS]\[SS96#5] | **Does not start** |
+| GFB Megademo $A - Workbench 96 (1996)(Gunnars Farvebio)\[FFS]\[SS96#5] | Starts |
 | GFB Megademo 1 - Storstromsbroen (1991)(Gunnars Farvebio)\[m doscopy] | Starts |
 | GFB Megademo 2 - Farobroen (1992)(Gunnars Farvebio)\[m doscopy] | Starts |
 | GFB Megademo 3 (1992)(Gunnars Farvebio)(sk) | Starts |
@@ -771,7 +773,7 @@
 | GFB Megademo 5 - Knaehoj Karse (1993)(Gunnars Farvebio) | Starts |
 | GFB Megademo 6 - Gunslev Brugs (1993)(Gunnars Farvebio)(da) | Starts |
 | GFB Megademo 7 - De Andedes Hus (1994-06-24)(Gunnars Farvebio) | Starts |
-| GFB Megademo 8 - Fangerne i Ford'en (1994-12-28)(Gunnars Farvebio)\[FFS] | **Does not start** |
+| GFB Megademo 8 - Fangerne i Ford'en (1994-12-28)(Gunnars Farvebio)\[FFS] | Starts |
 | GFB Megademo 9 - Der Grune Punkt (1995-07-07)(Gunnars Farvebio)(AGA)\[SS95#2] | Starts |
 | Ghetto, The - Semper in Primis (1991-12-19)(Alpha Flight)\[h Warlock] | Starts |
 | Ghouls'n'Ghost Crack Intro (1989-12-06)(Computerbrains Cracking Service - Defjam)\[h Warlock] | Starts |
@@ -808,7 +810,7 @@
 | Gravitation (1990)(Extensors) | Starts |
 | Green & Gold (2008-11-08)(Syntax Party Crew) | Starts |
 | Green Surprise (1990-06-08)(Scoopex)\[h Warlock] | Starts |
-| Greenday (1995-04-23)(Artwork)(AGA)(Disk 1 of 3)\[HD] | **Does not start** |
+| Greenday (1995-04-23)(Artwork)(AGA)(Disk 1 of 3)\[HD] | Opens in your Workbench |
 | Greenpeace (1991)(Pepperd, A.)\[h 17-Bit Software] | Starts |
 | Grid! (1999)(Nature)(AGA)\[h BTTR] | Starts |
 | Gridlock (1992)(Plague)\[h BTTR] | Starts |
@@ -834,19 +836,19 @@
 | Happy Birthday Felix (1992-10-31)(Pleasure)\[v BGS9] | Starts |
 | Happy Birthday Lester (1994-09-04)(Oxygene)(AGA) | Starts |
 | Happy Birthday, Executor! (1994-02-07)(Dual Crew-Shining) | Starts |
-| Happy New Year 1990 (1990-01-01)(Pu-239)\[FFS] | **Does not start** |
-| Happy Shopping Center (1992-02-20)(Power Break) | **Does not start** |
+| Happy New Year 1990 (1990-01-01)(Pu-239)\[FFS] | **Stops at the AmigaDOS prompt** |
+| Happy Shopping Center (1992-02-20)(Power Break) | Starts |
 | Hard Day (1994-08-07)(EMT Design)(AGA)\[A94#12] | Starts |
 | Hard Drivin' Crack Intro (1989-12-01)(Vision Factory)\[h Warlock] | Starts |
 | Hard Vajero (1993-12-28)(Lamon) | Starts |
 | HardWeird - Hi-Version (1993-10-26)(Equinox) | Starts |
 | Harlequin's Wine Bar (19xx)(Macclesfield Computer Club)\[m] | Starts |
 | Hartcore (1993-11-08)(E.T.) | Starts |
-| Hate 2 (1995)(Fanatic)(AGA)(Disk 1 of 3)\[HD] | **Does not start** |
+| Hate 2 (1995)(Fanatic)(AGA)(Disk 1 of 3)\[HD] | Opens in your Workbench |
 | Haujobb Dentro (19xx)(Haujobb)(AGA) | Starts |
 | Haupex (1998-03)(Haujobb - Scoopex)(AGA)\[h BTTR] | Starts |
 | Hazchemix (2000)(Amnesty)(AGA)\[h BTTR] | Starts |
-| He Swears a Little Bit!!! (1990)(Smeg Pants)(Disk 1 of 2)\[m] | **Does not start** |
+| He Swears a Little Bit!!! (1990)(Smeg Pants)(Disk 1 of 2)\[m] | Starts |
 | HeadHunter v4.2 - The Front 242 Demo (1992-05-15)(Symbiosis) | Starts |
 | Heat (1997)(Sector 7)(AGA)\[h BTTR] | Starts |
 | Heavy Mania (1989)(Accession)\[rebuilt] | Starts |
@@ -908,13 +910,13 @@
 | I Pick a Light (1988-11-26)(Ipec Elite) | Starts |
 | I Want to Believe (1996)(Arkham)(AGA)\[h BTTR]\[v HNY 96] | Starts |
 | I.Q. Bic (1992)(Sunteam)\[AMOS] | Starts |
-| Idoru (1997)(Depth)(AGA)\[h BTTR] | **Black screen** |
-| If You Go the Swimming Pool Take a Towel or Else You Will Be Ill! (1994)(Nova)\[2Mb RAM, FFS] | **Does not start** |
+| Idoru (1997)(Depth)(AGA)\[h BTTR] | **Does not start** |
+| If You Go the Swimming Pool Take a Towel or Else You Will Be Ill! (1994)(Nova)\[2Mb RAM, FFS] | Starts |
 | Illemings (1992)(Bronx) | Starts |
 | Illflower (1994-08-06)(SOTE)(AGA)(Disk 1 of 2)\[HD] | Starts |
 | Illusion (1993-05-29)(Virtual Dreams) | Starts |
 | Iltis (1994)(Pointless)\[h BTTR] | Starts |
-| Ilyad v1.3 (1994-09-25)(Alcatraz)(AGA)(Disk 1 of 4)\[A94#4] | **Asks for a disk** |
+| Ilyad v1.3 (1994-09-25)(Alcatraz)(AGA)(Disk 1 of 4)\[A94#4] | Starts, then asks for its next disk |
 | Image, The (1993)(Polaris) | Starts |
 | Imagine (1994)(Dreamdealers)(AGA) | Starts |
 | Imitation None (1998)(Black Dear)(AGA)\[h BTTR] | Starts |
@@ -929,7 +931,7 @@
 | Imuzination (1992-10-04)(Ram Jam)(Disk 1 of 2) | Starts |
 | In a Dream (1994-04-20)(Equinox) | Starts |
 | In a World of Ascii (1994-12-28)(Impact DK)\[KS2.0]\[TP4#13] | Starts |
-| In Bloom (1995)(Rats)(AGA)(Disk 1 of 2)\[HD]\[G95#9] | **Does not start** |
+| In Bloom (1995)(Rats)(AGA)(Disk 1 of 2)\[HD]\[G95#9] | Opens in your Workbench |
 | In Code We Trust (1994)(Aphrasia) | Starts |
 | In the Nude (1995-12-19)(Puzzle)(AGA) | Starts |
 | Incarcerated (1994-04-15)(Asylum)(AGA) | Starts |
@@ -948,11 +950,11 @@
 | Inside (1995-04-07)(Polka Brothers)(AGA) | Starts |
 | Inside (2013-02-05)(Amiten)\[AMOS] | Starts |
 | Inside Anarchy (1993-01-02)(23 Celsius Crew) | Starts |
-| Insipid Injection (1993)(Anathema) | **Black screen** |
+| Insipid Injection (1993)(Anathema) | Starts |
 | Instant Delivery BBS Intro (1991-03-29)(Wizzcat - Crusaders)\[h Warlock] | Starts |
 | Instant Moonshine (1994-04-03)(Sir Cactus) | Starts |
 | Instincts (1996)(Looker House)(AGA) | Starts |
-| Interchange Informer (1993-11-29)(Kefrens)(AGA)\[req. lha]\[HD] | **Does not start** |
+| Interchange Informer (1993-11-29)(Kefrens)(AGA)\[req. lha]\[HD] | Opens in your Workbench |
 | Interlude (1995)(Lowlifes)\[h BTTR] | Starts |
 | Internal Exile (1993-08-14)(Perseus - Infocorner) | Starts |
 | Intoxication (1992-11)(Abyss) | Starts |
@@ -964,7 +966,7 @@
 | Introduction Intro (1992-02-17)(Damage)\[h Warlock] | Starts |
 | Introduction to Seduction (1991-05-11)(Rebels)\[h Warlock] | Starts |
 | Introduction to the Art of Demonstrations (1993-11-30)(Accession) | Starts |
-| Intruder, The (1992-08-30)(Syntex)(Disk 1 of 2) | **Black screen** |
+| Intruder, The (1992-08-30)(Syntex)(Disk 1 of 2) | Starts |
 | Intuition Megademo (1990)(Intuition) | Starts |
 | Invitation Demo to Polish Autumn Party '93, An (1993)(Mad Elks)(en-pl) | Starts |
 | Is It Possible to Make an Ollie Plus a 360 Variation Without Being Seen (1990)(Zero Defects) | Starts |
@@ -1018,7 +1020,7 @@
 |---|---|
 | K&K Megademo (1993-07)(K&K) | Starts |
 | Kaikkien Introden Aiti (1993)(Phokuz)\[h Warlock] | Starts |
-| Karakatoes (1995-08-14)(Nova)\[aka Last Try]\[FFS] | **Does not start** |
+| Karakatoes (1995-08-14)(Nova)\[aka Last Try]\[FFS] | Starts |
 | Karbad - Megademo 1 (1991)(Light) | Starts |
 | Kefrens Megademo VII (1989-09-18)(Kefrens) | Starts |
 | Kefrens Megademo VIII (1990-02-17)(Kefrens)(Disk 1 of 2) | Starts |
@@ -1047,7 +1049,7 @@
 | Kolor Remix (1996)(C-Lous)(AGA)\[R96#2] | Starts |
 | Krestmass Letftovers (1992)(Anarchy)\[ANY#1] | Starts |
 | Kris Kros Sucks (1993)(Kefrens - Polka Brothers)\[h Warlock]\[aka Galetro!] | Starts |
-| Kryptonite (1999)(Depth)(AGA)\[h BTTR] | **Black screen** |
+| Kryptonite (1999)(Depth)(AGA)\[h BTTR] | Starts |
 | Kryptonite 2 (1999)(Depth)(AGA)\[h BTTR] | Starts |
 
 ## L
@@ -1069,7 +1071,7 @@
 | Legacy '97 (1997)(Apocalypse Bay) | Starts |
 | Legalize It 3 - The Tetris Intro (1992-12)(Melon Dezign)\[h BTTR]\[TP] | Starts |
 | Legend Dentro (1992)(Legend) | Starts |
-| Legends Demo Award 2 (1989-05)(Legends)(Disk 1 of 2)\[WB] | **Does not start** |
+| Legends Demo Award 2 (1989-05)(Legends)(Disk 1 of 2)\[WB] | Opens in your Workbench |
 | Lemmings vs JamesPond II - Codename Robocod (1992)(Addict)\[AMOS] | Starts |
 | Leodemo - Stormed Out! (1989-05)(Quadlite)\[h Warlock] | Starts |
 | Lernsoftware (1994-11-28)(MDMA)(AGA)(de) | Starts |
@@ -1086,12 +1088,12 @@
 | Lift Me (1998)(Contraz)(AGA)\[h BTTR] | Starts |
 | Light Army (1997)(Nexus PL)(AGA)\[WB]\[req. powerpacker.library] | Starts |
 | Lightwave Demo (1991)(Angels) | Starts |
-| Lime's Inferior (1996-12-28)(Dinx Project - Skid Row)(AGA)(Disk 1 of 2)\[HD] | **Does not start** |
+| Lime's Inferior (1996-12-28)(Dinx Project - Skid Row)(AGA)(Disk 1 of 2)\[HD] | Opens in your Workbench |
 | Limited Edition Series (1992-10)(Laser Dance)\[h Warlock] | Starts |
 | Link Megademo (1989)(Link) | Starts |
 | Linus Pa Linien (1992-06-28)(Palace) | Starts |
 | Lipton BBS Intro (1993)(Dreamdealers) | Starts |
-| Liquid-Glenz (1994-07-24)(Maniacs) | **Black screen** |
+| Liquid-Glenz (1994-07-24)(Maniacs) | Starts |
 | Little Cubi (1995-10-26)(Drifters)(AGA) | Starts |
 | Little Floove (1996)(Abyss)(AGA)\[h BTTR] | Starts |
 | Little Intro (1992-12-11)(Chrome) | Starts |
@@ -1131,9 +1133,9 @@
 | Maharischi Mahesch Yogi Popper (1992-11-11)(Melon Dezign)\[h zebra3.org] | Starts |
 | Majestic Demo, The (19xx)(Pisteurs)(fr) | Starts |
 | Majic 12 Intro (19xx)(Majic 12)\[h Warlock] | Starts |
-| Malevolent Creations VII (1995-05-22)(Ruskean Reian Ritarit)(AGA)\[WB] | **Does not start** |
+| Malevolent Creations VII (1995-05-22)(Ruskean Reian Ritarit)(AGA)\[WB] | Opens in your Workbench |
 | Malfunction (1991-10)(Genocide)\[h Warlock] | Starts |
-| Man on the Moon v1.00 (1995-04-09)(Faculty)(AGA)(Disk 1 of 5)\[HD] | **Does not start** |
+| Man on the Moon v1.00 (1995-04-09)(Faculty)(AGA)(Disk 1 of 5)\[HD] | Opens in your Workbench |
 | Mandelbrot und Julia (1992-07-24)(Beyond Force)\[h Warlock] | Starts |
 | Manta (1990)(Corpse) | Starts |
 | Manual Override (1995-04-15)(Subacid)(AGA)\[G95] | Starts |
@@ -1142,13 +1144,13 @@
 | Maths Essay (1989)(Black Monks) | Starts |
 | Matrix's Little Dentro (1992-03-08)(LSD) | Starts |
 | Max Headroom Demo (1988)(Supra Soft Inc) | Starts |
-| Maxima (1993-04-23)(Scoopex)\[FFS] | **Does not start** |
+| Maxima (1993-04-23)(Scoopex)\[FFS] | Starts |
 | Maximum Overdrive (1990-01)(The Special Brothers) | Starts |
 | Maximum Overdrive (1993-11-05)(Rage)(AGA)(Disk 1 of 2) | Starts |
-| Maximum Overdrive 2 - The Emperor Strikes Back (1994-08)(Rage)(AGA)(Disk 1 of 3)\[A94#6] | **Black screen** |
+| Maximum Overdrive 2 - The Emperor Strikes Back (1994-08)(Rage)(AGA)(Disk 1 of 3)\[A94#6] | Starts |
 | Maxtro (1993-05-05)(Analog) | Starts |
 | Maxtro - Maxwell das Lamerschwein is Back (199x)(Mendrik) | Starts |
-| Mayday Resistance (1992-12-27)(Adict) | **Black screen** |
+| Mayday Resistance (1992-12-27)(Adict) | Starts |
 | McDonald Land Mini-Trainer (1992-10-28)(Chaos)\[h Warlock] | Starts |
 | Medley Relation (1990-12-29)(Treacl) | Starts |
 | Meet-Tro (1994)(Cybex - The Electronic Knights) | Starts |
@@ -1206,7 +1208,7 @@
 | Megademo 2 (1990)(Disorder) | Starts |
 | Megademo 2 (1990-12-29)(Budbrain Productions) | Starts |
 | MegaDemo 2 (1993-07-27)(Virtual Dimension)(Disk 1 of 2) | Starts |
-| Megademo 2 - Back to the Roots (1993)(Drix)\[zoom archive] | **Does not start** |
+| Megademo 2 - Back to the Roots (1993)(Drix)\[zoom archive] | Opens in your Workbench |
 | Megademo 3 (1989-01)(North Star - Fairlight)(Disk 1 of 2) | Starts |
 | Megademo 3 (1991)(Budbrain Productions)\[h Warlock] | Starts |
 | Megademo 3 (1991)(Fanatix)(Disk 1 of 2)\[h AMOS PD] | Starts |
@@ -1230,7 +1232,7 @@
 | Mekka Symposium 1997 demo (1997-03-28)(Jolly)(AGA) | Starts |
 | Mekkademo (1991-09-28)(Cyborx)(Disk 1 of 2) | Starts |
 | Melba (2001-04-16)(Appendix)(AGA)\[h BTTR] | Starts |
-| Melchior (1995-05-03)(Impact)(AGA)(Disk 1 of 2)\[HD] | **Does not start** |
+| Melchior (1995-05-03)(Impact)(AGA)(Disk 1 of 2)\[HD] | Opens in your Workbench |
 | Melee Intro, The (1993)(Arise)(AGA) | Starts |
 | Meltdown (1991-01)(Excellence - Absence)\[h BTTR] | Starts |
 | Melted Experience, The (1991-07)(The Electric Touch) | Starts |
@@ -1242,7 +1244,7 @@
 | Methylate (1994-03-29)(Focus Design) | Starts |
 | Metro (1992-04-20)(Parallax) | Starts |
 | Metro 2 (1992-05-24)(Parallax)\[errdms] | Starts |
-| Mibootie (2013-02-10)(Triad)\[boot intro] | **Black screen** |
+| Mibootie (2013-02-10)(Triad)\[boot intro] | Starts |
 | Mikro Bitti Demo (1993-03)(Black Jack) | Starts |
 | Millions (1993)(Beyond)(AGA)\[h Express PD] | Starts |
 | Mina 1 (1991-07-08)(Energy - Xerox) | Starts |
@@ -1253,12 +1255,12 @@
 | Mindfield (1997)(Mega Watts)(Disk 1 of 3) | Starts |
 | Mindflow (1994-08-06)(Stellar)(AGA)\[A94#1] | Starts |
 | Mindflux (2003-07)(Software Failure)(AGA)\[h BTTR] | Starts |
-| Mindprobe (1996)(The Black Lotus)(AGA)(Disk 1 of 2)\[HD]\[TP5#15] | **Does not start** |
+| Mindprobe (1996)(The Black Lotus)(AGA)(Disk 1 of 2)\[HD]\[TP5#15] | Opens in your Workbench |
 | Mindwarp (1993-06-10)(Team Hoi)(AGA)\[h] | Starts |
-| Mindwarp Megademo I (1988)(Mindwarp)\[h Amiga-Action]\[FFS] | **Does not start** |
+| Mindwarp Megademo I (1988)(Mindwarp)\[h Amiga-Action]\[FFS] | Starts |
 | Mindwarp Megademo II (1989-08-26)(Mindwarp - Alpha Flight) | Starts |
 | Mini Megademo (1992-01-20)(Doom UK) | Starts |
-| Mini-Demo (1989)(Paradise) | **Black screen** |
+| Mini-Demo (1989)(Paradise) | Starts |
 | Mint (1995-04-14)(Teenage Crime)(AGA)\[a rebuilt]\[G95#7] | Starts |
 | Mintro 4 (1992-01-06)(Plague)\[h BTTR] | Starts |
 | Minus 4 (2000)(Rave Network Overscan)(AGA)\[h BTTR] | Starts |
@@ -1289,9 +1291,9 @@
 | Mouse Ate the Cat, The (1992)(Trash)\[TP2#17] | Starts |
 | Move Any Mountain (1993-03)(Lazy Bones) | Starts |
 | Move the Mouse (1988-11)(Red Sector Inc)\[h Warlock] | Starts |
-| Move your Brain (1995-05-21)(Maniax)(AGA)\[HD] | **Does not start** |
+| Move your Brain (1995-05-21)(Maniax)(AGA)\[HD] | Opens in your Workbench |
 | Moviedemo 1 (19xx)(Addonic) | Starts |
-| Much Ado About Nothing (1994-12-27)(Duplo)(AGA)\[WB] | **Does not start** |
+| Much Ado About Nothing (1994-12-27)(Duplo)(AGA)\[WB] | Opens in your Workbench |
 | Multi Part Demo (1991-03-30)(Ecstasy) | Starts |
 | Multi-Cycle Delirium (1991)(Extensors) | Starts |
 | Multi-Parts Demo (1990-11)(Concept)\[h BTTR] | Starts |
@@ -1305,7 +1307,7 @@
 | My Mama is a Vampire (1994-10-30)(Duplo)(AGA)(Disk 1 of 2) | Starts |
 | MysPys (1992-03-01)(Equinox) | Starts |
 | Mysterious Mixture (1990)(Beyond Force)\[h Warlock] | Starts |
-| Mystic - The Demo (1995-12-28)(Mystic)(Disk 1 of 2)\[HD] | **Does not start** |
+| Mystic - The Demo (1995-12-28)(Mystic)(Disk 1 of 2)\[HD] | Opens in your Workbench |
 | Mystical Brine II (1993-08-31)(Voodoo Design) | Starts |
 | Mystical Crack Intro (1990)(Paradox)\[h Warlock] | Starts |
 
@@ -1342,7 +1344,7 @@
 | Nicky Bomb 2 Crack Intro (1992)(Paradox)\[h Warlock] | Starts |
 | Night Hunter Crack Intro (19xx)(TRSI)\[h Warlock] | Starts |
 | Nightcrawler (1992-10-07)(Equinox) | Starts |
-| Nightfall (1994)(Solitude)\[KS2.0] | **Does not start** |
+| Nightfall (1994)(Solitude)\[KS2.0] | Starts |
 | Ninja (1994)(Melon Dezign)\[KS2.0]\[TP4#7] | Starts |
 | Nitropac (1990)(Northstar - The Silents)\[h Warlock] | Starts |
 | Nitte! (1994-12-28)(Passion)(AGA)\[h BTTR] | Starts |
@@ -1355,10 +1357,10 @@
 | No Limit (1993-02)(Project A) | Starts |
 | No Limits BBS Intro (1991)(No Limits)\[h Warlock] | Starts |
 | No More Vectors (1992)(Triangle 3532)(Disk 1 of 2)\[TP2#13] | Starts |
-| No Name (19xx)(Mystic)(AGA)(Disk 1 of 2)\[HD] | **Does not start** |
+| No Name (19xx)(Mystic)(AGA)(Disk 1 of 2)\[HD] | Opens in your Workbench |
 | No Pain - No Gain (1991-05-09)(Genocide)\[h Warlock] | Starts |
 | No Prayors for the Living Death (1991-04)(Dominators) | Starts |
-| No Reality (1990)(Devils) | **Black screen** |
+| No Reality (1990)(Devils) | **Does not start** |
 | No Requiem (1995)(Mad Dogs)(AGA)(Disk 1 of 2) | Starts |
 | No Sleeping (1994-04-03)(Offence)\[h BTTR] | Starts |
 | No Transition (1995-03)(Ukonx) | Starts |
@@ -1366,15 +1368,15 @@
 | No-Refund! (1993-08-11)(Cybornetics)(Disk 1 of 2)\[inc. source code, AMOS] | Starts |
 | NoGood (1995-04-01)(Act)\[2Mb Chip] | Starts |
 | Noisejesus (2000)(Spaceballs)\[h BTTR] | Starts |
-| Non Stop (1994)(Dual Crew - Shining)(AGA)\[h BTTR] | **Black screen** |
-| Nonsens (1995-11-30)(Humbugs)\[KS2.04] | **Black screen** |
+| Non Stop (1994)(Dual Crew - Shining)(AGA)\[h BTTR] | **Does not start** |
+| Nonsens (1995-11-30)(Humbugs)\[KS2.04] | Starts |
 | Noodle Box (2016-09-03)(Y-Crew) | Starts |
 | North Star Mega-Demo-Disk 1 (1988)(North Star) | Starts |
 | North Star Mega-Demo-Disk 2 (1988-09)(North Star - Fairlight) | Starts |
 | Norwegian Division Demo (1989-04-30)(Computerbrains Cracking Service - Defjam - Spreadpoint)\[h Warlock] | Starts |
 | Nosense (1990-06-05)(The Link) | Starts |
 | Nostalgia (1995-05-07)(Outlaws) | Starts |
-| Nude (1996-10-20)(Puzzle)(AGA)(Disk 1 of 2)\[HD] | **Does not start** |
+| Nude (1996-10-20)(Puzzle)(AGA)(Disk 1 of 2)\[HD] | Opens in your Workbench |
 | Nuke (1992-07-24)(Genocide)\[h Warlock] | Starts |
 | Nutzlos (1993-10-05)(Arise)\[h Warlock] | Starts |
 
@@ -1383,8 +1385,8 @@
 | Demo | Result |
 |---|---|
 | Obvious Disaster - Final Version (1991-01)(Phenomena)\[h Subway PD] | Starts |
-| Ocaso del Payaso, El (1995)(Goblins)(AGA)(Disk 1 of 2) | **Does not start** |
-| Ocean (2001-04-16)(Gunnars Farvebio)(AGA)\[h BTTR] | **Black screen** |
+| Ocaso del Payaso, El (1995)(Goblins)(AGA)(Disk 1 of 2) | Opens in your Workbench |
+| Ocean (2001-04-16)(Gunnars Farvebio)(AGA)\[h BTTR] | Starts |
 | Octarock-3D (1991-10)(Alex Van Starrex)\[WB] | Starts |
 | Ode to Triace (2015-07-05)(OCS-Farts) | Starts |
 | Odelsgutt 2 (1993-07-30)(Paramount Productions) | Starts |
@@ -1393,7 +1395,7 @@
 | Odyssey v1.1c - Update disk & HD Install (1992)(Alcatraz) | Starts |
 | Offbeat (1999)(Loveboat)(AGA)\[h BTTR] | Starts |
 | Official Invitation for Eastern Conference 93 (1993-02-25)(Energy - Manitou - Scoopex)\[h Warlock] | Starts |
-| Official South Sealand '96 Amiga Invitation Demo, The (1996)(XTM Prods)\[HD] | **Does not start** |
+| Official South Sealand '96 Amiga Invitation Demo, The (1996)(XTM Prods)\[HD] | Opens in your Workbench |
 | Official Starting, The (1990)(Dictators) | Starts |
 | Offworld 1 Intro (2000)(Reason)(AGA)\[h BTTR] | Starts |
 | Oh No! (1992-02)(Beyond Force)\[h Warlock] | Starts |
@@ -1479,7 +1481,7 @@
 | Phobos (1994)(Cydonia)\[h BTTR] | Starts |
 | Phorce - Zero Gravity 2 Remix (1997-06-08)(Scoopex)(AGA)\[h BTTR] | Starts |
 | Phucker (1994-08-19)(The Black Lotus) | Starts |
-| Piece of Mind (1992-07-24)(Nikki Corruptions) | **Black screen** |
+| Piece of Mind (1992-07-24)(Nikki Corruptions) | Starts |
 | Pimple Bombin (1991-06-08)(Equinox) | Starts |
 | Pimpuls (1994-07-28)(FunBlazCrova)(AGA) | Starts |
 | Pink Floyd - The Wall (1991)(Split-dimension - Caltec)(Disk 1 of 6) | Starts |
@@ -1496,13 +1498,13 @@
 | Plasmutex (1991-05)(The Flame Arrows) | Starts |
 | Plastic Messiah (1993-07-30)(Carillon and Cyberiad)\[h Warlock] | Starts |
 | Pleasure Trip (1992-04-18)(LSD) | Starts |
-| Pluss (2000)(Ephidrena)\[h BTTR]\[KS2.0] | **Black screen** |
+| Pluss (2000)(Ephidrena)\[h BTTR]\[KS2.0] | Starts |
 | PMC Megademo, The (1989-08-12)(Pure Metal Coders) | Starts |
 | Point Zero (1998)(Mawi)(AGA)\[h BTTR] | Starts |
 | Poliittinen Kannanotto (1993-12-13)(Limbo)\[h Warlock] | Starts |
 | Polishkitchen (2001)(Spaceballs)(AGA)\[h BTTR] | Starts |
 | Popjunkie (1999)(Spaceballs)(AGA)\[h BTTR] | Starts |
-| Portentous Tale (1994)(Flying Cows Inc) | **Black screen** |
+| Portentous Tale (1994)(Flying Cows Inc) | Starts |
 | Positive Logic (1993-07-24)(Fifth Generation) | Starts |
 | Possessed Megademo (1990-06-19)(Possessed)(Disk 1 of 2) | Starts |
 | Possible (1999)(Appendix)(AGA)\[h BTTR] | Starts |
@@ -1530,10 +1532,10 @@
 | Prism Vectors (1991-12-07)(Surprise! Productions - TRSI)\[h BTTR] | Starts |
 | Prison BBS Intro (1993-02)(Infect) | Starts |
 | Programerade Buggar (1993-08-08)(Vomit) | Starts |
-| Prohibition (1996)(WhelPz)\[WB]\[Summer Party Pozman 96] | **Does not start** |
+| Prohibition (1996)(WhelPz)\[WB]\[Summer Party Pozman 96] | **Stops at the AmigaDOS prompt** |
 | Project 42 (1999)(Corrosion)(AGA)\[h BTTR] | Starts |
 | Project Alpha (1994)(D. Hough - K. Moore)(AGA)(Disk 1 of 6) | Starts |
-| Projectile (1995-08-21)(Plasma Pictures)\[FFS] | **Does not start** |
+| Projectile (1995-08-21)(Plasma Pictures)\[FFS] | Starts |
 | Proklive (1998)(Ozone - Network)(AGA)\[h BTTR] | Starts |
 | Promotion - Joined Ihr Schweine (1993-12)(Infect) | Starts |
 | Propaganda (1992)(Desire)\[h BTTR] | Starts |
@@ -1550,7 +1552,7 @@
 | Public Enemy 1993 (1993)(Public Enemy)\[KS 2.0] | Starts |
 | Pulling the Trigger (1991-04-28)(Palace) | Starts |
 | Pulp Fiction (1995-08-30)(Damage)(AGA)\[IO95#3] | Starts |
-| Pung Brack (199x)(Kalle&Tompa)\[AMOS] | **Does not start** |
+| Pung Brack (199x)(Kalle&Tompa)\[AMOS] | Starts |
 | Punishment, The (1991-12-27)(Syntex) | Starts |
 | Pure Style (1993-07-10)(Arise) | Starts |
 | Pure Style v1.1 (1993-07-10)(Arise) | Starts |
@@ -1558,7 +1560,7 @@
 | Push - Die Erste Invasion (1999)(Extreme)(AGA) | Starts |
 | Puuro (1992-12-28)(Complex)\[h Warlock] | Starts |
 | Puzzled (1990-01-06)(Dual Crew)\[h Warlock] | Starts |
-| Pyt (1995)(Subacid)(AGA)(Disk 1 of 4)\[HD]\[SS95#1] | **Does not start** |
+| Pyt (1995)(Subacid)(AGA)(Disk 1 of 4)\[HD]\[SS95#1] | Opens in your Workbench |
 
 ## Q
 
@@ -1592,18 +1594,18 @@
 | RamJam (1996)(Luca Elia - Randy - Scorpik)\[68020] | Starts |
 | Random Syntax Party Demo (2007-08)(Syntax Party Crew) | Starts |
 | Rap around the Clock (1991)(Extend) | Starts |
-| Rap Demo, The (1996)(Virus)\[KS2.0]\[G96#11] | **Black screen** |
+| Rap Demo, The (1996)(Virus)\[KS2.0]\[G96#11] | Starts |
 | Rape Em All (1991-07-25)(Equinox) | Starts |
 | Rapid House BBS Intro (1991-06-11)(Equinox) | Starts |
 | Rasters Magic (1988-05-23)(Megaforce) | Starts |
 | Rational Prodigy (1992)(Analogy) | Starts |
-| Ratman Demo, The (1990-03-08)(Prong)\[KS2.0] | **Black screen** |
+| Ratman Demo, The (1990-03-08)(Prong)\[KS2.0] | Starts |
 | Rave Hour (1994)(Doom)(AGA) | Starts |
 | Raven (1998)(ERS 98)(AGA) | Starts |
 | Raw (1992)(Plague)\[h BTTR] | Starts |
 | Raw Copy 1.3 Crack Intro (19xx)(Vertigo)\[h Warlock] | Starts |
-| Rayworld (1993-10-23)(Deform - Investation)(AGA)(Disk 1 of 3) | **Asks for a disk** |
-| Razor's Edge, The (1991-07-20)(Syntex)(fr)\[FFS] | **Does not start** |
+| Rayworld (1993-10-23)(Deform - Investation)(AGA)(Disk 1 of 3) | Starts, then asks for its next disk |
+| Razor's Edge, The (1991-07-20)(Syntex)(fr)\[FFS] | Starts |
 | Razorback (2000)(Reason)(AGA) | Starts |
 | Reach for the Skies Crack Intro (1992)(Melon Dezign)\[h zebra3.org] | Starts |
 | Real 40K (1993-12-27)(Lego)\[h ALE]\[KS2.0] | Starts |
@@ -1615,12 +1617,12 @@
 | Recruitment (1994-12-11)(Maniacs) | Starts |
 | Red and Blue BBS Intro (1993-07-22)(Equinox) | Starts |
 | Red Planet (1994-07-22)(Cydonia)\[h BTTR] | Starts |
-| Reductio Ad Absurdum (1992)(Noice)\[TP2#18] | **Does not start** |
+| Reductio Ad Absurdum (1992)(Noice)\[TP2#18] | Starts |
 | Regeneration (1992)(Digital Artists Inc.) | Starts |
 | Remedy (19xx)(Etilik)\[KS2.0] | Starts |
 | Requiem (1993-02)(Advanced Artists - Arkham) | Starts |
 | Rerun (1995)(Cydonia)\[h BTTR] | Starts |
-| Reservoir Dogs (1994)(Faculty X)(AGA)(Disk 1 of 4)\[6 Meg] | **Asks for a disk** |
+| Reservoir Dogs (1994)(Faculty X)(AGA)(Disk 1 of 4)\[6 Meg] | Starts, then asks for its next disk |
 | RESETkani 2015 Invitation (2015-04-04)(Artway - D.T.A. Software Studio) | Starts |
 | Response (1995-04-15)(Avalon)(AGA)\[G95#2] | Starts |
 | Restricted (1994-03-15)(Cadaver) | Starts |
@@ -1729,7 +1731,7 @@
 | Skandal (1994-11-30)(Desire)(AGA)\[h BTTR] | Starts |
 | Skizzo Demo (1991-09-29)(GNU Design)(Disk 1 of 2) | Starts |
 | Skizzo Demo 2 (1993-05-29)(GNU Design)(Disk 1 of 4) | Starts |
-| Skummeltro (1994-12-27)(Disaster)\[WB] | **Does not start** |
+| Skummeltro (1994-12-27)(Disaster)\[WB] | Opens in your Workbench |
 | Skunktro #10 (1993)(Skunk) | Starts |
 | Skyhigh (1990-10-05)(Pure Metal Coders) | Starts |
 | Skyline Intro, The (1988)(Alcatraz - The Softkiller Crew)\[h Warlock] | Starts |
@@ -1738,7 +1740,7 @@
 | Slaughter (1993)(Delight) | Starts |
 | Slaughter House Mega Demo, The (19xx)(Speed Kid) | Starts |
 | Sleeping Bag (1990)(Horizon) | Starts |
-| Slow Motion (1996)(Focus Design)(AGA)(Disk 1 of 2)\[TP5] | **Does not start** |
+| Slow Motion (1996)(Focus Design)(AGA)(Disk 1 of 2)\[TP5] | Opens in your Workbench |
 | Small Contribution to Xmas Conference in Aars Denmark, A (1992)(Union)\[h Warlock] | Starts |
 | Small Demo (1992-10-12)(Atomic)\[h Warlock] | Starts |
 | Small Party Demo (1989-06-28)(Dexion)\[h Warlock] | Starts |
@@ -1780,7 +1782,7 @@
 | Space Dots (1990)(Razor 1911)\[h Warlock] | Starts |
 | Space Lamer (1996)(Igitt 486)\[68020]\[SS96#11] | Starts |
 | Space Onion (2013-02-10)(Loonies)\[boot intro] | Starts |
-| Spanish Fly (1995-03-12)(Intruders)\[FFS] | **Does not start** |
+| Spanish Fly (1995-03-12)(Intruders)\[FFS] | Starts |
 | Sparklingbluearcticlight (1999)(Spaceballs)(AGA)\[Fast CPU - 16Mb] | Starts |
 | Spasmania (2002)(Spaceballs)(AGA)\[h BTTR] | Starts |
 | Spawn (1997)(Appendix)(AGA)\[h BTTR] | Starts |
@@ -1793,14 +1795,14 @@
 | Spoletium 2 (1999)(Darkage)(AGA)\[h BTTR] | Starts |
 | SpriteTro (1994-01-17)(Damage)\[h Warlock] | Starts |
 | Spydeberg Party Demo (1989-02-25)(Magic Circle)\[h Warlock] | Starts |
-| Stag - The Next Generation (1997)(Hack'n'Trade)(Disk 1 of 2)\[v HNY 96]\[HD]\[XXX] | **Does not start** |
+| Stag - The Next Generation (1997)(Hack'n'Trade)(Disk 1 of 2)\[v HNY 96]\[HD]\[XXX] | Opens in your Workbench |
 | Star Trek 6 and a Half (1993)(PowerAnims)(Disk 1 of 2) | Starts |
 | Star-Chars (1990)(Alpha Flight)\[h Warlock] | Starts |
 | Starblade Crack Intro (19xx)(Paradox)\[h Warlock] | Starts |
 | Starfield Control (1990)(Paradox)\[h Warlock] | Starts |
 | Starlight Megademo (1991)(Starlight) | Starts |
 | Starline Megademo 1 (1989)(Starline) | Starts |
-| Stars of Another Sky (1998-04-12)(Spaceballs)(AGA)\[h BTTR] | **Stops at the AmigaDOS prompt** |
+| Stars of Another Sky (1998-04-12)(Spaceballs)(AGA)\[h BTTR] | Starts |
 | Starscreams Boot-demo (1990)(Endless Piracy) | Starts |
 | Starvex (1990-11)(Razor 1911)\[h Warlock] | Starts |
 | State of Mind (1993-06-07)(Chaos) | Starts |
@@ -1815,8 +1817,8 @@
 | Still Hating (1991-03)(Beyond Force)\[h Warlock] | Starts |
 | Straff (2013-03-31)(Spaceballs) | Starts |
 | Strange Features (1992)(Creator) | Starts |
-| Stravos Starwars (1995)(Dangerous Darkys)(AGA)(Disk 1 of 3)\[HD]\[G95#6] | **Does not start** |
-| Strip-Tease (1993)(Union)\[INTELOUTSIDE] | **Stops at the AmigaDOS prompt** |
+| Stravos Starwars (1995)(Dangerous Darkys)(AGA)(Disk 1 of 3)\[HD]\[G95#6] | Opens in your Workbench |
+| Strip-Tease (1993)(Union)\[INTELOUTSIDE] | Starts |
 | Structured Insanity (1991)(Fanatix) | Starts |
 | Stunner Dentro (1991-02-23)(Scoopex)\[h Warlock] | Starts |
 | Styxmo - Ze Retour (1991-12)(Symbiosis) | Starts |
@@ -1840,7 +1842,7 @@
 | Superfrog Crack Intro (1993)(Crystal - Melon Dezign) | Starts |
 | Supreman (1994-11-15)(Byterapers)\[KS2.0] | Starts |
 | Suqadrium (1993-11-13)(Legacy) | Starts |
-| Surprise! - Issue 1 (1997)(Whelpz)\[FFS-DC] | **Does not start** |
+| Surprise! - Issue 1 (1997)(Whelpz)\[FFS-DC] | Starts |
 | Surrealism (1993-04-03)(Andromeda)\[h BTTR] | Starts |
 | Sushi Boyz (2015-04-06)(Ghostown) | Starts |
 | Suspect's 1st (1990)(Extensors) | Starts |
@@ -1852,7 +1854,7 @@
 | Swedish Members Intro (19xx)(Cascade)\[h Warlock] | Starts |
 | Swirl (2015-11-21)(Darklite - Loonies)(AGA)\[bootro] | Starts |
 | Swiss Internal Meeting Intro (1991-07-02)(Equinox) | Starts |
-| Symbolia (19xx)(Access)(AGA)(Disk 1 of 2)\[HD] | **Does not start** |
+| Symbolia (19xx)(Access)(AGA)(Disk 1 of 2)\[HD] | Opens in your Workbench |
 | Symposium '96 Invite (1996)(Polka Brothers)(AGA) | Starts |
 | Synaptic (1993)(Paradise) | Starts |
 | Syndrome (1994-12-29)(Balance)(AGA)\[TP4#14] | Starts |
@@ -1917,12 +1919,12 @@
 | Timur Lenk (2003)(Ephidrena - Spaceballs)(AGA)\[h BTTR] | Starts |
 | Ting (1993-08-01)(Movement)\[h Warlock] | Starts |
 | Tinnitus (1998-12-27)(Iris)(AGA)\[h BTTR] | Starts |
-| Tint 68040 Fix (19xx)(Ram Jam)\[WB] | **Does not start** |
+| Tint 68040 Fix (19xx)(Ram Jam)\[WB] | Opens in your Workbench |
 | Tiny Intro at Rendezvous '93 (1993-07-31)(Iris) | Starts |
 | Tirottel (19xx)(Maizelmaennchen Produktion) | Starts |
 | Titanic Demo (19xx)(Pisteurs)(fr) | Starts |
 | TMC is Jarig (2015-08-04)(Amiga Birthday Committee) | Starts |
-| To the Extreme (1994)(Freestyle Designs)(AGA) | **Black screen** |
+| To the Extreme (1994)(Freestyle Designs)(AGA) | **Does not start** |
 | To-Be-In (1994-05-05)(Mellow)(AGA) | Starts |
 | Today (2015-04-05)(Amiga Birthday Committee) | **Stops at the AmigaDOS prompt** |
 | Today is Sunday (1994-12-28)(Psykotrope)(AGA)\[h BTTR] | Starts |
@@ -1930,11 +1932,11 @@
 | Tools for Fools Intro (1991-08-13)(Equinox) | Starts |
 | Tools for Fools, 2nd Intro (1991-11-07)(Equinox) | Starts |
 | Tools for Poors (1991-09-14)(Equinox) | Starts |
-| Tooth Brush Part I (1994-09)(Cryptoburners - Dreamdealers - Sanity)\[FFS] | **Does not start** |
+| Tooth Brush Part I (1994-09)(Cryptoburners - Dreamdealers - Sanity)\[FFS] | Starts |
 | Tooth Brush Part III (1994-12-27)(Cryptoburners - Dreamdealers)(AGA)(Disk 1 of 2)\[TP4#21] | Starts |
 | Tornado of Souls (1993)(Animators) | Starts |
 | Torque (1998-02-06)(Scoopex)(AGA)\[h BTTR] | Starts |
-| Tortured Chips (1995)(Mellow)(Disk 1 of 2)\[WB] | **Does not start** |
+| Tortured Chips (1995)(Mellow)(Disk 1 of 2)\[WB] | Opens in your Workbench |
 | Total Confusion (1991-05)(Utopia) | Starts |
 | Total Confusion (1993)(Amigos)\[AMOS] | Starts |
 | Total Deception (1992-03-14)(Cyborx) | Starts |
@@ -1949,7 +1951,7 @@
 | Tractorbeam (1996)(The Black Lotus)(AGA)\[h BTTR] | Starts |
 | Traders Paradise BBS Intro (1993-03-23)(Equinox) | Starts |
 | Traditional, The (1992-12-28)(Overkill) | Starts |
-| Traitor (1994-11-12)(Ladybird Design)(AGA) | **Black screen** |
+| Traitor (1994-11-12)(Ladybird Design)(AGA) | Starts |
 | Transfusion (1993-07-30)(Extacy) | Starts |
 | Transmit 035 (19xx)(Cascade)\[h Warlock] | Starts |
 | Trash System (1994-06-10)(Antarkos)\[KS2.0] | Starts |
@@ -1973,7 +1975,7 @@
 
 | Demo | Result |
 |---|---|
-| ULI Megademo I (199x)(United Lamers Inc) | **Does not start** |
+| ULI Megademo I (199x)(United Lamers Inc) | Starts |
 | ULI Megademo II (199x)(United Lamers Inc) | Starts |
 | Ultimate Fx (1990)(Goldfire) | Starts |
 | Underground (1994-04-23)(Isch Crew)(AGA) | Starts |
@@ -1982,7 +1984,7 @@
 | United Forces Megademo 2 (1989-07-29)(United Forces) | Starts |
 | Universal Pictures (1989)(Unique) | Starts |
 | Unknown Territory (1991)(Axis) | Starts |
-| Unnamed (1995-05-21)(Delta 9)(AGA)\[WB]\[68030] | **Does not start** |
+| Unnamed (1995-05-21)(Delta 9)(AGA)\[WB]\[68030] | Opens in your Workbench |
 | Unnatural Forces (1993)(Creator) | Starts |
 | Unusual Suspects (2014-09-02)(Mandarine - Mankind) | Starts |
 | Upn'x (1998)(Appendix)(AGA)\[h BTTR] | Starts |
@@ -2024,7 +2026,7 @@
 | VF Party Demo (1989-12-09)(Cascade)\[h Warlock] | Starts |
 | Vi Elsker Darkhawk (1996)(Depth)(AGA)\[SS96#7] | Starts |
 | Vibrations (1993-04-08)(Zenith) | Starts |
-| Victims of the Future (199x)(Syntex) | **Black screen** |
+| Victims of the Future (199x)(Syntex) | Starts |
 | Victory (1993)(Headway) | Starts |
 | Vidar (1989-02)(Magic Circle)\[h Warlock] | Starts |
 | Virtual Intelligence (1991)(Horizon) | Starts |
@@ -2034,7 +2036,7 @@
 | Vision (1995)(Oxygene)(AGA)(Disk 1 of 2)\[TP5#2] | Starts |
 | Vision Megademo IV (1990-01-06)(Vision) | Starts |
 | Vital (1994-04-16)(Mystic)(AGA) | Starts |
-| Vivat Slovakia (1995)(Vektronik)(AGA)(Disk 1 of 2) | **Asks for a disk** |
+| Vivat Slovakia (1995)(Vektronik)(AGA)(Disk 1 of 2) | Starts, then asks for its next disk |
 | Volcano (1993-11-05)(Disknet)(AGA) | Starts |
 | Volume up Multimix (1994)(FBI)(AGA)(Disk 1 of 2) | Starts |
 | Vortex 42 Megademo 1 (1988-05-15)(Vortex 42) | Starts |
@@ -2066,7 +2068,7 @@
 | We Shave Ass (1994-03-05)(Razor 1911) | Starts |
 | We Will Smash U (1994)(TRSI) | Starts |
 | We're doing the Charts (1994-02-10)(Nebula)\[h BTTR] | Starts |
-| Wein, Weib, Pillen und Gesang (1994-12-25)(MDMA) | **Black screen** |
+| Wein, Weib, Pillen und Gesang (1994-12-25)(MDMA) | Starts |
 | Weird Pack (1990)(Ecstasy)\[h Warlock] | Starts |
 | Welcome Intro (19xx)(Cascade)\[h Warlock] | Starts |
 | Welcome to our World (2000)(Darkage)(AGA)\[h BTTR] | Starts |
@@ -2075,10 +2077,10 @@
 | What a Rush! (1991)(Bronx) | Starts |
 | What an Experience (1994)(Humane - Vanity)\[h BTTR] | **Stops at the AmigaDOS prompt** |
 | When a Tree is Circuitless Graph (1991-02)(Zero Defects) | Starts |
-| Where Is My Conscience (1994-04-24)(Melon Dezign)\[h zebra3.org]\[FFS] | **Does not start** |
+| Where Is My Conscience (1994-04-24)(Melon Dezign)\[h zebra3.org]\[FFS] | Starts |
 | Whigfield - Saturday Night (19xx)(Sadeness)(AGA)\[XXX] | Starts |
 | Whiskey Sunrize (1993-06-01)(Phokuz)\[h Warlock] | Starts |
-| White X-Mas (1992)(Atomic)(de)\[h Pazza]\[FFS] | **Does not start** |
+| White X-Mas (1992)(Atomic)(de)\[h Pazza]\[FFS] | Starts |
 | Who Cares Demo, The (1991)(Axis) | Starts |
 | Who the F... (1994-07-30)(Maniacs) | Starts |
 | Who the Hell is Smellion's Party '95 (1995)(Hollywood' Pussy)(AGA) | Starts |
@@ -2086,12 +2088,12 @@
 | Wild Beast (1989)(Beyond Force)\[h Warlock] | Starts |
 | Wild Copper's Megalo Demos (1988-07-12)(Wild Copper)(preview) | Starts |
 | Wild Thing (1993-07-30)(Stellar)\[h Warlock] | Starts |
-| Wild Things (19xx)(Trogs)(Disk 1 of 4)\[WB] | **Does not start** |
+| Wild Things (19xx)(Trogs)(Disk 1 of 4)\[WB] | Opens in your Workbench |
 | Wild Tremlo (19xx)(Wild Copper)\[h Warlock] | Starts |
 | Wildfire (1993-08-05)(Seven Awards)\[ECC#11] | Starts |
 | Wildstock '95 Party Invitation Intro (1995)(Absolute!)(AGA) | Starts |
-| Wildstock '95 Party Invitation Intro (19xx)(Beast - Rack - Scorpik - Teroplex)\[WB] | **Does not start** |
-| Wind It up Megamix 93 (1993)(Xymox Project) | **Black screen** |
+| Wildstock '95 Party Invitation Intro (19xx)(Beast - Rack - Scorpik - Teroplex)\[WB] | Opens in your Workbench |
+| Wind It up Megamix 93 (1993)(Xymox Project) | Starts |
 | Wit (1994-03-06)(Freezers) | Starts |
 | With Style (1997)(Haujobb)(AGA)\[h BTTR] | Starts |
 | Woo (1994)(Dual Format) | Starts |
@@ -2104,21 +2106,21 @@
 | World of Confusion (1993-05-29)(Vomit)(Disk 1 of 2)\[TCC#4] | Starts |
 | Worldness X (1991-10-19)(Action) | Starts |
 | Wormhole (1995-04-11)(Complex)\[h BTTR]\[68020] | Starts |
-| Worst Television (1994-03)(Tonic)\[FFS] | **Does not start** |
+| Worst Television (1994-03)(Tonic)\[FFS] | Starts |
 | Wx-Co 123 (1999)(Replay)(AGA) | Starts |
 
 ## X
 
 | Demo | Result |
 |---|---|
-| X (1995)(Lacers)\[HD] | **Does not start** |
+| X (1995)(Lacers)\[HD] | Opens in your Workbench |
 | X'Mas Demo (1993-12-11)(Extacy) | Starts |
 | X-Copy Demo (19xx)(Draco) | Starts |
 | X-Mas Conference Pack (1990-12-31)(Dexion) | Starts |
 | X-Orgasm (1995-08-17)(Syndrome)(AGA) | Starts |
 | X-Ray Megademo (1991)(X-Ray) | Starts |
 | X-TacticMutantEngine (1995)(Ram Jam)(AGA) | Starts |
-| Xenium (1992-03-28)(Old Bulls)\[FFS] | **Does not start** |
+| Xenium (1992-03-28)(Old Bulls)\[FFS] | Starts |
 | Xenomorphs (1989-08)(Scoopex)\[h Warlock] | Starts |
 | Xerox (1988)(Cascade 1733)\[h Warlock] | Starts |
 | Xerox Crack Intro (1990-05-31)(Extensors) | Starts |
@@ -2128,7 +2130,7 @@
 | Xmas Special (1993)(Damage)\[KS2.0]\[TP3#21] | Starts |
 | XR-35 Crack Intro (1988)(Tristar)\[h Warlock] | Starts |
 | XS - Excess (1993-08-05)(Reflex)\[ECC#4] | Starts |
-| Xybernection (1994-11)(Sector 7) | **Does not start** |
+| Xybernection (1994-11)(Sector 7) | Starts |
 
 ## Y
 
@@ -2149,7 +2151,7 @@
 | Zero Gravity III (1997-08-08)(Scoopex)(AGA)\[h BTTR] | Starts |
 | Zeus Megademo (19xx)(Zeus) | Starts |
 | Zhembar (1990-07-07)(Supplex) | Starts |
-| Zif (1995)(Parallax)(AGA)(Disk 1 of 2)\[HD]\[A95#1] | **Does not start** |
+| Zif (1995)(Parallax)(AGA)(Disk 1 of 2)\[HD]\[A95#1] | Opens in your Workbench |
 | Zimbabwe (1995-11)(Bizarre Arts)(AGA) | Starts |
 | Zinko - The Sign (1994)(Polka Brothers)(AGA) | Starts |
 | Zool Crack Intro (1992)(Melon Dezign)\[h zebra3.org] | Starts |

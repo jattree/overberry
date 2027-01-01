@@ -128,10 +128,8 @@ You can put the stock firmware back at any time from the backup of your unit. We
 
 ## Known issues
 
-- A few titles are slow in places. On CD32, the menu of Disposable Hero was at 53% and the forest level of The Adventures of Flink at 94 to 97%, both timed
-  before the processor went from 1320 to 1488 MHz.
-- Hostages needs exact timing for now, and its intro and menu run at about half speed. The [cause is found](https://github.com/jattree/overberry/issues/16), and it will run
-  the normal way after an update.
+- A few titles are slow in places. The menu of Disposable Hero on CD32, for one, runs at about 60% of full speed, while its levels are at 100%. The others that we know of are in
+  [What runs on OverBerry](COMPATIBILITY.md).
 
 Everything we are working on, with progress, is in the [list of issues](https://github.com/jattree/overberry/issues).
 **[What runs on OverBerry](COMPATIBILITY.md):** more than 10,000 WHDLoad packages, floppy titles, CD32 discs and demos tried, and more than 130 timed on a real A1200, with the progress we are making.

@@ -3,14 +3,15 @@
 | | Tried | Start | List |
 |---|---|---|---|
 | **WHDLoad packages** | 4,007 | **3,998 (99.8%)** | [Every package](COMPATIBILITY-WHDLOAD.md) |
-| **Floppy titles** | 4,354 | **4,146 (95.2%)** | [Every title](COMPATIBILITY-FLOPPIES.md) |
+| **Floppy titles** | 4,354 | **4,234 (97.2%)** | [Every title](COMPATIBILITY-FLOPPIES.md) |
 | **CD32 discs** | 208 | **208 (100.0%)** | [Every one](COMPATIBILITY-CD32.md) |
-| **Demos** | 2,026 | **1,878 (92.7%)** | [Every one](COMPATIBILITY-DEMOS.md) |
+| **Demos** | 2,026 | **1,954 (96.4%)** | [Every one](COMPATIBILITY-DEMOS.md) |
 
 We start each one in OverBerry's emulator on a computer, set up as the A1200 would be, press its buttons, and check that it gets to its picture. It is a
 test of what starts, not of whole games played to the end, and it does not check that every picture is drawn right. For some games we did: [pictures compared](#pictures-compared-with-an-exact-a1200).
 
-About 40 of the demos that do not start are disks to install on a hard disk or to run from Workbench. About 100 of the floppies that do not start need Workbench first ([issue 18](https://github.com/jattree/overberry/issues/18)).
+99 more floppies and 44 more demos have no start of their own: they are made to be opened from Workbench, or to be installed. Since 0.9.117 they
+come up in your own Workbench ([issue 18](https://github.com/jattree/overberry/issues/18)). With 0.9.108 4,146 floppies and 1,878 demos start.
 
 ## Progress on a real THE A1200
 
@@ -32,18 +33,18 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Shadow Fighter | WHDLoad v1.0 AGA 0203 | 49 to 51% (21 Dec) | **100%** | 7 to 10 short gaps in 78 s | 62 | 23 Dec |
 | Soccer Kid | WHDLoad v2.1 AGA 1150 | 50 to 59% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
 | State of the Art | Demo | 50% (21 Dec) | **100%** | Clean | 101 | 29 Dec |
-| Alien Breed 3D Demo Latest Demo | WHDLoad v1.0 AGA | 51% starting up (20 Dec) | **98%** | 23 short gaps in 24 s | 74 | 23 Dec |
+| Alien Breed 3D Demo Latest Demo | WHDLoad v1.0 AGA | 51% starting up (20 Dec) | **99%** | 15 short gaps in 81 s | 0.9.108 | 31 Dec |
 | Brian The Lion | WHDLoad v2.0 AGA 0843 | 56 to 63% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Second Samurai | WHDLoad v1.3a AGA 1624 | 57 to 58% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
 | Jim Power | WHDLoad v3.3 0068 | 57% (21 Dec) | **100%** | Clean | 78 | 24 Dec |
-| Unreal | WHDLoad v1.2 0033 | 58% (22 Dec) | **98%** | 33 short gaps in 24 s | 71 | 23 Dec |
+| Unreal | WHDLoad v1.2 0033 | 58% (22 Dec) | **99%** | 27 short gaps in 101 s | 0.9.108 | 31 Dec |
 | James Pond 3 | WHDLoad v2.1 AGA 0688 | 63 to 65% (21 Dec) | **100%** | None in play, 50 short gaps before it | 76 | 24 Dec |
 | Leander | WHDLoad v2.5 0496 | 64 to 66% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Chaos Engine | WHDLoad v2.1 AGA 1324 | 66 to 67% (21 Dec) | **100%** | None in play, 9 short gaps before it | 76 | 24 Dec |
 | Ultimate X Treme Racing | WHDLoad v1.1 AGA CD | 68% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
 | X Treme Racing | WHDLoad v1.1 AGA 0164 | 68% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
 | X Treme Racing&Data Disks | WHDLoad v1.1 AGA 0164&1807 | 69% starting up (20 Dec) | **100%** | 2 short gaps in 24 s | 74 | 23 Dec |
-| Breathless | WHDLoad v1.1 AGA 0178 | 65 to 67% (21 Dec) | **95%** | 71 short gaps in 24 s | 74 | 23 Dec |
+| Breathless | WHDLoad v1.1 AGA 0178 | 65 to 67% (21 Dec) | **100%** | Clean | 0.9.108 | 31 Dec |
 | Gloom | WHDLoad v1.4 1330 | 73% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
 | 9 Fingers | Demo | 72% (21 Dec) | **99 to 100%** | 8 short gaps in 110 s | 101 | 29 Dec |
 | Roadkill | WHDLoad v2.2-B AGA 1108 | 74 to 76% (21 Dec) | **100%** | 1 short gap in 25 s of play, 66 before it | 76 | 24 Dec |
@@ -53,12 +54,12 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Lion King | WHDLoad v1.0 AGA 0527 | 84 to 92% (21 Dec) | **100%** | Clean | 63 | 23 Dec |
 | Out Run Amiga Edition | WHDLoad v1.4 AGA | 85% starting up (20 Dec) | **100%** | Clean | 74 | 23 Dec |
 | Oscar | WHDLoad v2.5 AGA 1095 | 86 to 100% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
-| Kid Chaos | CD32 | 86% (23 Dec) | **100%** | Clean | 90 | 26 Dec |
+| Kid Chaos | CD32 | 86% (23 Dec) | **100%** | 1 short gap in 120 s | 0.9.108 | 31 Dec |
 | Breathless Demo | WHDLoad v1.1 AGA | 87% starting up (20 Dec) | **100%** | 3 short gaps in 24 s | 74 | 23 Dec |
-| Flink | CD32 | 84% (22 Dec) | **94 to 100%** | 54 short gaps in 120 s | 90 | 26 Dec |
+| Flink | CD32 | 84% (22 Dec) | **100%** | 4 short gaps in 118 s | 0.9.108 | 31 Dec |
 | Super Stardust | WHDLoad v1.2 AGA 0175 | 91 to 98% (21 Dec) | **100%** | Clean | 71 | 23 Dec |
 | Street Racer | WHDLoad v2.0 AGA CD | 92% starting up (20 Dec) | **100%** | 2 short gaps in 24 s | 74 | 23 Dec |
-| Wheels On Fire | WHDLoad v1.0 AGA | 76% starting up (20 Dec) | **83%** | 258 short gaps in 24 s | 74 | 23 Dec |
+| Wheels On Fire | WHDLoad v1.0 AGA | 76% starting up (20 Dec) | **92%** | 250 short gaps in 98 s | 0.9.108 | 31 Dec |
 | Lionheart | WHDLoad | 96% (22 Dec) | **100% (up to 109%)** |  | Development | 23 Dec |
 
 ## More titles timed on a real THE A1200
@@ -73,7 +74,7 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Breathless | WHDLoad v1.1 AGA 68060 0178 |  | **100%** | 3 short gaps in 24 s | In play | 74 | 2026-12-23 |
 | Desert Dream | Demo |  | **100% (up to 151%)** |  | Three parts of it |  | 2026-12-22 |
 | Disposable Hero | WHDLoad v1.7 1367 |  | **100%** | Clean | In play | 71 | 2026-12-23 |
-| Disposable Hero | CD32 |  | **100%, but 53% in its menu** | None in play, breaks up in the menu | In play | 90 | 2026-12-26 |
+| Disposable Hero | CD32 | 53% in its menu (26 Dec) | **100%, but 60% in its menu** | None in play, breaks up in the menu | In play | 0.9.108 | 2026-12-31 |
 | Elfmania | WHDLoad v2.0 0114 |  | **100%** | Clean | In play | 63 | 2026-12-23 |
 | Fuzzball | WHDLoad v1.0 1940 |  | **100%** | Clean | In play | 78 | 2026-12-24 |
 | Hardwired | Demo |  | **97 to 100%** | 23 short gaps in 220 s | In play | 101 | 2026-12-29 |
@@ -90,8 +91,8 @@ of titles that were 1.x with a real amiga 1200 performance.
 | Slam Tilt | WHDLoad v3.6 AGA 1151 | 100%, 21 Dec | **100%** | 1 short gap in 24 s | In play | 71 | 2026-12-23 |
 | Stunt Car Racer | WHDLoad v1.4 0222 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Stunt Car Racer Unleashed | WHDLoad v1.1 0222 | 100% starting up, 20 Dec | **100%** | 1 short gap in 24 s | In play | 74 | 2026-12-23 |
-| Stunt Track Racer Unleashed | WHDLoad v1.1 NTSC 0222 | 100% starting up, 20 Dec | **99%** | 3 short gaps in 20 s | In play | 74 | 2026-12-23 |
-| Super Street Fighter 2 Turbo | WHDLoad v1.1 AGA 0735 |  | **55%** | Breaks up in the fight | In play | 78 | 2026-12-24 |
+| Stunt Track Racer Unleashed | WHDLoad v1.1 NTSC 0222 | 100% starting up, 20 Dec | **98%** | 34 short gaps in 60 s | In play | 0.9.108 | 2026-12-31 |
+| Super Street Fighter 2 Turbo | WHDLoad v1.1 AGA 0735 | 55% (24 Dec) | **98%** | 74 short gaps in 119 s | In the fight | 0.9.108 | 2026-12-31 |
 | Superfrog | WHDLoad v1.9 0035 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
 | Top Gear 2 | WHDLoad AGA |  | **100% (up to 120%)** |  | In play |  | 2026-12-22 |
 | Turrican 2 | WHDLoad v2.3 0029 |  | **100%** | Clean | In play | 64 | 2026-12-23 |
@@ -138,7 +139,7 @@ the same frame drawn the slow way, clock by clock, and the game was played again
 | 89 | 2026-12-26 | 8.6.0 | `8ddd11e3ef96e9d5` |
 | 90 | 2026-12-26 | 8.6.0 | `791289c882319b7e` |
 
-All are version 0.8-dev, with the processor at 1320 MHz. The lists were made with development builds that had no number, so they give the date.
+All are version 0.8-dev, with the processor at 1320 MHz. 0.9.108 is the first release, with the processor at 1488 MHz. The lists were made with development builds that had no number, so they give the date.
 
 ## Known problems
 

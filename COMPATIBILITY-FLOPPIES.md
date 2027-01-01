@@ -1,7 +1,8 @@
 # Floppy titles
 
-4,146 of 4,354 start from at least one copy. Tried on a computer with OverBerry's emulator, two minutes a copy, on the development build of
-2026-12-22. [Back to the summary](COMPATIBILITY.md)
+4,234 of 4,354 start from at least one copy, and 99 more open in your own Workbench. 21 do not start. Tried on a computer with OverBerry's emulator, two
+minutes a copy, on the development build of 2026-12-22. The 208 that did not start then were tried again on 2026-12-31, on 0.9.117.
+[Back to the summary](COMPATIBILITY.md)
 
 ## 0-9
 
@@ -69,7 +70,7 @@
 | A320 Airbus - Edition USA v1.43 | 1992 | Thalion | A320 Airbus - Edition USA v1.43 (1992)(Thalion)\[h PDX] | Starts |
 | A320 Airbus v1.3GE | 1992 | Thalion | A320 Airbus v1.3GE (1992-08-08)(Thalion)\[v Revenge] | Starts |
 | A320 Airbus Vol. 2 (demo-playable) | 1995 | Games 4 Europe | A320 Airbus Vol. 2 (demo-playable) (1995)(Games 4 Europe) | Starts |
-| A320 Airbus Vol. 2 - Update v1.3 | 1992 | Thalion | A320 Airbus Vol. 2 - Update v1.3 (1992)(Thalion)\[h Renegade]\[update disk] | **Does not start** |
+| A320 Airbus Vol. 2 - Update v1.3 | 1992 | Thalion | A320 Airbus Vol. 2 - Update v1.3 (1992)(Thalion)\[h Renegade]\[update disk] | **Stops at the AmigaDOS prompt** |
 | A320 Airbus Vol. 2 v1.0 | 1995 | Games 4 Europe | A320 Airbus Vol. 2 v1.0 (1995)(Games 4 Europe) | Starts |
 | A320 Airbus Vol. 2 v1.0 | 1997 | Games 4 Europe | A320 Airbus Vol. 2 v1.0 (1997)(Games 4 Europe) | Starts |
 | Aaargh! | 1988 | Melbourne House | Aaargh! (1988)(Melbourne House) | Starts |
@@ -95,9 +96,9 @@
 | Action Stations! - Scenario Disk | 1992 | Internecine | Action Stations! - Scenario Disk (1992)(Internecine)(PAL)\[h ATX]\[data disk] | Starts |
 | Action Stations! v1.48 | 1991 | Internecine | Action Stations! v1.48 (1991)(Internecine)(PAL)(Disk 1 of 2)(Action)\[cr CSL] | Starts |
 | Action Stations! v1.54 | 1992 | Internecine | Action Stations! v1.54 (1992)(Internecine)(PAL)(Disk 1 of 2)(Action)\[cr FLT] | Starts |
-| Addams Family, The | 1992 | Ocean | Addams Family, The (1992)(Ocean)(M3)\[cr FSN] | **Does not start** |
+| Addams Family, The | 1992 | Ocean | Addams Family, The (1992)(Ocean)(M3)\[cr FSN] | Starts |
 | Addams Family, The (demo-playable) | 1992 | Ocean | Addams Family, The (demo-playable) (1992)(Ocean)(M3)\[t +6 NRG] | Starts |
-| Addictaball | 1988 | Alligata | Addictaball (1988)(Alligata)\[cr Champs] | **Does not start** |
+| Addictaball | 1988 | Alligata | Addictaball (1988)(Alligata)\[cr Champs] | Starts |
 | adidas Championship Tie-Break | 1990 | Ocean | adidas Championship Tie-Break (1990-06-21)(Ocean)\[cr] | Starts |
 | Adrenalynn | 1991 | Loriciel | Adrenalynn (1991)(Loriciel)\[cr CPY] | Starts |
 | ADS - Advanced Destroyer Simulator v1.0 | 1990 | Futura | ADS - Advanced Destroyer Simulator v1.0 (1990)(Futura)(FR)\[cr SR] | Starts |
@@ -152,7 +153,7 @@
 | Alien 3 (demo-playable) | 1992 | Virgin | Alien 3 (demo-playable) (1992)(Virgin)\[cr DC] | Starts |
 | Alien Breed '92 SE & Qwak CD32 | 1994 | Team 17 | Alien Breed '92 SE & Qwak CD32 (1994)(Team 17)(M5)(Disk 1 of 6)\[h Phun]\[HD, CD32 rip]\[compilation] | Starts |
 | Alien Breed (demo-slideshow) | 1991 | Team 17 | Alien Breed (demo-slideshow) (1991)(Team 17) | Starts |
-| Alien Breed - Special Edition 92 | 1992 | Team 17 | Alien Breed - Special Edition 92 (1992)(Team 17)(Disk 1 of 2)\[cr FLT] | **Does not start** |
+| Alien Breed - Special Edition 92 | 1992 | Team 17 | Alien Breed - Special Edition 92 (1992)(Team 17)(Disk 1 of 2)\[cr FLT] | Starts |
 | Alien Breed - Special Edition 92 CD32 | 1994 | Team 17 | Alien Breed - Special Edition 92 CD32 (1994)(Team 17)(Disk 1 of 2)\[h Dynamix]\[CD32 rip, Quarterback archive] | Starts |
 | Alien Breed - Tower Assault | 1994 | Team 17 | Alien Breed - Tower Assault (1994)(Team 17)(OCS-AGA)(Disk 1 of 4)\[cr DLT] | Starts |
 | Alien Breed - Tower Assault & Alien Breed II - The Horror Continues CD32 | 1994 | Team 17 | Alien Breed - Tower Assault & Alien Breed II - The Horror Continues CD32 (1994)(Team 17)(AGA)(Disk 1 of 6)\[HD, CD32 rip]\[compilation] | Starts |
@@ -218,11 +219,11 @@
 | Amiga Poker | 1988 | L&W Computer | Amiga Poker (1988)(L&W Computer)(DE) | Starts |
 | Amiga Poker v3.0 | 1988 | L&W Computer | Amiga Poker v3.0 (1988)(L&W Computer)(DE)\[cr TMA] | Starts |
 | Amiga Roulette | 1989 | Software 2000 | Amiga Roulette (1989)(Software 2000)(DE)\[h QTX] | Starts |
-| Amiga Soccer | 1988 | Microdeal | Amiga Soccer (1988)(Microdeal)\[cr Thrust] | **Does not start** |
+| Amiga Soccer | 1988 | Microdeal | Amiga Soccer (1988)(Microdeal)\[cr Thrust] | Starts |
 | Amnios | 1991 | Psygnosis | Amnios (1991)(Psygnosis)(Disk 1 of 2)\[cr SR] | Starts |
 | Amnios (demo-playable) | 1989 | Microdeal | Amnios (demo-playable) (1989)(Microdeal)\[cr OCL]\[v Lamer Exterminator 2] | Starts |
 | Amy Putt Classics, The | 1988 | DigiTek | Amy Putt Classics, The (1988)(DigiTek) | Starts |
-| Amy Putt Classics, The - Course Disk | 1988 | DigiTek | Amy Putt Classics, The - Course Disk (1988)(DigiTek)\[data disk]\[FD] | **Does not start** |
+| Amy Putt Classics, The - Course Disk | 1988 | DigiTek | Amy Putt Classics, The - Course Disk (1988)(DigiTek)\[data disk]\[FD] | Opens in your Workbench |
 | Anarchy | 1990 | Psyclapse | Anarchy (1990)(Psyclapse)(Disk 1 of 2)\[cr Angels] | Starts |
 | Anatomic Man | 1988 | Accolade | Anatomic Man (1988)(Accolade)(FR) | Starts |
 | Ancient Art of War in the Skies, The v1.12 | 1993 | MicroProse | Ancient Art of War in the Skies, The v1.12 (1993)(MicroProse)(Disk 1 of 4)(Game)\[cr TRSI] | Starts |
@@ -264,7 +265,7 @@
 | Arachnophobia | 1991 | Ocean | Arachnophobia (1991)(Ocean)(Disk 1 of 2)\[cr] | Starts |
 | Arazok's Tomb | 1987 | Aegis | Arazok's Tomb (1987)(Aegis) | Starts |
 | Arcade Fruit Machine | 1991 | Zeppelin | Arcade Fruit Machine (1991)(Zeppelin)\[cr QTX] | Starts |
-| Arcade Pool | 1994 | Team 17 | Arcade Pool (1994)(Team 17)(OCS-AGA)\[cr DLM] | **Does not start** |
+| Arcade Pool | 1994 | Team 17 | Arcade Pool (1994)(Team 17)(OCS-AGA)\[cr DLM] | Starts |
 | Arcade Pool (demo-playable) | 1994 | Team 17 | Arcade Pool (demo-playable) (1994)(Team 17)(OCS-AGA) | Starts |
 | Arcade Pool CD32 | 1994 | Team 17 | Arcade Pool CD32 (1994)(Team 17)(OCS-AGA)(Disk 1 of 2)\[HD, CD32 rip] | Starts |
 | Arcade Trivia Quiz | 1991 | Zeppelin | Arcade Trivia Quiz (1991)(Zeppelin)\[cr QTX] | Starts |
@@ -435,7 +436,7 @@
 | Battle Isle | 1991 | Ubi Soft | Battle Isle (1991)(Ubi Soft)(Disk 1 of 3) | Starts |
 | Battle Isle '93 - Scenario Disk Volume 2 - The Moon of Chromos | 1993 | Blue Byte | Battle Isle '93 - Scenario Disk Volume 2 - The Moon of Chromos (1993)(Blue Byte)(Disk 1 of 2)\[data disk] | Starts |
 | Battle Isle '93 - The Moon of Chromos | 1993 | Blue Byte | Battle Isle '93 - The Moon of Chromos (1993)(Blue Byte)(Disk 1 of 2) | Starts |
-| Battle Isle - 10 new Maps | 1991 | Blue Byte | Battle Isle - 10 new Maps (1991)(Blue Byte)(DE)(FW)\[FD-HD, data disk] | **Does not start** |
+| Battle Isle - 10 new Maps | 1991 | Blue Byte | Battle Isle - 10 new Maps (1991)(Blue Byte)(DE)(FW)\[FD-HD, data disk] | Opens in your Workbench |
 | Battle Isle - Scenario Disk Volume 1 - Air-Land-Sea Strategy | 1992 | Ubi Soft | Battle Isle - Scenario Disk Volume 1 - Air-Land-Sea Strategy (1992)(Ubi Soft)\[h TRSI]\[FD-HD, data disk] | Starts |
 | Battle Squadron - The Destruction of the Barrax Empire! | 1989 | Innerprise | Battle Squadron - The Destruction of the Barrax Empire! (1989)(Innerprise)\[cr TIC]\[h Apex] | Starts |
 | Battle Squadron - The Destruction of the Barrax Empire! (demo-rolling) | 1989 | Innerprise | Battle Squadron - The Destruction of the Barrax Empire! (demo-rolling) (1989)(Innerprise)(NTSC) | Starts |
@@ -484,7 +485,7 @@
 | Big Game Fishing | 1991 | Simulmondo | Big Game Fishing (1991)(Simulmondo)(IT)\[cr CLS] | Starts |
 | Big Nose - The Caveman | 1992 | Codemasters | Big Nose - The Caveman (1992-11-03)(Codemasters)\[cr Ministry] | Starts |
 | Big Picture, The | 1995 | Starbyte | Big Picture, The (1995)(Starbyte)(DE)\[cr HLM]\[h Dracs] | Starts |
-| Big Red Adventure, The v1.2 | 1997 | Power Computing | Big Red Adventure, The v1.2 (1997)(Power Computing)(AGA)(M4)(Disk 01 of 20)\[HD, CD rip] | **Does not start** |
+| Big Red Adventure, The v1.2 | 1997 | Power Computing | Big Red Adventure, The v1.2 (1997)(Power Computing)(AGA)(M4)(Disk 01 of 20)\[HD, CD rip] | Opens in your Workbench |
 | Big Run | 1992 | Storm | Big Run (1992)(Storm)\[cr CSL] | Starts |
 | Big Sea | 1994 | Starbyte | Big Sea (1994)(Starbyte)(DE)(Disk 1 of 4) | Starts |
 | Big Six, The CD32 | 1995 | Codemasters | Big Six, The CD32 (1995)(Codemasters)(AGA)(Disk 1 of 5)\[h LGD]\[HD, CD32 rip]\[compilation] | Starts |
@@ -505,7 +506,7 @@
 | Black Cauldron, The v2.00 | 1987 | Sierra - Disney | Black Cauldron, The v2.00 (1987-06-14)(Sierra - Disney) | Starts |
 | Black Crypt | 1992 | Electronic Arts | Black Crypt (1992)(Electronic Arts)(Disk 1 of 3)\[cr DTC] | Starts |
 | Black Dawn - Rebirth v1.0 (demo-playable) | 2019 | Double Sided Games | Black Dawn - Rebirth v1.0 (demo-playable) (2019-10-24)(Double Sided Games) | Starts |
-| Black Dawn - Rebirth v1.2 | 2020 | Double Sided Games | Black Dawn - Rebirth v1.2 (2020-01)(Double Sided Games)(Disk 1 of 6)(Intro) | **Does not start** |
+| Black Dawn - Rebirth v1.2 | 2020 | Double Sided Games | Black Dawn - Rebirth v1.2 (2020-01)(Double Sided Games)(Disk 1 of 6)(Intro) | Starts |
 | Black Dawn - Rebirth v1.2 (demo-playable) | 2019 | Double Sided Games | Black Dawn - Rebirth v1.2 (demo-playable) (2019-12-02)(Double Sided Games) | Starts |
 | Black Gold | 1990 | Electronic Zoo | Black Gold (1990)(Electronic Zoo)(US)(Disk 1 of 2)(A)\[cr PDX] | Starts |
 | Black Gold v1.05 | 1991 | Starbyte | Black Gold v1.05 (1991-11-27)(Starbyte)(DE)(Disk 1 of 2)\[cr VF] | Starts |
@@ -536,11 +537,11 @@
 | Blizzard | 1988 | Crysys | Blizzard (1988)(Crysys)\[cr BS1 - QRM]\[h VF - Beyonders] | Starts |
 | Blob | 1993 | Core | Blob (1993)(Core)\[cr DCS] | Starts |
 | Blobz | 1996 | Apex Systems | Blobz (1996)(Apex Systems)(AGA)(Disk 1 of 2)\[h HF] | Starts |
-| Blobz (demo-playable) | 1996 | Apex Systems | Blobz (demo-playable) (1996)(Apex Systems)(AGA)(Disk 1 of 2)\[h Ambient]\[b]\[WB] | **Does not start** |
+| Blobz (demo-playable) | 1996 | Apex Systems | Blobz (demo-playable) (1996)(Apex Systems)(AGA)(Disk 1 of 2)\[h Ambient]\[b]\[WB] | Opens in your Workbench |
 | Block Out v1.0 | 1990 | Rainbow Arts | Block Out v1.0 (1990)(Rainbow Arts)\[cr PNA] | Starts |
 | Block Shock - The Last Chance | 1991 | Kingsoft | Block Shock - The Last Chance (1991)(Kingsoft)\[cr CPY] | Starts |
 | Blockbuster | 1988 | Mindscape | Blockbuster (1988)(Mindscape)(US) | Starts |
-| Blockhead 2 v1.0 | 1998 | Islona | Blockhead 2 v1.0 (1998)(Islona) | **Does not start** |
+| Blockhead 2 v1.0 | 1998 | Islona | Blockhead 2 v1.0 (1998)(Islona) | Starts |
 | Blockhead v1.0 | 1997 | Mindscape | Blockhead v1.0 (1997)(Mindscape)\[h HF] | Starts |
 | Blood 'n Bullets | 1989 | Palace | Blood 'n Bullets (1989)(Palace)(FW)\[SEUCK] | Starts |
 | Blood Money | 1989 | Psygnosis | Blood Money (1989)(Psygnosis)\[cr Majestic]\[t +3 Majestic] | Starts |
@@ -565,15 +566,15 @@
 | Bodo Illgner's Super Soccer | 1989 | Empire | Bodo Illgner's Super Soccer (1989)(Empire)(DE)\[cr Codetapper] | Starts |
 | Body Blows | 1993 | Team 17 | Body Blows (1993)(Team 17)(Disk 1 of 4)\[cr Interpol] | Starts |
 | Body Blows | 1994 | Team 17 | Body Blows (1994)(Team 17)(AGA)(Disk 1 of 4)(Boot & Disk 4)\[cr FLT] | Starts |
-| Body Blows Galactic | 1993 | Team 17 | Body Blows Galactic (1993)(Team 17)(Disk 1 of 3)(Boot & 3)\[cr FLT] | **Does not start** |
-| Body Blows Galactic | 1994 | Team 17 | Body Blows Galactic (1994)(Team 17)(AGA)(Disk 1 of 3)(Boot & 3)\[cr FLT] | **Does not start** |
+| Body Blows Galactic | 1993 | Team 17 | Body Blows Galactic (1993)(Team 17)(Disk 1 of 3)(Boot & 3)\[cr FLT] | Starts |
+| Body Blows Galactic | 1994 | Team 17 | Body Blows Galactic (1994)(Team 17)(AGA)(Disk 1 of 3)(Boot & 3)\[cr FLT] | Starts |
 | Boersenfieber | 1989 | Falken-Software | Boersenfieber (1989)(Falken-Software)(DE) | Starts |
 | Bograts - The Puzzling Misadventure | 1996 | Vulcan Software | Bograts - The Puzzling Misadventure (1996)(Vulcan Software)(AGA)(Disk 1 of 2)\[cr HF] | Starts |
 | Bograts - The Puzzling Misadventure (demo-playable) | 1996 | Vulcan Software | Bograts - The Puzzling Misadventure (demo-playable) (1996)(Vulcan Software)(AGA)\[h ALE]\[b] | Starts |
 | Boing! | 1990 | Micro Momentum | Boing! (1990)(Micro Momentum)(Disk 1 of 2)\[cr MAD] | Starts |
 | Bolo Mrowkojad | 1997 | Eureka | Bolo Mrowkojad (1997)(Eureka)(PL) | Starts |
 | Bomb Busters | 1988 | ReadySoft | Bomb Busters (1988)(ReadySoft)(Disk 1 of 2)\[cr BS1 - TKT - INA] | Starts |
-| Bomb Fusion | 1989 | Virgin Mastertronic | Bomb Fusion (1989)(Virgin Mastertronic) | **Does not start** |
+| Bomb Fusion | 1989 | Virgin Mastertronic | Bomb Fusion (1989)(Virgin Mastertronic) | Starts |
 | Bomb Jack | 1988 | Elite | Bomb Jack (1988)(Elite)\[cr DF]\[h Champs] | Starts |
 | Bomb'X | 1993 | Mediagogo | Bomb'X (1993)(Mediagogo)(FR)\[cr DLT] | Starts |
 | Bomber 2000 | 1993 | Intersoft | Bomber 2000 (1993)(Intersoft)(DE)\[h LSD] | Starts |
@@ -625,7 +626,7 @@
 | Bravo Romeo Delta | 1993 | Free Spirit | Bravo Romeo Delta (1993)(Free Spirit)(Disk 1 of 2)(American Commander) | Starts |
 | Bravo Romeo Delta v3.0 | 1996 | Guildhall | Bravo Romeo Delta v3.0 (1996)(Guildhall)(Disk 1 of 2)(USA)\[b startup-sequence] | Starts |
 | Breach 2 v1.0 | 1989 | Impressions | Breach 2 v1.0 (1989)(Impressions)\[cr PNA] | Starts |
-| Breach 2 v1.1 | 1989 | Impressions | Breach 2 v1.1 (1989)(Impressions)\[cr PNA] | **Does not start** |
+| Breach 2 v1.1 | 1989 | Impressions | Breach 2 v1.1 (1989)(Impressions)\[cr PNA] | Starts |
 | Breach 2 v2.0 | 1990 | Impressions | Breach 2 v2.0 (1990)(Impressions)\[cr] | Starts |
 | Breach 2 v2.1 | 1991 | Impressions | Breach 2 v2.1 (1991)(Impressions)\[cr AGL] | Starts |
 | Breach v1.0 | 1987 | Omnitrend | Breach v1.0 (1987)(Omnitrend)(US)\[cp manual code] | Starts |
@@ -646,7 +647,7 @@
 | Bridge Player Galactica | 1989 | Oxford Softworks | Bridge Player Galactica (1989)(Oxford Softworks)\[h IP] | Starts |
 | Bridge Pro r2.49b | 1993 | Artworx | Bridge Pro r2.49b (1993)(Artworx)\[cr TT] | Starts |
 | Brigade Commander | 1991 | Electronic Zoo | Brigade Commander (1991)(Electronic Zoo)(Disk 1 of 2) | Starts |
-| Brigade Commander Future Wars - The Red State | 1992 | TTR Development | Brigade Commander Future Wars - The Red State (1992)(TTR Development)\[data disk] | **Does not start** |
+| Brigade Commander Future Wars - The Red State | 1992 | TTR Development | Brigade Commander Future Wars - The Red State (1992)(TTR Development)\[data disk] | Opens in your Workbench |
 | Brutal - Paws of Fury | 1995 | Gametek | Brutal - Paws of Fury (1995)(Gametek)(M3)(Disk 1 of 2)\[cr ATX] | Starts |
 | Brutal - Paws of Fury (demo-playable) | 1995 | Gametek | Brutal - Paws of Fury (demo-playable) (1995)(Gametek) | Starts |
 | Brutal Football | 1993 | Millennium | Brutal Football (1993)(Millennium)(Disk 1 of 2) | Starts |
@@ -706,7 +707,7 @@
 | Bureaucracy r86 | 1987 | Infocom | Bureaucracy r86 (1987)(Infocom) | Starts |
 | Burger Man | 1991 | Byte Back | Burger Man (1991)(Byte Back)\[cr FLT] | Starts |
 | Burning Rubber | 1993 | Ocean | Burning Rubber (1993)(Ocean)(Disk 1 of 4)(Intro)\[cr HLM] | Starts |
-| Burnout | 1996 | Vulcan | Burnout (1996)(Vulcan)(AGA)(Disk 1 of 7)\[HD, 4Mb Fast] | **Does not start** |
+| Burnout | 1996 | Vulcan | Burnout (1996)(Vulcan)(AGA)(Disk 1 of 7)\[HD, 4Mb Fast] | Opens in your Workbench |
 | Burntime | 1993 | Max Design | Burntime (1993)(Max Design)(AGA)(DE)(Disk 1 of 4)(A)\[cr PDY] | Starts |
 | Burntime | 1994 | Kompart | Burntime (1994)(Kompart)(AGA)(Disk 1 of 4)(A)\[cr PSG] | Starts |
 | Burntime (demo-playable) | 1993 | Max Design | Burntime (demo-playable) (1993)(Max Design)(DE)\[b] | Starts |
@@ -730,7 +731,7 @@
 | Caesar Deluxe | 1993 | Impressions | Caesar Deluxe (1993)(Impressions)(Disk 1 of 2) | Starts |
 | Cafe du Globe | 1993 | Wolf | Cafe du Globe (1993)(Wolf)(DE) | Starts |
 | Calculation v1.1 | 1989 | UnSane Creations | Calculation v1.1 (1989)(UnSane Creations)\[cr SR] | Starts |
-| Calephar | 1993 | Future | Calephar (1993)(Future)(proto)\[cr CFou]\[f AGA CFou]\[unreleased] | **Does not start** |
+| Calephar | 1993 | Future | Calephar (1993)(Future)(proto)\[cr CFou]\[f AGA CFou]\[unreleased] | Starts |
 | Calephar (demo-playable) | 1993 | Future | Calephar (demo-playable) (1993)(Future)\[h Millenium] | Starts |
 | California Games | 1988 | Epyx - U.S. Gold | California Games (1988)(Epyx - U.S. Gold)(Disk 1 of 2)(Program)\[cr ESI] | Starts |
 | California Games II | 1992 | Epyx - U.S. Gold | California Games II (1992)(Epyx - U.S. Gold)(Disk 1 of 2)\[cr CSL] | Starts |
@@ -743,8 +744,8 @@
 | Cannon Fodder CD32 | 1994 | Virgin | Cannon Fodder CD32 (1994)(Virgin)(Disk 1 of 2)\[cr LSD]\[HD, CD32 rip] | Starts |
 | Canton | 1991 | Lago | Canton (1991)(Lago)(IT)(Disk 1 of 3)\[cr Jump] | Starts |
 | Cap'n Carnage | 1991 | Energize | Cap'n Carnage (1991)(Energize)\[cr FLT]\[f Watchers] | Starts |
-| Capital Punishment v1.0 | 1996 | PXL | Capital Punishment v1.0 (1996)(PXL)(AGA)(de-en)(Disk 1 of 7)\[cr Aftershock]\[HD] | **Does not start** |
-| Capital Punishment v13.0 (demo-playable) | 1996 | PXL | Capital Punishment v13.0 (demo-playable) (1996-08-08)(PXL)(AGA)(Disk 1 of 5)\[HD]\[req. lha] | **Does not start** |
+| Capital Punishment v1.0 | 1996 | PXL | Capital Punishment v1.0 (1996)(PXL)(AGA)(de-en)(Disk 1 of 7)\[cr Aftershock]\[HD] | Opens in your Workbench |
+| Capital Punishment v13.0 (demo-playable) | 1996 | PXL | Capital Punishment v13.0 (demo-playable) (1996-08-08)(PXL)(AGA)(Disk 1 of 5)\[HD]\[req. lha] | Opens in your Workbench |
 | Capital Punishment v3.0 (demo-playable) | 1995 | PXL | Capital Punishment v3.0 (demo-playable) (1995-12-08)(PXL)(AGA) | Starts |
 | Capital Punishment v5.0 (demo-playable) | 1996 | PXL | Capital Punishment v5.0 (demo-playable) (1996-04-30)(PXL)(AGA)(Disk 1 of 3)\[h Technician]\[HD]\[req. lha] | Starts |
 | Capone v1.0 | 1988 | Actionware | Capone v1.0 (1988)(Actionware)\[cr] | Starts |
@@ -761,7 +762,7 @@
 | Carcharodon - White Sharks | 1991 | DMI | Carcharodon - White Sharks (1991)(DMI)\[cr QTX] | Starts |
 | Cardiac Arrest! | 1988 | Mad Scientifist | Cardiac Arrest! (1988)(Mad Scientifist) | Starts |
 | Cardiaxx | 1991 | Electronic Zoo | Cardiaxx (1991)(Electronic Zoo)\[cr IP] | Starts |
-| Cardiaxx | 1993 | Team 17 | Cardiaxx (1993)(Team 17)\[cr TRSI]\[budget] | **Does not start** |
+| Cardiaxx | 1993 | Team 17 | Cardiaxx (1993)(Team 17)\[cr TRSI]\[budget] | Starts |
 | Cardinal of the Kremlin, The v2.0 | 1991 | Accolade | Cardinal of the Kremlin, The v2.0 (1991)(Accolade)\[cr QTX] | Starts |
 | Caribbean Disaster v1.00 | 1996 | Ikarion | Caribbean Disaster v1.00 (1996)(Ikarion)(DE)(Disk 1 of 4) | Starts |
 | Carl Lewis Challenge, The | 1992 | Psygnosis | Carl Lewis Challenge, The (1992)(Psygnosis)(Disk 1 of 2)\[cr Flashtro] | Starts |
@@ -810,7 +811,7 @@
 | Center Court (demo-playable) | 1995 | Blitz Ware | Center Court (demo-playable) (1995)(Blitz Ware)(OCS-AGA)(DE) | Starts |
 | Centerbase | 1992 | reLINE | Centerbase (1992-06-29)(reLINE)(de-en) | Starts |
 | Centrefold Squares | 1988 | CDS | Centrefold Squares (1988)(CDS)\[cr BS1 - TKT - INA]\[aka Centerfold Squares] | Starts |
-| Centrefold Squares Opponent Disk | 1988 | CDS | Centrefold Squares Opponent Disk (1988)(CDS)\[data disk, aka Centerfold Squares] | **Does not start** |
+| Centrefold Squares Opponent Disk | 1988 | CDS | Centrefold Squares Opponent Disk (1988)(CDS)\[data disk, aka Centerfold Squares] | Opens in your Workbench |
 | Centurion - Defender of Rome (demo-rolling) | 1991 | Electronic Arts | Centurion - Defender of Rome (demo-rolling) (1991)(Electronic Arts) | Starts |
 | Centurion - Defender of Rome v1.00 | 1991 | Electronic Arts | Centurion - Defender of Rome v1.00 (1991-03-18)(Electronic Arts)(Disk 1 of 2)\[cr] | Starts |
 | Century | 1990 | Software 2000 | Century (1990)(Software 2000)(de-en) | Starts |
@@ -843,7 +844,7 @@
 | Championship of Europe | 1992 | Idea | Championship of Europe (1992)(Idea) | Starts |
 | Championship Othello | 1987 | King Size | Championship Othello (1987)(King Size)\[v SCA] | Starts |
 | Chaos Engine 2, The | 1996 | Renegade | Chaos Engine 2, The (1996)(Renegade)(AGA)(Disk 1 of 3)\[cr LFC] | Starts |
-| Chaos Engine, The | 1993 | Renegade | Chaos Engine, The (1993)(Renegade)(Disk 1 of 2)\[cr FLT] | **Does not start** |
+| Chaos Engine, The | 1993 | Renegade | Chaos Engine, The (1993)(Renegade)(Disk 1 of 2)\[cr FLT] | Starts |
 | Chaos Engine, The | 1994 | Renegade | Chaos Engine, The (1994)(Renegade)(AGA)(Disk 1 of 2)\[cr CSL] | Starts |
 | Chaos Engine, The CD32 | 1994 | Renegade | Chaos Engine, The CD32 (1994)(Renegade)(AGA)(Disk 1 of 5)\[h Phun]\[CD32 rip] | Starts |
 | Chaos in Andromeda - Eyes of the Eagle v1.00 | 1991 | On-line | Chaos in Andromeda - Eyes of the Eagle v1.00 (1991)(On-line)\[cr SR]\[h]\[v TimeBomb v0.9] | Starts |
@@ -873,7 +874,7 @@
 | Chicago 90 v1.00 | 1989 | Microids | Chicago 90 v1.00 (1989)(Microids)\[h Atekoner] | Starts |
 | Chichen Itza | 1991 | Aventuras AD | Chichen Itza (1991-10-21)(Aventuras AD)(ES)\[DAAD] | Starts |
 | Chinese Chess | 1990 | Eagle Tree | Chinese Chess (1990)(Eagle Tree) | Starts |
-| Chinese Karate | 1989 | Turtle Byte | Chinese Karate (1989)(Turtle Byte)\[cr Queen] | **Does not start** |
+| Chinese Karate | 1989 | Turtle Byte | Chinese Karate (1989)(Turtle Byte)\[cr Queen] | Starts |
 | Chip's Challenge | 1990 | Epyx - U.S. Gold | Chip's Challenge (1990)(Epyx - U.S. Gold)\[cr CSL] | Starts |
 | Chip's Challenge | 1990 | U.S. Gold | Chip's Challenge (1990)(U.S. Gold)(preview)\[cr QTX]\[v Lamer Exterminator 4] | Starts |
 | Christmas Classics | 1989 | Free Spirit | Christmas Classics (1989)(Free Spirit) | Starts |
@@ -970,11 +971,11 @@
 | Conquestador - Map-Editor | 1991 | GDG | Conquestador - Map-Editor (1991)(GDG)(DE)\[cr UNL] | Starts |
 | Conquestador v1.1 | 1992 | GDG | Conquestador v1.1 (1992)(GDG)(DE)(Disk 1 of 2)\[cr SR] | Starts |
 | Conquests of Camelot - The Search for the Grail v1.009 | 1990 | Sierra | Conquests of Camelot - The Search for the Grail v1.009 (1990)(Sierra)(Disk 1 of 6) | Starts |
-| Conquests of the Longbow v1.000 | 1992 | Sierra | Conquests of the Longbow v1.000 (1992)(Sierra)(Disk 1 of 8)(Startup)\[h SR]\[HD] | **Does not start** |
+| Conquests of the Longbow v1.000 | 1992 | Sierra | Conquests of the Longbow v1.000 (1992)(Sierra)(Disk 1 of 8)(Startup)\[h SR]\[HD] | Opens in your Workbench |
 | Contact | 1990 | Double Density | Contact (1990)(Double Density)\[h Cascade]\[Amiga Fun Issue 05] | Starts |
 | Continental Circus | 1989 | Virgin Mastertronic | Continental Circus (1989)(Virgin Mastertronic)\[cr OCL] | Starts |
 | Continuum | 1991 | Data East | Continuum (1991)(Data East)(US)\[cr RZR]\[t +1 Schlappi] | Starts |
-| Contraption Zack | 1993 | Mindscape | Contraption Zack (1993)(Mindscape)(Disk 1 of 3)\[HD] | **Does not start** |
+| Contraption Zack | 1993 | Mindscape | Contraption Zack (1993)(Mindscape)(Disk 1 of 3)\[HD] | Opens in your Workbench |
 | Cool Croc Twins, The | 1992 | Empire | Cool Croc Twins, The (1992)(Empire)\[cr CSL] | Starts |
 | Cool Spot | 1993 | Virgin | Cool Spot (1993)(Virgin)(Disk 1 of 3)\[cr SCX]\[f AGA SCX]\[t +12 SCX] | Starts |
 | Cool World | 1992 | Ocean | Cool World (1992)(Ocean)\[cr FLT]\[h Metal Force]\[t +3 Metal Force] | Starts |
@@ -1025,7 +1026,7 @@
 | Crime City | 1992 | Impressions | Crime City (1992)(Impressions)\[h SR] | Starts |
 | Crime Does Not Pay | 1991 | Titus | Crime Does Not Pay (1991)(Titus)(M5)\[cr] | Starts |
 | Crime Time | 1991 | Starbyte | Crime Time (1991)(Starbyte)(DE)\[cr EP] | Starts |
-| Crime Wave | 1990 | U.S. Gold | Crime Wave (1990)(U.S. Gold)(Disk 1 of 2)\[cr AGL] | **Does not start** |
+| Crime Wave | 1990 | U.S. Gold | Crime Wave (1990)(U.S. Gold)(Disk 1 of 2)\[cr AGL] | Starts |
 | Crimetown Depths (demo-rolling) | 1988 | Mirrorsoft | Crimetown Depths (demo-rolling) (1988)(Mirrorsoft)\[h Cristina - FPL]\[unreleased] | Starts |
 | Crimson Crown | 1986 | Polarware | Crimson Crown (1986)(Polarware)(US) | Starts |
 | Croisiere pour un Cadavre | 1991 | Delphine | Croisiere pour un Cadavre (1991)(Delphine)(FR)(Disk 1 of 5)\[cr] | Starts |
@@ -1074,13 +1075,13 @@
 | Cyberpunks | 1993 | Core | Cyberpunks (1993)(Core)\[cr FLT] | Starts |
 | Cybersphere | 1994 | Psycon | Cybersphere (1994)(Psycon) | Starts |
 | Cybersphere - Demo 2 (demo-playable) | 1994 | Psycon | Cybersphere - Demo 2 (demo-playable) (1994-11-01)(Psycon)\[h Pazza] | Starts |
-| Cybersphere Plus (demo-playable) | 1995 | Psycon | Cybersphere Plus (demo-playable) (1995-07-06)(Psycon)\[WB] | **Does not start** |
+| Cybersphere Plus (demo-playable) | 1995 | Psycon | Cybersphere Plus (demo-playable) (1995-07-06)(Psycon)\[WB] | Opens in your Workbench |
 | Cyberzerk | 1993 | boeder | Cyberzerk (1993)(boeder)\[cr ACS]\[t +10 ATX] | Starts |
 | Cycles, The - International Grand Prix Racing | 1989 | Accolade | Cycles, The - International Grand Prix Racing (1989)(Accolade)\[cr PNA] | Starts |
-| Cygnus 8 | 1997 | Islona | Cygnus 8 (1997)(Islona)\[h Crest] | **Does not start** |
+| Cygnus 8 | 1997 | Islona | Cygnus 8 (1997)(Islona)\[h Crest] | Starts |
 | Cylogic | 1990 | Cyberstyle | Cylogic (1990)(Cyberstyle)\[cr PMT] | Starts |
 | Cytadela | 1995 | Arrakis | Cytadela (1995)(Arrakis)(PL)(Disk 1 of 5)\[cr RYL] | Starts |
-| Cytron | 1992 | Psygnosis | Cytron (1992)(Psygnosis)(Disk 1 of 2)\[cr Ministry] | **Does not start** |
+| Cytron | 1992 | Psygnosis | Cytron (1992)(Psygnosis)(Disk 1 of 2)\[cr Ministry] | Starts |
 
 ## D
 
@@ -1134,12 +1135,12 @@
 | Death Mask | 1995 | Alternative | Death Mask (1995)(Alternative)(OCS-AGA)(Disk 1 of 2)\[h RNX] | Starts |
 | Death Mask (demo-playable) | 1995 | Alternative | Death Mask (demo-playable) (1995)(Alternative)(OCS-AGA) | Starts |
 | Death or Glory - Das Erbe von Morgan | 1994 | Software 2000 | Death or Glory - Das Erbe von Morgan (1994-05-15)(Software 2000)(DE)(Disk 1 of 8)\[cr DLM] | Starts |
-| Death or Glory - Das Erbe von Morgan v1.0 | 1994 | Software 2000 | Death or Glory - Das Erbe von Morgan v1.0 (1994-07-01)(Software 2000)(DE)(Disk 1 of 3)\[HD] | **Does not start** |
-| Death or Glory - Der dunkle Kaiser | 1994 | Software 2000 | Death or Glory - Der dunkle Kaiser (1994)(Software 2000)(DE)\[HD, data disk] | **Does not start** |
-| Death or Glory v1.0 Update Disk | 1994 | Software 2000 | Death or Glory v1.0 Update Disk (1994-07-01)(Software 2000)\[update disk] | **Does not start** |
+| Death or Glory - Das Erbe von Morgan v1.0 | 1994 | Software 2000 | Death or Glory - Das Erbe von Morgan v1.0 (1994-07-01)(Software 2000)(DE)(Disk 1 of 3)\[HD] | Opens in your Workbench |
+| Death or Glory - Der dunkle Kaiser | 1994 | Software 2000 | Death or Glory - Der dunkle Kaiser (1994)(Software 2000)(DE)\[HD, data disk] | Opens in your Workbench |
+| Death or Glory v1.0 Update Disk | 1994 | Software 2000 | Death or Glory v1.0 Update Disk (1994-07-01)(Software 2000)\[update disk] | Opens in your Workbench |
 | Death Sword | 1988 | Epyx | Death Sword (1988-03-24)(Epyx)(US)\[cr] | Starts |
 | Death Trap | 1990 | Anco | Death Trap (1990)(Anco)\[cr SR - Valhalla]\[t +1 SR] | Starts |
-| Death Trap (demo-rolling) | 1990 | Anco | Death Trap (demo-rolling) (1990)(Anco) | **Does not start** |
+| Death Trap (demo-rolling) | 1990 | Anco | Death Trap (demo-rolling) (1990)(Anco) | Starts |
 | Deathbots | 1990 | Anco | Deathbots (1990)(Anco)(Disk 1 of 3)(Intro) | Starts |
 | Deathbringer - The Sword of Abaddon | 1991 | Empire | Deathbringer - The Sword of Abaddon (1991)(Empire)(Disk 1 of 2)\[cr Shut Berlin] | Starts |
 | Debut - Planet Simulation v1.05 | 1990 | Pandora | Debut - Planet Simulation v1.05 (1990)(Pandora)(Disk 1 of 2)\[cr SCX] | Starts |
@@ -1201,7 +1202,7 @@
 | Diabolik 10 - All'Ultimo Sangue | 1993 | Simulmondo | Diabolik 10 - All'Ultimo Sangue (1993)(Simulmondo)(IT) | **Does not start** |
 | Diabolik 11 - Inganno Fatale | 1993 | Simulmondo | Diabolik 11 - Inganno Fatale (1993)(Simulmondo)(IT) | Starts |
 | Diamonds | 1988 | Anco | Diamonds (1988)(Anco) | Starts |
-| Dick Tracy | 1990 | Titus | Dick Tracy (1990)(Titus)(M5)\[cr CSL] | **Does not start** |
+| Dick Tracy | 1990 | Titus | Dick Tracy (1990)(Titus)(M5)\[cr CSL] | Starts |
 | Dick Tracy - The Crime-Solving Adventure | 1991 | Disney | Dick Tracy - The Crime-Solving Adventure (1991)(Disney)(Disk 1 of 3)\[cr SR] | Starts |
 | Die Hard 2 - Die Harder | 1992 | Grandslam | Die Hard 2 - Die Harder (1992)(Grandslam)\[cr SR] | Starts |
 | Diego Maradona World Football Manager | 1993 | Sayonara | Diego Maradona World Football Manager (1993)(Sayonara)(DE)\[h Esprit Inc] | Starts |
@@ -1229,7 +1230,7 @@
 | Dizzy Dice | 1990 | Smash 16 | Dizzy Dice (1990)(Smash 16)\[h Slipstream - Random] | Starts |
 | Dizzy Panic | 1992 | Codemasters | Dizzy Panic (1992)(Codemasters)\[cr ATX] | Starts |
 | Dizzy's Excellent Adventures | 1992 | Codemasters | Dizzy's Excellent Adventures (1992)(Codemasters)(Disk 1 of 2)\[cr FLT]\[compilation] | Starts |
-| DNA - The Variety of Life | 1996 | Applaud | DNA - The Variety of Life (1996)(Applaud)(Disk 1 of 3)\[h HF] | **Does not start** |
+| DNA - The Variety of Life | 1996 | Applaud | DNA - The Variety of Life (1996)(Applaud)(Disk 1 of 3)\[h HF] | Starts |
 | DNA Warrior | 1989 | Artronic | DNA Warrior (1989)(Artronic)\[cr SCX] | Starts |
 | Dogfight - 80 Years of Aerial Warfare v1.01 | 1993 | MicroProse | Dogfight - 80 Years of Aerial Warfare v1.01 (1993-09-06)(MicroProse)(Disk 1 of 3)\[cr FLT] | Starts |
 | Dogs of War | 1989 | Elite | Dogs of War (1989)(Elite)\[cr]\[h Suxxess] | Starts |
@@ -1287,8 +1288,8 @@
 | Drakkhen | 1990 | Infogrames | Drakkhen (1990)(Infogrames)(DE)(Disk 1 of 2)\[b uncracked] | Starts |
 | Drakkhen v1.1 | 1990 | Draconian | Drakkhen v1.1 (1990)(Draconian)(US)(Disk 1 of 2)\[b uncracked] | Starts |
 | Drakkhen v1.1 | 1990 | Infogrames | Drakkhen v1.1 (1990)(Infogrames)(Disk 1 of 2) | Starts |
-| Dreadnoughts Data Disk - Bismarck | 1993 | Turcan Research | Dreadnoughts Data Disk - Bismarck (1993)(Turcan Research)\[data disk] | **Does not start** |
-| Dreadnoughts Data Disk - Ironclads | 1993 | Turcan Research | Dreadnoughts Data Disk - Ironclads (1993)(Turcan Research)\[data disk] | **Does not start** |
+| Dreadnoughts Data Disk - Bismarck | 1993 | Turcan Research | Dreadnoughts Data Disk - Bismarck (1993)(Turcan Research)\[data disk] | Opens in your Workbench |
+| Dreadnoughts Data Disk - Ironclads | 1993 | Turcan Research | Dreadnoughts Data Disk - Ironclads (1993)(Turcan Research)\[data disk] | Opens in your Workbench |
 | Dreadnoughts Plus | 1995 | Turcan Research | Dreadnoughts Plus (1995)(Turcan Research)\[h QTX - GOD]\[compilation] | Starts |
 | Dreadnoughts v1.00 | 1992 | Turcan Research | Dreadnoughts v1.00 (1992-04)(Turcan Research)\[h TRSI] | Starts |
 | Dreadnoughts v1.21 | 1993 | Turcan Research | Dreadnoughts v1.21 (1993)(Turcan Research)\[h SR] | Starts |
@@ -1309,7 +1310,7 @@
 | Dune II - The Battle for Arrakis v1.0 | 1993 | Virgin | Dune II - The Battle for Arrakis v1.0 (1993)(Virgin)(M3)(Disk 1 of 5)\[cr SR] | Starts |
 | Dungeon Flipper v1.0 | 1990 | Oase | Dungeon Flipper v1.0 (1990)(Oase)(DE)\[h TMA] | Starts |
 | Dungeon Flipper v1.1 | 1990 | Oase | Dungeon Flipper v1.1 (1990)(Oase)(DE) | Starts |
-| Dungeon Master II - The Legend of Skullkeep v1.0 | 1995 | Interplay | Dungeon Master II - The Legend of Skullkeep v1.0 (1995)(Interplay)(M3)(Disk 1 of 6)\[HD, 68020] | **Does not start** |
+| Dungeon Master II - The Legend of Skullkeep v1.0 | 1995 | Interplay | Dungeon Master II - The Legend of Skullkeep v1.0 (1995)(Interplay)(M3)(Disk 1 of 6)\[HD, 68020] | Opens in your Workbench |
 | Dungeon Master v2.0 | 1988 | FTL | Dungeon Master v2.0 (1988)(FTL) | Starts |
 | Dungeon Master v3.60 | 1992 | Psygnosis | Dungeon Master v3.60 (1992)(Psygnosis)(M3)\[h Ministry] | Starts |
 | Dungeon Masters Assistant, Volume I - Encounters v1.0 | 1990 | SSI | Dungeon Masters Assistant, Volume I - Encounters v1.0 (1990)(SSI)\[cr QTX] | Starts |
@@ -1358,7 +1359,7 @@
 | Earl Weaver Baseball Europe | 1991 | Electronic Arts | Earl Weaver Baseball Europe (1991)(Electronic Arts)\[f NTSC TT]\[regular & speedy versions] | Starts |
 | East vs. West - Berlin 1948 | 1990 | Rainbow Arts | East vs. West - Berlin 1948 (1990)(Rainbow Arts)(DE)(Disk 1 of 2) | **Does not start** |
 | Easter Eggstravaganza Starring Dizzy | 1993 | Codemasters | Easter Eggstravaganza Starring Dizzy (1993)(Codemasters)\[h]\[Amiga Action #44] | Starts |
-| Eat the Whistle - France 98 v1.0 | 1998 | Epic Marketing | Eat the Whistle - France 98 v1.0 (1998-10-05)(Epic Marketing)(AGA)(Disk 1 of 4)\[h HF]\[HD] | **Does not start** |
+| Eat the Whistle - France 98 v1.0 | 1998 | Epic Marketing | Eat the Whistle - France 98 v1.0 (1998-10-05)(Epic Marketing)(AGA)(Disk 1 of 4)\[h HF]\[HD] | Opens in your Workbench |
 | EbonStar | 1988 | MicroIllusions | EbonStar (1988)(MicroIllusions) | Starts |
 | ECO | 1988 | Ocean | ECO (1988)(Ocean) | Starts |
 | Eco Phantoms | 1991 | Electronic Zoo | Eco Phantoms (1991)(Electronic Zoo)\[cr AGL] | Starts |
@@ -1415,13 +1416,13 @@
 | Enigma Device, The v1.0 | 1988 | King Publishing | Enigma Device, The v1.0 (1988-12-20)(King Publishing)(US)\[h QTX] | Starts |
 | Enlightenment - Druid II | 1988 | Firebird | Enlightenment - Druid II (1988)(Firebird)\[cr] | Starts |
 | Enterprise | 1990 | ARC | Enterprise (1990)(ARC)\[cr Angels - Defjam] | Starts |
-| Entity | 1993 | Loriciel | Entity (1993)(Loriciel)(Disk 1 of 4)(Intro) | **Does not start** |
+| Entity | 1993 | Loriciel | Entity (1993)(Loriciel)(Disk 1 of 4)(Intro) | Starts |
 | Epic | 1992 | Ocean | Epic (1992)(Ocean)(Disk 1 of 3)\[cr FSN - BST] | Starts |
 | Epic (demo-rolling) | 1992 | Ocean | Epic (demo-rolling) (1992)(Ocean) | Starts |
 | Erbe, Das v1.0 | 1991 | Comad | Erbe, Das v1.0 (1991)(Comad)(DE)(FW)\[promo] | Starts |
 | Erben der Erde - Die Grosse Suche | 1995 | Softgold | Erben der Erde - Die Grosse Suche (1995)(Softgold)(AGA)(DE)\[cp manual code]\[Start Disk] | Starts |
 | Erben des Throns v1.0 | 1992 | GDG | Erben des Throns v1.0 (1992)(GDG)(DE)(Disk 1 of 3)(A)\[cr TMT] | Starts |
-| Erik | 1992 | Atlantis | Erik (1992)(Atlantis)\[cr CSL] | **Does not start** |
+| Erik | 1992 | Atlantis | Erik (1992)(Atlantis)\[cr CSL] | Starts |
 | Escape from Colditz | 1991 | Digital Magic | Escape from Colditz (1991)(Digital Magic)\[cr SR] | Starts |
 | Escape from the Planet of the Robot Monsters | 1990 | Tengen - Domark | Escape from the Planet of the Robot Monsters (1990)(Tengen - Domark)(PAL)\[cr OCL] | Starts |
 | Escape from the Planet of the Robot Monsters (demo-rolling) | 1990 | Tengen - Domark | Escape from the Planet of the Robot Monsters (demo-rolling) (1990)(Tengen - Domark)(PAL) | Starts |
@@ -1430,11 +1431,11 @@
 | Espana - The Games '92 | 1992 | Ocean | Espana - The Games '92 (1992)(Ocean)(M5)(Disk 1 of 4)\[cr CSL] | Starts |
 | Espionage | 1988 | Grandslam | Espionage (1988)(Grandslam)\[cr A-Ha] | Starts |
 | ESWAT - Cyber Police | 1990 | Sega - U.S. Gold | ESWAT - Cyber Police (1990-10-22)(Sega - U.S. Gold)(Disk 1 of 2)\[cr PDX] | Starts |
-| Euro League Manager | 1997 | Manyk | Euro League Manager (1997)(Manyk)(Disk 1 of 3)\[h HF] | **Does not start** |
+| Euro League Manager | 1997 | Manyk | Euro League Manager (1997)(Manyk)(Disk 1 of 3)\[h HF] | Starts |
 | Euro Soccer | 1992 | Flair | Euro Soccer (1992-11-25)(Flair)(Disk 1 of 2)\[cr TRSI] | Starts |
 | European Champions | 1991 | Domark | European Champions (1991)(Domark)\[cr BST - FSN] | Starts |
 | European Champions | 1993 | Ocean | European Champions (1993)(Ocean)(Disk 1 of 2)\[h CSL] | Starts |
-| European Championship 1992 | 1992 | Elite | European Championship 1992 (1992)(Elite)(M6)(Disk 1 of 2)(Intro)\[cr CSL] | **Does not start** |
+| European Championship 1992 | 1992 | Elite | European Championship 1992 (1992)(Elite)(M6)(Disk 1 of 2)(Intro)\[cr CSL] | Starts |
 | European Football Champ | 1992 | Domark | European Football Champ (1992)(Domark)\[cr CSL] | Starts |
 | European Soccer Challenge | 1990 | Smash 16 | European Soccer Challenge (1990)(Smash 16)\[cr QTX] | Starts |
 | European Superleague | 1990 | CDS | European Superleague (1990)(CDS)(M5) | Starts |
@@ -1443,7 +1444,7 @@
 | Evil Garden | 1988 | Demonware | Evil Garden (1988)(Demonware)\[cr] | Starts |
 | Evil's Doom v0.I067 (demo-playable) | 1995 | Full Void | Evil's Doom v0.I067 (demo-playable) (1995)(Full Void) | Starts |
 | Evil's Doom v0.VI94 (demo-playable) | 1994 | Full Void | Evil's Doom v0.VI94 (demo-playable) (1994)(Full Void) | Starts |
-| Evil's Doom v1.0 | 1996 | Olympian | Evil's Doom v1.0 (1996)(Olympian)(AGA)(Disk 01 of 10)\[cr CRX - Bad Karma]\[HD] | **Does not start** |
+| Evil's Doom v1.0 | 1996 | Olympian | Evil's Doom v1.0 (1996)(Olympian)(AGA)(Disk 01 of 10)\[cr CRX - Bad Karma]\[HD] | Opens in your Workbench |
 | Evolution Cryser | 1989 | Kingsoft | Evolution Cryser (1989)(Kingsoft)\[cr VF] | Starts |
 | Excalibur | 1988 | Kingsoft | Excalibur (1988)(Kingsoft)\[cr WOW] | Starts |
 | Excellent Card Games | 1993 | Tower | Excellent Card Games (1993)(Tower) | Starts |
@@ -1493,7 +1494,7 @@
 | F1 Manager | 1989 | Simulmondo | F1 Manager (1989)(Simulmondo)(IT)(Disk 1 of 2)\[cr PNA] | Starts |
 | F1 Tornado | 1992 | Zeppelin | F1 Tornado (1992)(Zeppelin)\[cr BST - FSN]\[t +1 BST - FSN] | Starts |
 | F17 Challenge | 1993 | Team 17 | F17 Challenge (1993)(Team 17)(Disk 1 of 2)\[cr PDX] | Starts |
-| F40 Pursuit Simulator | 1989 | Titus | F40 Pursuit Simulator (1989)(Titus)(US)\[cr] | **Does not start** |
+| F40 Pursuit Simulator | 1989 | Titus | F40 Pursuit Simulator (1989)(Titus)(US)\[cr] | Starts |
 | FA-18 Interceptor | 1988 | Electronic Arts | FA-18 Interceptor (1988)(Electronic Arts)\[cr UA] | Starts |
 | Face-Off - Ice Hockey | 1991 | Krisalis | Face-Off - Ice Hockey (1991)(Krisalis)(M5)\[cr SR] | Starts |
 | Faces ... Tris III | 1991 | Spectrum HoloByte | Faces ... Tris III (1991)(Spectrum HoloByte)\[cr SR]\[h PNS] | Starts |
@@ -1510,7 +1511,7 @@
 | Falcon v1.20 | 1989 | Mirrorsoft | Falcon v1.20 (1989)(Mirrorsoft)(Disk 1 of 2)\[cr] | Starts |
 | Falcon v1.3 - Mission Disk Volume II - Operation Firefight | 1990 | Mirrorsoft | Falcon v1.3 - Mission Disk Volume II - Operation Firefight (1990)(Mirrorsoft)\[cr PDX]\[data disk] | Starts |
 | Falcon v1.3 - Mission Disk Volume II - Operation Firefight | 1990 | Spectrum HoloByte | Falcon v1.3 - Mission Disk Volume II - Operation Firefight (1990)(Spectrum HoloByte)(US)\[data disk] | Starts |
-| Fallen Angel | 1989 | Screen 7 | Fallen Angel (1989)(Screen 7)\[cr VF] | **Does not start** |
+| Fallen Angel | 1989 | Screen 7 | Fallen Angel (1989)(Screen 7)\[cr VF] | Starts |
 | Fallen Empire | 1992 | Mirage Media | Fallen Empire (1992-07-22)(Mirage Media)(DE)(Disk 1 of 4)(Intro) | Starts |
 | Familien Duell | 1992 | PCSL | Familien Duell (1992)(PCSL)(DE)\[cr AFL] | Starts |
 | Famous Five, The - Five on a Treasure Island | 1990 | Enigma Variations | Famous Five, The - Five on a Treasure Island (1990)(Enigma Variations)\[cr CSL]\[a] | Starts |
@@ -1542,7 +1543,7 @@
 | Fears CD32 | 1995 | Manyk | Fears CD32 (1995)(Manyk)(AGA)(Disk 1 of 3)\[cr WT]\[HD, CD32 rip] | Starts |
 | Federation Quest 1 - B.S.S. Jane Seymour | 1990 | Gremlin | Federation Quest 1 - B.S.S. Jane Seymour (1990)(Gremlin)(beta)(Disk 1 of 2)\[cr Black Monks] | Starts |
 | Femme Fatale Data Disk Volume 3 | 1989 | Graphic Expressions | Femme Fatale Data Disk Volume 3 (1989)(Graphic Expressions)\[h QTX]\[data disk] | Starts |
-| Femme Fatale Data Disk Volume 9 | 1989 | Graphic Expressions | Femme Fatale Data Disk Volume 9 (1989)(Graphic Expressions)\[data disk] | **Does not start** |
+| Femme Fatale Data Disk Volume 9 | 1989 | Graphic Expressions | Femme Fatale Data Disk Volume 9 (1989)(Graphic Expressions)\[data disk] | Opens in your Workbench |
 | Femme Fatale v1.0 | 1989 | Graphic Expressions | Femme Fatale v1.0 (1989)(Graphic Expressions)\[cr PNA] | Starts |
 | Femme Fatale v2.0 | 1991 | Graphic Expressions | Femme Fatale v2.0 (1991)(Graphic Expressions)\[cr SR] | Starts |
 | Femme Fatale v3.0 | 1992 | Graphic Expressions | Femme Fatale v3.0 (1992)(Graphic Expressions)\[cr] | Starts |
@@ -1581,7 +1582,7 @@
 | Final Fight | 1991 | U.S. Gold | Final Fight (1991)(U.S. Gold)(Disk 1 of 2)\[cr] | Starts |
 | Final Mission, The | 1988 | DigiTek | Final Mission, The (1988)(DigiTek)(US) | Starts |
 | Final Mission, The | 1988 | reLINE | Final Mission, The (1988)(reLINE)\[cr Champs] | Starts |
-| Final Odyssey - Theseus Verses the Minotaur | 1997 | Vulcan | Final Odyssey - Theseus Verses the Minotaur (1997)(Vulcan)(ECS-AGA)(M7)(Disk 01 of 11)\[t +13 Faction]\[HD, CD rip] | **Does not start** |
+| Final Odyssey - Theseus Verses the Minotaur | 1997 | Vulcan | Final Odyssey - Theseus Verses the Minotaur (1997)(Vulcan)(ECS-AGA)(M7)(Disk 01 of 11)\[t +13 Faction]\[HD, CD rip] | Opens in your Workbench |
 | Final Trip, The | 1987 | Softgang | Final Trip, The (1987)(Softgang)\[h TWI - DJ99] | Starts |
 | Financial Time Machine, The | 1986 | Insight | Financial Time Machine, The (1986)(Insight) | Starts |
 | Fire and Brimstone | 1990 | Firebird | Fire and Brimstone (1990)(Firebird)\[cr ACC - Defjam - CCS] | Starts |
@@ -1636,8 +1637,8 @@
 | Fly Fighter | 1989 | Digital Magic | Fly Fighter (1989)(Digital Magic)\[cr TRSI]\[t +3 TRSI] | Starts |
 | Fly Harder CD32 | 1994 | Buzz | Fly Harder CD32 (1994)(Buzz)\[cr SP]\[CD32 rip] | Starts |
 | Fly Harder v1.00 | 1994 | Starbyte | Fly Harder v1.00 (1994)(Starbyte)(Disk 1 of 2)\[h DCD] | Starts |
-| Flyin' High - Data Disk 1 | 1997 | APC&TCP | Flyin' High - Data Disk 1 (1997)(APC&TCP)(AGA)(Disk 2 of 2)\[data disk] | **Does not start** |
-| Flyin' High v1.01 | 1997 | APC&TCP | Flyin' High v1.01 (1997-06-25)(APC&TCP)(AGA)(DE)(Disk 1 of 9)\[CD rip]\[HD, 4Mb Fast] | **Does not start** |
+| Flyin' High - Data Disk 1 | 1997 | APC&TCP | Flyin' High - Data Disk 1 (1997)(APC&TCP)(AGA)(Disk 2 of 2)\[data disk] | Opens in your Workbench |
+| Flyin' High v1.01 | 1997 | APC&TCP | Flyin' High v1.01 (1997-06-25)(APC&TCP)(AGA)(DE)(Disk 1 of 9)\[CD rip]\[HD, 4Mb Fast] | Opens in your Workbench |
 | Flying Shark | 1989 | Firebird | Flying Shark (1989)(Firebird) | Starts |
 | Fool's Errand, The v1.0 | 1990 | Miles Computing | Fool's Errand, The v1.0 (1990-06)(Miles Computing)(Disk 1 of 2)\[cr SR] | Starts |
 | Football Boss | 1991 | Cult | Football Boss (1991)(Cult)\[h QTX] | Starts |
@@ -1649,7 +1650,7 @@
 | Football Director II | 1988 | D & H Games | Football Director II (1988-10-20)(D & H Games) | Starts |
 | Football Director II v2 | 1991 | D & H Games | Football Director II v2 (1991)(D & H Games)(M5) | Starts |
 | Football Director II v2.06D | 1991 | D & H Games | Football Director II v2.06D (1991-09-24)(D & H Games)(M5)(beta) | Starts |
-| Football Glory Indoors (demo-playable) | 1996 | CroTeam | Football Glory Indoors (demo-playable) (1996)(CroTeam)(AGA)(Disk 1 of 2)\[WB] | **Does not start** |
+| Football Glory Indoors (demo-playable) | 1996 | CroTeam | Football Glory Indoors (demo-playable) (1996)(CroTeam)(AGA)(Disk 1 of 2)\[WB] | Opens in your Workbench |
 | Football Glory v1.0 rev20.31 | 1994 | Black Legend | Football Glory v1.0 rev20.31 (1994)(Black Legend)(Disk 1 of 2)\[cr PDX] | Starts |
 | Football Glory v1.01 rev20.31 | 1994 | Black Legend | Football Glory v1.01 rev20.31 (1994)(Black Legend)(AGA)(Disk 1 of 3)\[cr Loons] | Starts |
 | Football Manager | 1990 | Prism Leisure | Football Manager (1990)(Prism Leisure) | Starts |
@@ -1683,7 +1684,7 @@
 | Fort Apache v1.0 | 1991 | Impressions | Fort Apache v1.0 (1991)(Impressions)(M5)\[cr SR] | Starts |
 | Fortress Underground | 1987 | Kingsoft | Fortress Underground (1987)(Kingsoft) | Starts |
 | Fortuna | 1993 | Twin Spark Soft | Fortuna (1993)(Twin Spark Soft)(PL) | Starts |
-| Foundation Editor v1.00 | 1996 | Burkey, Paul | Foundation Editor v1.00 (1996)(Burkey, Paul)(AGA)(beta)\[addon] | **Does not start** |
+| Foundation Editor v1.00 | 1996 | Burkey, Paul | Foundation Editor v1.00 (1996)(Burkey, Paul)(AGA)(beta)\[addon] | Opens in your Workbench |
 | Foundation's Waste | 1988 | Exocet | Foundation's Waste (1988)(Exocet)\[cr Trilogy] | Starts |
 | Four Crystals of Trazere, The v1.02 | 1992 | Mindscape | Four Crystals of Trazere, The v1.02 (1992-03-21)(Mindscape)(US)(Disk 1 of 2)\[cr NMS] | Starts |
 | Franco Baresi World Cup - Kick Off | 1988 | Anco | Franco Baresi World Cup - Kick Off (1988)(Anco)(IT)\[h BitBox] | Starts |
@@ -1712,13 +1713,13 @@
 | Fruit Machine | 1990 | Byte Back | Fruit Machine (1990)(Byte Back)\[cr Casey] | Starts |
 | Fruitmachine | 1991 | Courbois | Fruitmachine (1991)(Courbois)(NL)\[h LGD]\[v Switch Off] | Starts |
 | Fruitmania | 1989 | BBS de Saen | Fruitmania (1989)(BBS de Saen)(NL) | Starts |
-| Fugger | 1989 | Bomico | Fugger (1989)(Bomico)(DE)\[h Supreme]\[codes on disk] | **Does not start** |
+| Fugger | 1989 | Bomico | Fugger (1989)(Bomico)(DE)\[h Supreme]\[codes on disk] | Starts |
 | Full Contact | 1991 | Team 17 | Full Contact (1991)(Team 17)(Disk 1 of 2) | Starts |
 | Full Contact (demo-playable) | 1991 | Team 17 | Full Contact (demo-playable) (1991)(Team 17)\[h Antiaction] | Starts |
 | Full Metal Planete | 1989 | Infogrames | Full Metal Planete (1989)(Infogrames)\[cr QTX] | Starts |
 | Full Metal Planete | 1990 | Draconian | Full Metal Planete (1990)(Draconian)(US) | Starts |
 | Fullspeed | 1990 | Magic Soft | Fullspeed (1990)(Magic Soft)\[cr VF] | Starts |
-| Funturatum | 1996 | Twin Spark Soft | Funturatum (1996)(Twin Spark Soft)(PL)\[h WT] | **Does not start** |
+| Funturatum | 1996 | Twin Spark Soft | Funturatum (1996)(Twin Spark Soft)(PL)\[h WT] | Starts |
 | Fury of the Furries | 1993 | Kalisto - Mindscape | Fury of the Furries (1993)(Kalisto - Mindscape)(M5)(Disk 1 of 5)(Intro)\[cr CLS] | Starts |
 | Fury of the Furries CD32 | 1994 | Mindscape | Fury of the Furries CD32 (1994)(Mindscape)(AGA)(M5)(Disk 1 of 6)\[h GOD]\[CD32 rip, Quarterback 6.0 archive] | Starts |
 | Fusion | 1988 | Electronic Arts | Fusion (1988)(Electronic Arts)\[cr TPB]\[h HQC] | Starts |
@@ -1747,7 +1748,7 @@
 | Hacker II - The Doomsday Papers v1.0 | 1986 | Activision | Hacker II - The Doomsday Papers v1.0 (1986)(Activision) | Starts |
 | Hagar | 1991 | Kingsoft | Hagar (1991)(Kingsoft)(DE)(Disk 1 of 3) | Starts |
 | Hagar the Horrible | 1991 | Kingsoft | Hagar the Horrible (1991)(Kingsoft)(Disk 1 of 3)\[cr NMS] | Starts |
-| Halley Project, The - A Mission in Our Solar System | 1986 | Mindscape | Halley Project, The - A Mission in Our Solar System (1986)(Mindscape)\[cr] | **Does not start** |
+| Halley Project, The - A Mission in Our Solar System | 1986 | Mindscape | Halley Project, The - A Mission in Our Solar System (1986)(Mindscape)\[cr] | Starts |
 | Halls of Montezuma v1.11 | 1991 | SSG | Halls of Montezuma v1.11 (1991)(SSG)(Disk 1 of 2) | Starts |
 | Hammer Boy | 1990 | Dinamic | Hammer Boy (1990)(Dinamic)\[cr SKN] | Starts |
 | Hammerfist | 1990 | Activision | Hammerfist (1990)(Activision)\[cr PNA]\[t +2 PNA] | Starts |
@@ -1764,15 +1765,15 @@
 | Hard Drivin' | 1990 | Tengen - Domark | Hard Drivin' (1990)(Tengen - Domark)\[cr VF] | Starts |
 | Hard Drivin' II - Drive Harder | 1991 | Tengen - Domark | Hard Drivin' II - Drive Harder (1991)(Tengen - Domark)\[cr HZ] | Starts |
 | Hard Nova | 1991 | Electronic Arts | Hard Nova (1991)(Electronic Arts)(Disk 1 of 3)(Earth)\[cr CSL] | Starts |
-| HardBall II | 1990 | Accolade | HardBall II (1990)(Accolade)\[cr PNA] | **Does not start** |
+| HardBall II | 1990 | Accolade | HardBall II (1990)(Accolade)\[cr PNA] | Starts |
 | HardBall! | 1987 | Accolade | HardBall! (1987)(Accolade) | Starts |
-| Hare Raising Havoc | 1992 | Disney - Infogrames | Hare Raising Havoc (1992)(Disney - Infogrames)(Disk 1 of 6)\[HD] | **Does not start** |
+| Hare Raising Havoc | 1992 | Disney - Infogrames | Hare Raising Havoc (1992)(Disney - Infogrames)(Disk 1 of 6)\[HD] | Opens in your Workbench |
 | Harlequin | 1992 | Gremlin | Harlequin (1992)(Gremlin)(Disk 1 of 3)(Intro)\[cr SR] | Starts |
 | Harley-Davidson - The Road to Sturgis | 1990 | Mindscape | Harley-Davidson - The Road to Sturgis (1990)(Mindscape)\[cr TRSI] | Starts |
 | Harpoon - Signature Edition | 1992 | Three-Sixty | Harpoon - Signature Edition (1992)(Three-Sixty)(US)(Disk 1 of 4)\[cr SR]\[FD-HD] | Starts |
-| Harpoon Battleset 2 - North Atlantic Convoys | 1990 | Electronic Arts | Harpoon Battleset 2 - North Atlantic Convoys (1990)(Electronic Arts)\[data disk] | **Does not start** |
+| Harpoon Battleset 2 - North Atlantic Convoys | 1990 | Electronic Arts | Harpoon Battleset 2 - North Atlantic Convoys (1990)(Electronic Arts)\[data disk] | Opens in your Workbench |
 | Harpoon Battleset 3 - The Mediterranean Conflict | 1992 | Electronic Arts | Harpoon Battleset 3 - The Mediterranean Conflict (1992)(Electronic Arts)\[h BST]\[data disk] | Starts |
-| Harpoon Battleset 4 - The Indian Ocean | 1992 | Electronic Arts | Harpoon Battleset 4 - The Indian Ocean (1992)(Electronic Arts)\[data disk] | **Does not start** |
+| Harpoon Battleset 4 - The Indian Ocean | 1992 | Electronic Arts | Harpoon Battleset 4 - The Indian Ocean (1992)(Electronic Arts)\[data disk] | Opens in your Workbench |
 | Harpoon Scenario Editor v1.0 | 1992 | PSS | Harpoon Scenario Editor v1.0 (1992)(PSS)\[construction kit] | Starts |
 | Harpoon Scenario Editor v1.0 | 1992 | Three-Sixty | Harpoon Scenario Editor v1.0 (1992)(Three-Sixty)(US)\[construction kit] | Starts |
 | Harpoon v1.0 | 1990 | PSS | Harpoon v1.0 (1990)(PSS)(Disk 1 of 2)\[cr BNX] | Starts |
@@ -1823,7 +1824,7 @@
 | Hibernated 1 - This Place is Death r14 | 2018 | Poly.Play | Hibernated 1 - This Place is Death r14 (2018-07-20)(Poly.Play)\[DAAD] | Starts |
 | Hibernated 1 - This Place is Death r17 | 2018 | Poly.Play | Hibernated 1 - This Place is Death r17 (2018-08-29)(Poly.Play)\[DAAD] | Starts |
 | High Seas Trader | 1995 | Impressions | High Seas Trader (1995)(Impressions)(AGA)(DE)(Disk 1 of 4)\[h PGS] | Starts |
-| High Steel | 1989 | Screen 7 | High Steel (1989)(Screen 7) | **Does not start** |
+| High Steel | 1989 | Screen 7 | High Steel (1989)(Screen 7) | Starts |
 | Highway Hawks | 1988 | Anco | Highway Hawks (1988)(Anco)(Disk 1 of 2) | Starts |
 | Highway Patrol II | 1990 | Microids | Highway Patrol II (1990)(Microids)\[cr QTX] | Starts |
 | Highway Patrol II | 1990 | Titus | Highway Patrol II (1990)(Titus)\[cr] | Starts |
@@ -1833,12 +1834,12 @@
 | Hillsfar v1.0 | 1989 | SSI | Hillsfar v1.0 (1989)(SSI) | Starts |
 | Hired Guns v0.7.34.14 (demo-playable) | 1993 | Psygnosis | Hired Guns v0.7.34.14 (demo-playable) (1993-01-04)(Psygnosis)(M5) | Starts |
 | Hired Guns v1.08.39.25 | 1993 | Psygnosis | Hired Guns v1.08.39.25 (1993-09-24)(Psygnosis)(M5)(Disk 1 of 5) | Starts |
-| Hirnriss | 1995 | Schatztruhe | Hirnriss (1995)(Schatztruhe)(DE) | **Does not start** |
+| Hirnriss | 1995 | Schatztruhe | Hirnriss (1995)(Schatztruhe)(DE) | Starts |
 | Historia Interminable II, La | 1992 | Linel | Historia Interminable II, La (1992)(Linel)(ES) | Starts |
 | Historia Powszechna v1.0 | 1994 | TimSoft | Historia Powszechna v1.0 (1994)(TimSoft)(PL)\[cr WT] | Starts |
 | Historyline 1914-1918 | 1993 | Blue Byte | Historyline 1914-1918 (1993)(Blue Byte)(DE)(Disk 1 of 7) | Starts |
 | Hitchhiker's Guide to the Galaxy, The r58 | 1986 | Infocom | Hitchhiker's Guide to the Galaxy, The r58 (1986)(Infocom) | Starts |
-| Hockey League Simulator v1.02 | 1989 | Bethesda Softworks | Hockey League Simulator v1.02 (1989)(Bethesda Softworks)\[cr TSK - Subway - Mirage] | **Does not start** |
+| Hockey League Simulator v1.02 | 1989 | Bethesda Softworks | Hockey League Simulator v1.02 (1989)(Bethesda Softworks)\[cr TSK - Subway - Mirage] | Starts |
 | Hockey League Simulator v2.00 | 1991 | Bethesda Softworks | Hockey League Simulator v2.00 (1991)(Bethesda Softworks)\[h BST - FSN] | Starts |
 | Hockey Pista | 1990 | Lindasoft | Hockey Pista (1990)(Lindasoft)(IT) | Starts |
 | Hoi | 1992 | Hollyware | Hoi (1992)(Hollyware)\[cr SR]\[t +2 AYS] | Starts |
@@ -1862,7 +1863,7 @@
 | Horror Zombies from the Crypt | 1991 | Millennium | Horror Zombies from the Crypt (1991)(Millennium)\[cr HZ] | Starts |
 | Hostage - Rescue Mission | 1989 | Mindscape | Hostage - Rescue Mission (1989)(Mindscape)(US)\[cr] | Starts |
 | Hostages | 1988 | Infogrames | Hostages (1988)(Infogrames)\[cr] | Starts |
-| Hostile Breed | 1992 | Palace | Hostile Breed (1992)(Palace)(Disk 1 of 3)(Boot)\[unreleased] | **Does not start** |
+| Hostile Breed | 1992 | Palace | Hostile Breed (1992)(Palace)(Disk 1 of 3)(Boot)\[unreleased] | Starts |
 | Hot Rod | 1990 | Activision | Hot Rod (1990)(Activision)\[cr MAD] | Starts |
 | Hot Rubber | 1992 | Palace | Hot Rubber (1992)(Palace)\[h] | Starts |
 | Hotball | 1988 | Satory | Hotball (1988)(Satory)(EU)\[cr VF - Beyonders] | Starts |
@@ -1901,7 +1902,7 @@
 | Hydacorn | 1995 | InterComp | Hydacorn (1995)(InterComp)(PL) | Starts |
 | Hydra | 1991 | Tengen - Domark | Hydra (1991)(Tengen - Domark)\[cr HP]\[t +4 HP] | Starts |
 | Hydra | 1990 | Tengen - Domark | Hydra (1990)(Tengen - Domark)(Disk 1 of 2)\[cr Flashtro]\[t +9 Flashtro] | Starts |
-| HypeRace v2.0 | 1995 | Impact Productions | HypeRace v2.0 (1995)(Impact Productions)(Disk 1 of 3)\[h Fazwonga]\[KS2.0] | **Does not start** |
+| HypeRace v2.0 | 1995 | Impact Productions | HypeRace v2.0 (1995)(Impact Productions)(Disk 1 of 3)\[h Fazwonga]\[KS2.0] | Starts |
 | Hyperdome | 1989 | Exocet | Hyperdome (1989)(Exocet) | Starts |
 | Hyperforce | 1989 | Prism Leisure | Hyperforce (1989)(Prism Leisure)\[cr VF] | Starts |
 | Hyperion | 1994 | Black Legend - Kompart | Hyperion (1994)(Black Legend - Kompart) | Starts |
@@ -1925,7 +1926,7 @@
 | Immortal, The | 1990 | Electronic Arts | Immortal, The (1990)(Electronic Arts)(Disk 1 of 2)\[cr] | Starts |
 | Impact 95 | 1995 | Audiogenic | Impact 95 (1995)(Audiogenic)\[cr HF] | Starts |
 | Impact! | 1987 | Audiogenic | Impact! (1987)(Audiogenic)\[cr A-Ha] | Starts |
-| Imperator v1.21 | 1998 | Epic Marketing | Imperator v1.21 (1998)(Epic Marketing)(Disk 1 of 2)\[h Crest]\[HD] | **Does not start** |
+| Imperator v1.21 | 1998 | Epic Marketing | Imperator v1.21 (1998)(Epic Marketing)(Disk 1 of 2)\[h Crest]\[HD] | Opens in your Workbench |
 | Imperium | 1990 | Electronic Arts | Imperium (1990)(Electronic Arts)\[cr OCL] | Starts |
 | Impossamole | 1990 | Gremlin | Impossamole (1990)(Gremlin)\[cr PNA] | Starts |
 | Impossible Mission 2025 - The Special Edition v1.00 | 1994 | MicroProse | Impossible Mission 2025 - The Special Edition v1.00 (1994-05-12)(MicroProse)(AGA)(M5)(Disk 1 of 2)\[cr HLM] | Starts |
@@ -1983,7 +1984,7 @@
 | International Soccer Challenge v1.00 | 1989 | MicroStyle | International Soccer Challenge v1.00 (1989)(MicroStyle)\[cr PDX] | Starts |
 | International Sports Challenge | 1992 | Empire | International Sports Challenge (1992)(Empire)(Disk 1 of 4)\[cr ATX] | Starts |
 | International Tennis | 1992 | Zeppelin | International Tennis (1992)(Zeppelin)\[cr QTX] | Starts |
-| International Truck Racing | 1992 | Zeppelin | International Truck Racing (1992)(Zeppelin)\[f AGA Ministry] | **Does not start** |
+| International Truck Racing | 1992 | Zeppelin | International Truck Racing (1992)(Zeppelin)\[f AGA Ministry] | Starts |
 | Internationale Soccer Herausforderung v1.00 | 1989 | MicroStyle | Internationale Soccer Herausforderung v1.00 (1989)(MicroStyle)(DE)\[cr SR - Valhalla] | Starts |
 | Interphase | 1989 | Image Works | Interphase (1989)(Image Works) | Starts |
 | Interphase | 1990 | Image Works | Interphase (1990)(Image Works) | Starts |
@@ -2030,8 +2031,8 @@
 | Jack Nicklaus' Course Designers Clip Art Volume 1 | 1990 | Accolade | Jack Nicklaus' Course Designers Clip Art Volume 1 (1990)(Accolade)\[h CSL]\[data disk - Unlimited Golf & Course Design] | Starts |
 | Jack Nicklaus' Greatest 18 Holes of Major Championship Golf | 1989 | Accolade | Jack Nicklaus' Greatest 18 Holes of Major Championship Golf (1989)(Accolade)(Disk 1 of 2)(Program Disk)\[cr VF] | Starts |
 | Jack Nicklaus' Presents - The Great Courses of the U.S. Open | 1991 | Accolade | Jack Nicklaus' Presents - The Great Courses of the U.S. Open (1991)(Accolade)\[h Appear]\[data disk] | Starts |
-| Jack Nicklaus' Presents - The International Course Disk | 1990 | Accolade | Jack Nicklaus' Presents - The International Course Disk (1990)(Accolade)\[data disk] | **Does not start** |
-| Jack Nicklaus' Presents - The Major Championship Courses of 1989 | 1989 | Accolade | Jack Nicklaus' Presents - The Major Championship Courses of 1989 (1989)(Accolade)\[data disk] | **Does not start** |
+| Jack Nicklaus' Presents - The International Course Disk | 1990 | Accolade | Jack Nicklaus' Presents - The International Course Disk (1990)(Accolade)\[data disk] | Opens in your Workbench |
+| Jack Nicklaus' Presents - The Major Championship Courses of 1989 | 1989 | Accolade | Jack Nicklaus' Presents - The Major Championship Courses of 1989 (1989)(Accolade)\[data disk] | Opens in your Workbench |
 | Jack Nicklaus' Presents - The Major Championship Courses of 1991 | 1991 | Accolade | Jack Nicklaus' Presents - The Major Championship Courses of 1991 (1991)(Accolade)\[h CSL]\[data disk] | Starts |
 | Jack Nicklaus' Unlimited Golf & Course Design | 1990 | Accolade | Jack Nicklaus' Unlimited Golf & Course Design (1990)(Accolade)(Disk 1 of 2)\[cr PDX]\[Unlimited Golf] | Starts |
 | Jack Nicklaus' Unlimited Golf & Course Design | 1991 | Accolade | Jack Nicklaus' Unlimited Golf & Course Design (1991)(Accolade)(Disk 1 of 2)\[cr]\[Unlimited Golf]\[compilation] | Starts |
@@ -2039,7 +2040,7 @@
 | Jaguar XJ220 | 1992 | Core | Jaguar XJ220 (1992)(Core)(Disk 1 of 2)\[cr SR] | Starts |
 | Jahangir Khan's World Championship Squash | 1991 | Krisalis | Jahangir Khan's World Championship Squash (1991)(Krisalis)(M5)\[cr] | Starts |
 | Jail Break | 1990 | Odyssey | Jail Break (1990)(Odyssey) | Starts |
-| Jaktar - Der Elfenstein v0.42 (demo-playable) | 1995 | APC&TCP | Jaktar - Der Elfenstein v0.42 (demo-playable) (1995)(APC&TCP)(DE)(Disk 1 of 9)\[HD] | **Does not start** |
+| Jaktar - Der Elfenstein v0.42 (demo-playable) | 1995 | APC&TCP | Jaktar - Der Elfenstein v0.42 (demo-playable) (1995)(APC&TCP)(DE)(Disk 1 of 9)\[HD] | Opens in your Workbench |
 | Jaktar - Der Elfenstein v1.0 | 1996 | APC&TCP | Jaktar - Der Elfenstein v1.0 (1996)(APC&TCP)(DE)(Disk 1 of 5)\[cr PDY]\[HD] | Starts |
 | James Clavell's Shogun r295 | 1989 | Infocom | James Clavell's Shogun r295 (1989)(Infocom)\[h Dodo] | Starts |
 | James Pond - Underwater Agent | 1990 | Millennium | James Pond - Underwater Agent (1990)(Millennium)(beta)\[cr OCL] | Starts |
@@ -2063,7 +2064,7 @@
 | Jetstrike | 1994 | Rasputin | Jetstrike (1994)(Rasputin)(AGA)(Disk 1 of 5)(Intro)\[h PSG] | Starts |
 | Jetstrike (demo-playable) | 1993 | Rasputin | Jetstrike (demo-playable) (1993)(Rasputin) | Starts |
 | Jetstrike Junior | 1991 | Rasputin | Jetstrike Junior (1991)(Rasputin) | Starts |
-| Jewels of Darkness | 1986 | Rainbird | Jewels of Darkness (1986)(Rainbird)\[WB]\[compilation] | **Does not start** |
+| Jewels of Darkness | 1986 | Rainbird | Jewels of Darkness (1986)(Rainbird)\[WB]\[compilation] | Opens in your Workbench |
 | Jigsaw Mania | 1987 | King Size | Jigsaw Mania (1987)(King Size)\[b release] | Starts |
 | Jigsaw Puzzle Mania | 1990 | CDS | Jigsaw Puzzle Mania (1990)(CDS)(Disk 1 of 2)\[cr QTX] | Starts |
 | Jigsaw! - Ultimate Electronic Puzzle | 1989 | ESP | Jigsaw! - Ultimate Electronic Puzzle (1989)(ESP)(EU)\[cr PNA] | Starts |
@@ -2072,7 +2073,7 @@
 | Jimmy's Fantastic Journey (demo-playable) | 1995 | Lionheart | Jimmy's Fantastic Journey (demo-playable) (1995)(Lionheart)\[h Digital Harem] | Starts |
 | Jimmy's Fantastic Journey v1.2 | 1995 | Euro Power Pack | Jimmy's Fantastic Journey v1.2 (1995)(Euro Power Pack)\[cp codewheel] | Starts |
 | Jimmy's Fantastic Journey v1.3 | 1995 | Lionheart | Jimmy's Fantastic Journey v1.3 (1995)(Lionheart)\[cr Crest] | Starts |
-| Jinks | 1988 | Rainbow Arts | Jinks (1988)(Rainbow Arts)(Disk 1 of 2)\[cr Defjam] | **Does not start** |
+| Jinks | 1988 | Rainbow Arts | Jinks (1988)(Rainbow Arts)(Disk 1 of 2)\[cr Defjam] | Starts |
 | Jinxter v1.0 | 1987 | Rainbird | Jinxter v1.0 (1987)(Rainbird) | Starts |
 | Joan of Arc - Siege & the Sword | 1989 | GO! | Joan of Arc - Siege & the Sword (1989)(GO!)(Disk 1 of 2) | Starts |
 | Joan of Arc - Siege & the Sword v1.0 | 1989 | Broderbund | Joan of Arc - Siege & the Sword v1.0 (1989)(Broderbund)(US)(Disk 1 of 2)\[cr PNA] | Starts |
@@ -2156,7 +2157,7 @@
 | Kick Off 2 - KOA Competition v0.50 | 200x | Anco | Kick Off 2 - KOA Competition v0.50 (200x)(Anco)\[p Camber, Steve] | Starts |
 | Kick Off 2 - KOA Competition v0.51 | 200x | Anco | Kick Off 2 - KOA Competition v0.51 (200x)(Anco)\[p Camber, Steve] | Starts |
 | Kick Off 2 - KOA Competition v0.52 | 200x | Anco | Kick Off 2 - KOA Competition v0.52 (200x)(Anco)\[p Camber, Steve] | Starts |
-| Kick Off 2 - KOA Competition v0.53 | 200x | Anco | Kick Off 2 - KOA Competition v0.53 (200x)(Anco)\[p Camber, Steve] | **Does not start** |
+| Kick Off 2 - KOA Competition v0.53 | 200x | Anco | Kick Off 2 - KOA Competition v0.53 (200x)(Anco)\[p Camber, Steve] | Starts |
 | Kick Off 2 - KOA Competition v0.60 | 200x | Anco | Kick Off 2 - KOA Competition v0.60 (200x)(Anco)\[p Camber, Steve] | Starts |
 | Kick Off 2 - KOA Competition v0.62 | 2005 | Anco | Kick Off 2 - KOA Competition v0.62 (2005)(Anco)\[p Camber, Steve] | Starts |
 | Kick Off 2 - KOA Competition v0.63 | 2005 | Anco | Kick Off 2 - KOA Competition v0.63 (2005)(Anco)\[p Camber, Steve] | Starts |
@@ -2247,7 +2248,7 @@
 | KIN | 1990 | Entertainment and Computer Products | KIN (1990)(Entertainment and Computer Products)\[KS1.2] | Starts |
 | King of Chicago, The | 1987 | Cinemaware | King of Chicago, The (1987)(Cinemaware)(Disk 1 of 2)\[cr HQC - HTL]\[f PAL HQC] | Starts |
 | King of Chicago, The (demo-rolling) | 1987 | Cinemaware | King of Chicago, The (demo-rolling) (1987)(Cinemaware) | Starts |
-| King of Karate | 1992 | Centaur | King of Karate (1992)(Centaur)(Disk 1 of 2)\[HD, req. RTG] | **Does not start** |
+| King of Karate | 1992 | Centaur | King of Karate (1992)(Centaur)(Disk 1 of 2)\[HD, req. RTG] | Opens in your Workbench |
 | King of the Barbarians | 1989 | ECP | King of the Barbarians (1989)(ECP)(AU)\[cr Cave]\[KS1.2] | Starts |
 | King's Bounty v1.00 | 1991 | New World Computing | King's Bounty v1.00 (1991)(New World Computing)\[cr SR] | Starts |
 | King's Quest - Quest for the Crown v1.0U | 1987 | Sierra | King's Quest - Quest for the Crown v1.0U (1987)(Sierra)(Disk 1 of 2)(Boot Disk) | Starts |
@@ -2318,7 +2319,7 @@
 | Last Inca II, The - Quest of Fate | 1990 | Free Spirit | Last Inca II, The - Quest of Fate (1990)(Free Spirit)\[p TT] | Starts |
 | Last Inca, The | 1989 | Free Spirit | Last Inca, The (1989)(Free Spirit) | Starts |
 | Last Ninja 2 - Back With a Vengeance | 1990 | System 3 | Last Ninja 2 - Back With a Vengeance (1990)(System 3)\[cr PDX] | Starts |
-| Last Ninja 3 | 1991 | System 3 | Last Ninja 3 (1991-09-19)(System 3)(Disk 1 of 2)\[cr CPY] | **Does not start** |
+| Last Ninja 3 | 1991 | System 3 | Last Ninja 3 (1991-09-19)(System 3)(Disk 1 of 2)\[cr CPY] | Starts |
 | Last Ninja 3 CD32 | 1994 | System 3 | Last Ninja 3 CD32 (1994)(System 3)(Disk 1 of 2)\[cr Neutron]\[CD32 rip] | Starts |
 | Last Ninja Remix | 1990 | System 3 | Last Ninja Remix (1990)(System 3)(Disk 1 of 3)\[cr SR] | Starts |
 | Last Soldier, The | 1994 | Mirage Media | Last Soldier, The (1994)(Mirage Media)(PL)(Disk 1 of 2)\[cr Embryo] | Starts |
@@ -2371,7 +2372,7 @@
 | Lemmings 2 - The Tribes | 1993 | Psygnosis | Lemmings 2 - The Tribes (1993)(Psygnosis)(Disk 1 of 3)(Intro)\[cr FLT]\[m] | Starts |
 | Lemmings 2 - The Tribes (demo-playable) | 1993 | Psygnosis | Lemmings 2 - The Tribes (demo-playable) (1993)(Psygnosis) | Starts |
 | Lemmings CD32 | 1994 | Psygnosis | Lemmings CD32 (1994)(Psygnosis)(Disk 1 of 2)\[cr IPT]\[CD32 rip]\[KS3.0] | Starts |
-| Lemmings CDTV | 1991 | Psygnosis | Lemmings CDTV (1991)(Psygnosis)(Disk 1 of 2)\[cr QUBE]\[HD, CDTV rip] | **Does not start** |
+| Lemmings CDTV | 1991 | Psygnosis | Lemmings CDTV (1991)(Psygnosis)(Disk 1 of 2)\[cr QUBE]\[HD, CDTV rip] | Starts |
 | Leonardo | 1989 | Starbyte | Leonardo (1989)(Starbyte) | Starts |
 | Les Manley in - Search for the King v1.00 | 1991 | Accolade | Les Manley in - Search for the King v1.00 (1991)(Accolade)(Disk 1 of 5) | Starts |
 | Lethal Weapon | 1992 | Ocean | Lethal Weapon (1992-11-19)(Ocean)\[cr FLT] | Starts |
@@ -2386,7 +2387,7 @@
 | Liga Polska Manager '96 | 1995 | MarkSoft | Liga Polska Manager '96 (1995)(MarkSoft)(PL)(Disk 1 of 3)\[cr WT] | Starts |
 | Light Corridor, The | 1990 | Infogrames | Light Corridor, The (1990)(Infogrames)\[cr PDX] | Starts |
 | Light Quest | 1991 | Ubi Soft | Light Quest (1991)(Ubi Soft)(Disk 1 of 3)\[beta 1]\[unreleased] | Starts |
-| Light Quest (demo-slideshow) | 1991 | Ubi Soft | Light Quest (demo-slideshow) (1991)(Ubi Soft)(Disk 1 of 2)\[WB]\[unreleased] | **Does not start** |
+| Light Quest (demo-slideshow) | 1991 | Ubi Soft | Light Quest (demo-slideshow) (1991)(Ubi Soft)(Disk 1 of 2)\[WB]\[unreleased] | Opens in your Workbench |
 | Lightforce v1.0 | 1989 | TSA Media | Lightforce v1.0 (1989)(TSA Media)(Disk 1 of 2)\[cr PNA] | Starts |
 | Limes and Napoleon | 1989 | EAS | Limes and Napoleon (1989)(EAS)\[cr ACC] | Starts |
 | Lin Wu's Challenge | 1990 | Lasersoft | Lin Wu's Challenge (1990)(Lasersoft)\[cr Rod] | Starts |
@@ -2397,7 +2398,7 @@
 | Links - The Challenge of Golf v1.52 | 1992 | Access - U.S. Gold | Links - The Challenge of Golf v1.52 (1992)(Access - U.S. Gold)(Disk 1 of 3)\[h VOB]\[HD] | Starts |
 | Links - The Challenge of Golf v1.53 | 1992 | Access - U.S. Gold | Links - The Challenge of Golf v1.53 (1992)(Access - U.S. Gold)(Disk 1 of 2)\[h Opium] | Starts |
 | Links - The Challenge of Golf v2.00 | 1992 | Kixx XL | Links - The Challenge of Golf v2.00 (1992)(Kixx XL)(Disk 1 of 2)\[budget] | Starts |
-| Links Championship Course - Bountiful Golf Course | 1992 | Access - U.S. Gold | Links Championship Course - Bountiful Golf Course (1992)(Access - U.S. Gold)\[data disk] | **Does not start** |
+| Links Championship Course - Bountiful Golf Course | 1992 | Access - U.S. Gold | Links Championship Course - Bountiful Golf Course (1992)(Access - U.S. Gold)\[data disk] | Opens in your Workbench |
 | Links Championship Course - Firestone Country Club | 1992 | Access - U.S. Gold | Links Championship Course - Firestone Country Club (1992)(Access - U.S. Gold)\[a]\[data disk] | Starts |
 | Lion King, The | 1994 | Virgin | Lion King, The (1994)(Virgin)(AGA)(Disk 1 of 4)\[h DLM] | Starts |
 | Lionheart | 1993 | Thalion | Lionheart (1993-01-06)(Thalion)(beta)(Disk 1 of 3)\[h CDI] | Starts |
@@ -2412,7 +2413,7 @@
 | Little Red Riding Hood v1.1 | 1991 | Coktel Vision | Little Red Riding Hood v1.1 (1991)(Coktel Vision)(M5)(Disk 1 of 2)\[cr SR] | Starts |
 | Little Wizards v1.0 | 1991 | Demonware | Little Wizards v1.0 (1991)(Demonware)\[h QTX - Atomic] | Starts |
 | Live and Let Die - The Computer Game | 1988 | Elite | Live and Let Die - The Computer Game (1988)(Elite)\[cr VF - Beyonders] | Starts |
-| Liverpool - The Computer Game | 1992 | Grandslam | Liverpool - The Computer Game (1992)(Grandslam)\[cr Crack Inc] | **Does not start** |
+| Liverpool - The Computer Game | 1992 | Grandslam | Liverpool - The Computer Game (1992)(Grandslam)\[cr Crack Inc] | Starts |
 | Living Jigsaw | 1991 | Miles Computing | Living Jigsaw (1991)(Miles Computing)\[cr SR] | Starts |
 | Livingstone 2 | 1990 | Opera | Livingstone 2 (1990)(Opera)\[cr MAD] | Starts |
 | Locomotion | 1991 | Byte Back | Locomotion (1991)(Byte Back)\[cr CLS - RZR] | Starts |
@@ -2450,7 +2451,7 @@
 | Lost in Mine | 1995 | MarkSoft | Lost in Mine (1995)(MarkSoft)(PL)(Disk 1 of 3)\[cr RYL] | Starts |
 | Lost Patrol, The | 1990 | Ocean | Lost Patrol, The (1990)(Ocean)(pre-release)(Disk 1 of 2)\[cr NSI] | Starts |
 | Lost Patrol, The v1.0 | 1990 | Ocean | Lost Patrol, The v1.0 (1990)(Ocean)(NTSC)(US)(Disk 1 of 2)\[cr QTX] | Starts |
-| Lost Treasures of Infocom, The | 1992 | Activision | Lost Treasures of Infocom, The (1992)(Activision)(Disk 1 of 6)\[WB]\[compilation] | **Does not start** |
+| Lost Treasures of Infocom, The | 1992 | Activision | Lost Treasures of Infocom, The (1992)(Activision)(Disk 1 of 6)\[WB]\[compilation] | Opens in your Workbench |
 | Lost Vikings, The | 1993 | Interplay | Lost Vikings, The (1993-04-02)(Interplay)(Disk 1 of 2)\[h FLT] | Starts |
 | Lost Vikings, The (demo-playable) | 1993 | Interplay | Lost Vikings, The (demo-playable) (1993-03-29)(Interplay)(FR) | Starts |
 | Lothar Matthaeus - Die Interaktive Fussballsimulation | 1993 | Ocean | Lothar Matthaeus - Die Interaktive Fussballsimulation (1993)(Ocean)(DE)(en)(Disk 1 of 2)\[cr TRSI] | Starts |
@@ -2479,7 +2480,7 @@
 | Ma$ter Mind | 1994 | TimSoft | Ma$ter Mind (1994)(TimSoft)(PL)\[cp manual code] | Starts |
 | Mace | 1988 | ECP | Mace (1988)(ECP)(AU) | Starts |
 | Mach 3 | 1988 | Loriciels | Mach 3 (1988)(Loriciels)\[h A-Ha - MFC] | Starts |
-| Mad Locs v1.0 | 1998 | Verkosoft | Mad Locs v1.0 (1998)(Verkosoft)(DE)\[h FTH]\[WB] | **Does not start** |
+| Mad Locs v1.0 | 1998 | Verkosoft | Mad Locs v1.0 (1998)(Verkosoft)(DE)\[h FTH]\[WB] | Opens in your Workbench |
 | Mad News | 1995 | Ikarion | Mad News (1995)(Ikarion)(DE)(Disk 1 of 5)\[cr HLM]\[HD] | Starts |
 | Mad Professor Mariarti | 1990 | Krisalis | Mad Professor Mariarti (1990-07-26)(Krisalis)(beta)\[cr SR]\[t +1 SR] | Starts |
 | Mad Show | 1988 | Silmarils | Mad Show (1988)(Silmarils)(FR)\[cr WOW] | Starts |
@@ -2502,11 +2503,11 @@
 | Magic Jumper | 1990 | Megalith | Magic Jumper (1990)(Megalith)\[cr TRSI] | Starts |
 | Magic Lines | 1990 | Thalion | Magic Lines (1990)(Thalion)\[cr SR] | Starts |
 | Magic Marble | 1989 | Sphinx | Magic Marble (1989)(Sphinx)\[cr Supreme]\[t +8 ECL] | Starts |
-| Magic Pockets | 1991 | Konami | Magic Pockets (1991)(Konami)(US)\[cr FLT] | **Does not start** |
+| Magic Pockets | 1991 | Konami | Magic Pockets (1991)(Konami)(US)\[cr FLT] | Starts |
 | Magic Pockets v1.00 | 1991 | Renegade | Magic Pockets v1.00 (1991-09-11)(Renegade)\[cr CSL] | Starts |
-| Magic Pockets v1.10 | 1991 | Konami | Magic Pockets v1.10 (1991)(Konami)(US)\[cr Synthetix] | **Does not start** |
+| Magic Pockets v1.10 | 1991 | Konami | Magic Pockets v1.10 (1991)(Konami)(US)\[cr Synthetix] | Starts |
 | Magic Serpent v1.0 | 1991 | Software 2000 | Magic Serpent v1.0 (1991-05-06)(Software 2000)\[h CPY] | Starts |
-| Magician's Dungeon | 1987 | Mystic Plain Software | Magician's Dungeon (1987)(Mystic Plain Software)(US)(Disk 1 of 2)\[WB] | **Does not start** |
+| Magician's Dungeon | 1987 | Mystic Plain Software | Magician's Dungeon (1987)(Mystic Plain Software)(US)(Disk 1 of 2)\[WB] | Opens in your Workbench |
 | Magician, The | 1990 | Loriciel | Magician, The (1990)(Loriciel)\[cr Angels - Genesis - Defjam] | Starts |
 | Magicland Dizzy | 1991 | Codemasters | Magicland Dizzy (1991)(Codemasters)\[cr TRSI] | Starts |
 | Magicway | 1992 | Schatztruhe | Magicway (1992)(Schatztruhe)\[cr GOD] | Starts |
@@ -2526,7 +2527,7 @@
 | Manchester United - The Double v2.1 | 1995 | Krisalis | Manchester United - The Double v2.1 (1995-04-04)(Krisalis)(Disk 1 of 2) | Starts |
 | Manchester United - The Official Computer Game | 1990 | Krisalis | Manchester United - The Official Computer Game (1990)(Krisalis)(M6)(Disk 1 of 2)\[cr ACC - Defjam] | Starts |
 | Manchester United Europe v2.0 | 1991 | Krisalis | Manchester United Europe v2.0 (1991)(Krisalis)(M5)\[cr CLS] | Starts |
-| Manchester United Europe v2.1 | 1991 | Krisalis | Manchester United Europe v2.1 (1991)(Krisalis)(M5)\[cr AFL] | **Does not start** |
+| Manchester United Europe v2.1 | 1991 | Krisalis | Manchester United Europe v2.1 (1991)(Krisalis)(M5)\[cr AFL] | Starts |
 | Manhattan Dealers | 1988 | Silmarils | Manhattan Dealers (1988)(Silmarils) | Starts |
 | Manhunter - New York v1.06 | 1989 | Sierra | Manhunter - New York v1.06 (1989-03-18)(Sierra)(Disk 1 of 2)\[cr QTX] | Starts |
 | Manhunter 2 - San Francisco v3.06 | 1989 | Sierra | Manhunter 2 - San Francisco v3.06 (1989-08-17)(Sierra)(Disk 1 of 3)\[cr Defjam - CCS - ACC] | Starts |
@@ -2576,14 +2577,14 @@
 | Mean Arenas CD32 | 1993 | I.C.E. | Mean Arenas CD32 (1993)(I.C.E.)(Disk 1 of 2)\[cr HLM]\[CD32 rip]\[KS2.0] | Starts |
 | Mean Machine | 1991 | Codemasters | Mean Machine (1991)(Codemasters)\[cr QTX] | Starts |
 | Mean Streets | 1989 | U.S. Gold | Mean Streets (1989)(U.S. Gold)(FR)(Disk 1 of 2)\[cr Titan] | Starts |
-| Mean Streets | 1990 | U.S. Gold | Mean Streets (1990)(U.S. Gold)(Disk 1 of 3)\[cr FLT] | **Does not start** |
+| Mean Streets | 1990 | U.S. Gold | Mean Streets (1990)(U.S. Gold)(Disk 1 of 3)\[cr FLT] | Starts |
 | Medieval Warriors | 1991 | Merit | Medieval Warriors (1991)(Merit)(US)\[cr RZR] | Starts |
 | Mega lo Mania v1.00 | 1991 | Image Works | Mega lo Mania v1.00 (1991-08-16)(Image Works)(Disk 1 of 2)\[cr FLT]\[h Softclub] | Starts |
 | Mega Motion | 1994 | Black Legend - Kompart | Mega Motion (1994)(Black Legend - Kompart) | Starts |
 | Mega Phoenix | 1991 | Dinamic | Mega Phoenix (1991)(Dinamic)\[cr RZR] | Starts |
 | Mega Twins | 1991 | U.S. Gold | Mega Twins (1991)(U.S. Gold)(Disk 1 of 2)\[cr SR] | Starts |
-| Mega Typhoon | 1996 | Islona | Mega Typhoon (1996)(Islona)\[h TRSI] | **Does not start** |
-| MegaBall v4.0 | 1995 | Intangible Assets | MegaBall v4.0 (1995)(Intangible Assets)(ECS-AGA)(Disk 1 of 3)\[h Edge]\[HD] | **Does not start** |
+| Mega Typhoon | 1996 | Islona | Mega Typhoon (1996)(Islona)\[h TRSI] | Starts |
+| MegaBall v4.0 | 1995 | Intangible Assets | MegaBall v4.0 (1995)(Intangible Assets)(ECS-AGA)(Disk 1 of 3)\[h Edge]\[HD] | Opens in your Workbench |
 | MegaBlast | 1995 | L.K. Avalon | MegaBlast (1995)(L.K. Avalon)(PL)\[cr WT] | Starts |
 | Megafortress - Flight of the Old Dog v1.0 | 1992 | Mindscape | Megafortress - Flight of the Old Dog v1.0 (1992-06-18)(Mindscape)(Disk 1 of 2) | Starts |
 | Megafortress - Flight of the Old Dog v1.1 | 1992 | Mindscape | Megafortress - Flight of the Old Dog v1.1 (1992-08-05)(Mindscape)(Disk 1 of 2)\[Mission Disk One - Operation Sledgehammer] | Starts |
@@ -2622,7 +2623,7 @@
 | MicroLeague Baseball - The Manager's Challenge | 1992 | MicroLeague | MicroLeague Baseball - The Manager's Challenge (1992)(MicroLeague)\[cr SR] | Starts |
 | MicroLeague Wrestling | 1989 | MicroLeague | MicroLeague Wrestling (1989)(MicroLeague)(Disk 1 of 2)\[cr PNA]\[h X Man] | Starts |
 | MicroLeague Wrestling - 1990 Version | 1990 | MicroLeague | MicroLeague Wrestling - 1990 Version (1990)(MicroLeague)(Disk 1 of 2)\[cr PNA] | Starts |
-| MicroLeague Wrestling - WWF Superstars Series Volume 3 | 1989 | MicroLeague | MicroLeague Wrestling - WWF Superstars Series Volume 3 (1989)(MicroLeague)\[h SR]\[data disk] | **Does not start** |
+| MicroLeague Wrestling - WWF Superstars Series Volume 3 | 1989 | MicroLeague | MicroLeague Wrestling - WWF Superstars Series Volume 3 (1989)(MicroLeague)\[h SR]\[data disk] | Opens in your Workbench |
 | MicroProse Collection for 1991-92 (demo-slideshow) | 1990 | MicroProse | MicroProse Collection for 1991-92 (demo-slideshow) (1990)(MicroProse)(PD)\[h CSL]\[promo] | Starts |
 | MicroProse Formula One Grand Prix v1.02 | 1992 | MicroProse | MicroProse Formula One Grand Prix v1.02 (1992-01-22)(MicroProse)(Disk 1 of 3)(1 & 2)\[cr] | Starts |
 | MicroProse Golf v1.0 (demo-playable) | 1991 | MicroProse | MicroProse Golf v1.0 (demo-playable) (1991-10-17)(MicroProse) | Starts |
@@ -2654,7 +2655,7 @@
 | Mindshadow | 1985 | Activision | Mindshadow (1985)(Activision)\[cr] | Starts |
 | Mini Golf Plus | 1988 | Starbyte | Mini Golf Plus (1988)(Starbyte) | Starts |
 | Minos | 1989 | Turtle Byte | Minos (1989)(Turtle Byte)(de-en)\[cr Supreme] | Starts |
-| Minskies Furballs - The Abduction | 1996 | Guildhall | Minskies Furballs - The Abduction (1996-12-05)(Guildhall)(OCS-AGA)(Disk 1 of 4) | **Does not start** |
+| Minskies Furballs - The Abduction | 1996 | Guildhall | Minskies Furballs - The Abduction (1996-12-05)(Guildhall)(OCS-AGA)(Disk 1 of 4) | **Stops at the AmigaDOS prompt** |
 | Mirror Magic | 1989 | Artsoft | Mirror Magic (1989)(Artsoft)\[cr Queen] | Starts |
 | Misja Harolda - Zaginiony W Systemie v1.53 | 1995 | MarkSoft | Misja Harolda - Zaginiony W Systemie v1.53 (1995-06)(MarkSoft)(PL)(Disk 01 of 11)(Boot)\[cr WT] | Starts |
 | Missile | 1994 | Schatztruhe | Missile (1994)(Schatztruhe)(DE)(en)\[h Titan] | Starts |
@@ -2663,15 +2664,15 @@
 | Mission Andromeda | 1991 | CompuTec Verlag | Mission Andromeda (1991)(CompuTec Verlag)(DE)\[h Venture]\[Amigo! 91-05] | Starts |
 | Mission Con-Bat | 1988 | Questrek | Mission Con-Bat (1988)(Questrek)\[cr QTX] | Starts |
 | Mission Elevator | 1987 | micro-partner | Mission Elevator (1987)(micro-partner) | Starts |
-| Mission Underground | 1989 | - | Mission Underground (1989)(-)\[v Saddam 1]\[unreleased] | **Does not start** |
+| Mission Underground | 1989 | - | Mission Underground (1989)(-)\[v Saddam 1]\[unreleased] | Starts |
 | Mistrz Polski Manager '96 | 1996 | Mirage Media | Mistrz Polski Manager '96 (1996)(Mirage Media)(PL)(Disk 1 of 4)\[cr WT] | Starts |
 | Mnemotron | 1994 | TimSoft | Mnemotron (1994)(TimSoft)\[cr WT] | Starts |
-| Mobile Warfare | 1997 | Epic Marketing | Mobile Warfare (1997)(Epic Marketing)\[m HD FLT]\[HD]\[req. lzx] | **Does not start** |
+| Mobile Warfare | 1997 | Epic Marketing | Mobile Warfare (1997)(Epic Marketing)\[m HD FLT]\[HD]\[req. lzx] | Opens in your Workbench |
 | Moebius - The Orb of Celestial Harmony | 1987 | Origin | Moebius - The Orb of Celestial Harmony (1987)(Origin)\[cr UA] | Starts |
 | Mondial 90 Simulation | 1990 | Fashion Design | Mondial 90 Simulation (1990)(Fashion Design)(IT)(Disk 1 of 2)\[cr VF] | Starts |
 | Money-Player Professional | 1990 | Kunert Soft | Money-Player Professional (1990)(Kunert Soft)(DE) | Starts |
-| Mongol Commander | 1995 | Frankenstein | Mongol Commander (1995)(Frankenstein)(Disk 1 of 6)(Install)\[h TRSI]\[HD] | **Does not start** |
-| Mongol Commander v2.0 | 1996 | Frankenstein | Mongol Commander v2.0 (1996)(Frankenstein)(Disk 1 of 6)(Install)\[HD] | **Does not start** |
+| Mongol Commander | 1995 | Frankenstein | Mongol Commander (1995)(Frankenstein)(Disk 1 of 6)(Install)\[h TRSI]\[HD] | Opens in your Workbench |
+| Mongol Commander v2.0 | 1996 | Frankenstein | Mongol Commander v2.0 (1996)(Frankenstein)(Disk 1 of 6)(Install)\[HD] | Opens in your Workbench |
 | Monkey Island 2 - LeChuck's Revenge v1.0 | 1992 | C.T.O. | Monkey Island 2 - LeChuck's Revenge v1.0 (1992-04-27)(C.T.O.)(IT)(Disk 01 of 11)\[cr IBB] | Starts |
 | Monkey Island 2 - LeChuck's Revenge v1.0 | 1992 | LucasArts - U.S. Gold | Monkey Island 2 - LeChuck's Revenge v1.0 (1992-04-27)(LucasArts - U.S. Gold)(Disk 01 of 11)\[cr] | Starts |
 | Monkey Island 2 - LeChuck's Revenge v1.0 | 1992 | LucasArts | Monkey Island 2 - LeChuck's Revenge v1.0 (1992-04-27)(LucasArts)(ES)(Disk 01 of 11)\[cr Crucial] | Starts |
@@ -2680,7 +2681,7 @@
 | Monopoly | 1989 | Leisure Genius | Monopoly (1989)(Leisure Genius) | Starts |
 | Monopoly | 1994 | Supervision | Monopoly (1994)(Supervision)\[cr FLT] | Starts |
 | Monster | 1995 | L.K. Avalon | Monster (1995)(L.K. Avalon)(AGA)(PL)(Disk 1 of 2)\[cr WT] | Starts |
-| Monster Business | 1991 | Eclipse | Monster Business (1991)(Eclipse)(PAL)\[cr VF] | **Does not start** |
+| Monster Business | 1991 | Eclipse | Monster Business (1991)(Eclipse)(PAL)\[cr VF] | Starts |
 | Monty Python's Flying Circus | 1990 | Virgin | Monty Python's Flying Circus (1990)(Virgin)\[cr PDX] | Starts |
 | Moochies, The | 1991 | Breadline | Moochies, The (1991)(Breadline)(Disk 1 of 2)\[cr TKK]\[t +1 TKK] | Starts |
 | Moon Blaster | 1990 | Loriciel | Moon Blaster (1990)(Loriciel) | Starts |
@@ -2702,7 +2703,7 @@
 | Motorbike Madness v1.0 | 1988 | Mastertronic | Motorbike Madness v1.0 (1988-08-24)(Mastertronic)\[cr QTX]\[h ACU] | Starts |
 | Motorhead | 1992 | Virgin | Motorhead (1992)(Virgin)\[cr CSL] | Starts |
 | Mouse Trap | 1987 | MicroValue | Mouse Trap (1987)(MicroValue) | Starts |
-| Mover | 1992 | Schatztruhe | Mover (1992)(Schatztruhe)(DE)(en)\[WB] | **Does not start** |
+| Mover | 1992 | Schatztruhe | Mover (1992)(Schatztruhe)(DE)(en)\[WB] | Opens in your Workbench |
 | Mover | 1994 | Schatztruhe | Mover (1994)(Schatztruhe)(DE)(en)\[h Titan] | Starts |
 | Moving | 1994 | Schatztruhe | Moving (1994)(Schatztruhe)(DE)(en)\[h Titan] | Starts |
 | Mr Blobby v1.0a | 1994 | Millennium | Mr Blobby v1.0a (1994-09-26)(Millennium)(DE)(Disk 1 of 2)\[cr DLT] | Starts |
@@ -2719,7 +2720,7 @@
 | Murders in Space | 1990 | Infogrames | Murders in Space (1990)(Infogrames)(M4)(Disk 1 of 2)\[cr PDX] | Starts |
 | Murders in Venice | 1989 | Infogrames | Murders in Venice (1989)(Infogrames)(M4)\[cr ACC] | Starts |
 | Mutant League Hockey | 1994 | Ocean | Mutant League Hockey (1994)(Ocean)(AGA)(Disk 1 of 3)\[cr SCX]\[unreleased] | Starts |
-| Muzzy | 1994 | ESD | Muzzy (1994)(ESD)\[cr HLM]\[t +6 HLM] | **Does not start** |
+| Muzzy | 1994 | ESD | Muzzy (1994)(ESD)\[cr HLM]\[t +6 HLM] | Starts |
 | My Funny Maze | 1989 | Turtle Byte | My Funny Maze (1989)(Turtle Byte)\[cr Trilogy] | Starts |
 | Mystere - Fuga Dal Castello di Lockness | 1990 | Genias | Mystere - Fuga Dal Castello di Lockness (1990)(Genias)(Disk 1 of 2) | Starts |
 | Mystery of the Mummy | 1988 | Rainbow Arts | Mystery of the Mummy (1988)(Rainbow Arts)(Disk 1 of 3) | Starts |
@@ -2749,17 +2750,17 @@
 | Nebulus 2 - The Revenge of the Evil Uncle (demo-playable) | 1990 | Hewson | Nebulus 2 - The Revenge of the Evil Uncle (demo-playable) (1990)(Hewson)\[h Squadron] | Starts |
 | Necronom v0.59 | 1990 | Linel | Necronom v0.59 (1990-11-15)(Linel)(beta) | Starts |
 | Neighbours | 1991 | Impulze | Neighbours (1991)(Impulze)\[cr SR] | Starts |
-| Nemac IV | 1995 | ZenTek | Nemac IV (1995)(ZenTek)(beta)(Disk 1 of 4)\[h CSI]\[HD] | **Does not start** |
+| Nemac IV | 1995 | ZenTek | Nemac IV (1995)(ZenTek)(beta)(Disk 1 of 4)\[h CSI]\[HD] | Opens in your Workbench |
 | Nemac IV v1.002 (demo-playable) | 1996 | ZenTek - IDG Media | Nemac IV v1.002 (demo-playable) (1996-01-14)(ZenTek - IDG Media)(AGA)\[Amiga Computing] | Starts |
-| Nemac IV v1.006 | 1996 | ZenTek | Nemac IV v1.006 (1996-02-05)(ZenTek)(AGA)(Disk 1 of 8)\[HD] | **Does not start** |
-| Nemac IV v1.100 | 1996 | ZenTek | Nemac IV v1.100 (1996-03-25)(ZenTek)(AGA)(Disk 1 of 8)\[h SXI]\[HD] | **Does not start** |
+| Nemac IV v1.006 | 1996 | ZenTek | Nemac IV v1.006 (1996-02-05)(ZenTek)(AGA)(Disk 1 of 8)\[HD] | Opens in your Workbench |
+| Nemac IV v1.100 | 1996 | ZenTek | Nemac IV v1.100 (1996-03-25)(ZenTek)(AGA)(Disk 1 of 8)\[h SXI]\[HD] | Opens in your Workbench |
 | Netherworld | 1988 | Hewson | Netherworld (1988)(Hewson) | Starts |
 | Neuromancer | 1989 | Interplay | Neuromancer (1989)(Interplay)\[cr PDX] | Starts |
 | Neuronics | 1992 | Thalion | Neuronics (1992)(Thalion)\[cr Atlantis] | Starts |
 | Neutralizer II (demo-playable) | 1993 | InBetween | Neutralizer II (demo-playable) (1993)(InBetween)\[h TRSI] | Starts |
 | Never Mind | 1989 | Psyclapse | Never Mind (1989)(Psyclapse)\[cr VF] | Starts |
 | NeverEnding Story II, The | 1991 | Linel | NeverEnding Story II, The (1991)(Linel)\[cr QTX] | Starts |
-| New York Warriors | 1990 | Virgin | New York Warriors (1990)(Virgin)(Disk 1 of 2)\[cr PNA] | **Does not start** |
+| New York Warriors | 1990 | Virgin | New York Warriors (1990)(Virgin)(Disk 1 of 2)\[cr PNA] | Starts |
 | New Zealand Story, The | 1989 | Ocean | New Zealand Story, The (1989)(Ocean)\[cr QTX] | Starts |
 | Nick Faldos Championship Golf | 1992 | Grandslam | Nick Faldos Championship Golf (1992)(Grandslam)(Disk 1 of 2)\[cr QTX] | Starts |
 | Nick Faldos Championship Golf CD32 | 1994 | Grandslam | Nick Faldos Championship Golf CD32 (1994)(Grandslam)(AGA)(Disk 1 of 3)\[cr FLT]\[HD, CD32 rip] | Starts |
@@ -2827,20 +2828,20 @@
 | Oldtimer - Erlebte Geschichte Teil II | 1995 | Max Design | Oldtimer - Erlebte Geschichte Teil II (1995)(Max Design)(AGA)(DE)(Disk 1 of 8)\[cr SXI]\[HD] | Starts |
 | Olimpiada 96 | 1996 | L.K. Avalon | Olimpiada 96 (1996)(L.K. Avalon)(PL)(Disk 1 of 2)\[cr WT] | Starts |
 | Oliver and Company | 1989 | Coktel Vision | Oliver and Company (1989)(Coktel Vision)(M5)\[cr PNA] | Starts |
-| OloFight | 1998 | Real Ologram | OloFight (1998)(Real Ologram)(AGA)(Disk 01 of 10)\[cr TRSI]\[HD] | **Does not start** |
+| OloFight | 1998 | Real Ologram | OloFight (1998)(Real Ologram)(AGA)(Disk 01 of 10)\[cr TRSI]\[HD] | Opens in your Workbench |
 | Olympique de Marseille | 1993 | Ocean | Olympique de Marseille (1993)(Ocean)(FR)(en)(Disk 1 of 2)\[cr PDX]\[h DLT] | Starts |
 | Olympus | 1990 | Olympian Software | Olympus (1990)(Olympian Software)(Disk 1 of 2)\[cr PDX] | Starts |
 | Omar Sharif on Bridge | 1992 | Interplay | Omar Sharif on Bridge (1992)(Interplay)(US) | Starts |
 | Omar Sharif's Bridge | 1992 | Oxford Softworks | Omar Sharif's Bridge (1992)(Oxford Softworks)\[cr TRSI] | Starts |
 | Omega v1.1 | 1989 | Origin | Omega v1.1 (1989-08-21)(Origin) | Starts |
 | Omni-Play Basketball - College League Disk | 1989 | Mindscape | Omni-Play Basketball - College League Disk (1989)(Mindscape)\[a]\[data disk] | Starts |
-| Omni-Play Basketball - Side View Disk | 1989 | Mindscape | Omni-Play Basketball - Side View Disk (1989)(Mindscape)\[data disk] | **Does not start** |
+| Omni-Play Basketball - Side View Disk | 1989 | Mindscape | Omni-Play Basketball - Side View Disk (1989)(Mindscape)\[data disk] | Opens in your Workbench |
 | Omni-Play Basketball v1.0 | 1989 | Mindscape | Omni-Play Basketball v1.0 (1989)(Mindscape)(Disk 1 of 2)\[cr] | Starts |
 | Omni-Play Basketball v1.1 | 1989 | Mindscape | Omni-Play Basketball v1.1 (1989)(Mindscape)(Disk 1 of 2)\[Magic Johnson's MVP] | Starts |
 | Omni-Play Horse Racing - Jockey Competition | 1989 | Mindscape | Omni-Play Horse Racing - Jockey Competition (1989)(Mindscape)\[cr BS]\[data disk] | Starts |
-| Omni-Play Horse Racing - Stable Owner's Disk | 1989 | Mindscape | Omni-Play Horse Racing - Stable Owner's Disk (1989)(Mindscape)\[data disk] | **Does not start** |
-| Omni-Play Horse Racing - Track Disk | 1989 | Mindscape | Omni-Play Horse Racing - Track Disk (1989)(Mindscape)\[data disk] | **Does not start** |
-| Omni-Play Horse Racing - Track Editor | 1991 | Mindscape | Omni-Play Horse Racing - Track Editor (1991)(Mindscape)\[data disk]\[update disk] | **Does not start** |
+| Omni-Play Horse Racing - Stable Owner's Disk | 1989 | Mindscape | Omni-Play Horse Racing - Stable Owner's Disk (1989)(Mindscape)\[data disk] | Opens in your Workbench |
+| Omni-Play Horse Racing - Track Disk | 1989 | Mindscape | Omni-Play Horse Racing - Track Disk (1989)(Mindscape)\[data disk] | Opens in your Workbench |
+| Omni-Play Horse Racing - Track Editor | 1991 | Mindscape | Omni-Play Horse Racing - Track Editor (1991)(Mindscape)\[data disk]\[update disk] | Opens in your Workbench |
 | Omni-Play Horse Racing v1.0 | 1989 | Mindscape | Omni-Play Horse Racing v1.0 (1989)(Mindscape)(US)(Disk 1 of 2)\[cr PNA] | Starts |
 | Omni-Play Horse Racing v1.1 | 1989 | Mindscape | Omni-Play Horse Racing v1.1 (1989)(Mindscape)(US)(Disk 1 of 2)\[updated version] | Starts |
 | Omnicron Conspiracy v1.0 | 1990 | Image Works | Omnicron Conspiracy v1.0 (1990-10-19)(Image Works)(Disk 1 of 2)\[cr Angels - Defjam] | Starts |
@@ -2876,7 +2877,7 @@
 | Orbital Destroyer | 1990 | Trojan | Orbital Destroyer (1990)(Trojan)\[cr Venture]\[Phazer light gun] | Starts |
 | Oriental Games | 1990 | MicroStyle | Oriental Games (1990)(MicroStyle)\[cr SCX] | Starts |
 | Ork | 1992 | Psygnosis | Ork (1992)(Psygnosis)(Disk 1 of 2)\[cr SR] | Starts |
-| Ork (demo-rolling) | 1992 | Psygnosis | Ork (demo-rolling) (1992)(Psygnosis)\[cr ICS] | **Does not start** |
+| Ork (demo-rolling) | 1992 | Psygnosis | Ork (demo-rolling) (1992)(Psygnosis)\[cr ICS] | Starts |
 | Ortotris | 1994 | TimSoft | Ortotris (1994)(TimSoft)(PL)\[cr WT] | Starts |
 | Oscar | 1993 | Flair | Oscar (1993)(Flair)(AGA)(Disk 1 of 3)\[cr QTX] | Starts |
 | Oscar CD32 | 1993 | Flair | Oscar CD32 (1993)(Flair)(AGA)(Disk 1 of 2)\[cr SP]\[CD32 rip] | Starts |
@@ -2940,7 +2941,7 @@
 | Paradroid 90 (demo-playable) | 1990 | Hewson | Paradroid 90 (demo-playable) (1990)(Hewson)\[h Angels] | Starts |
 | Paragliding Simulation | 1991 | Loriciel | Paragliding Simulation (1991)(Loriciel)(M4)\[cr TRSI] | Starts |
 | Paramax | 1991 | Kingsoft | Paramax (1991)(Kingsoft)\[cr CSL] | Starts |
-| Paramax (demo-playable) | 1991 | Kingsoft | Paramax (demo-playable) (1991)(Kingsoft) | **Does not start** |
+| Paramax (demo-playable) | 1991 | Kingsoft | Paramax (demo-playable) (1991)(Kingsoft) | Starts |
 | Paranoia Complex, The | 1989 | Magic Bytes | Paranoia Complex, The (1989)(Magic Bytes)(de-en)\[cr WOW] | Starts |
 | Parasol Stars - Rainbow Islands 2 | 1992 | Ocean | Parasol Stars - Rainbow Islands 2 (1992)(Ocean)\[cr SR]\[t +1 SR] | Starts |
 | Paris Dakar 1990 | 1990 | Coktel Vision | Paris Dakar 1990 (1990)(Coktel Vision)\[cr QTX] | Starts |
@@ -2951,7 +2952,7 @@
 | Passing Shot | 1989 | Image Works | Passing Shot (1989)(Image Works)\[cr QTX] | Starts |
 | Patience I | 1994 | Schatztruhe | Patience I (1994)(Schatztruhe)(DE)(en)\[h Titan] | Starts |
 | Patience II | 1994 | Schatztruhe | Patience II (1994)(Schatztruhe)(DE)(en)\[h Titan] | Starts |
-| Patience III | 1993 | Intersoft | Patience III (1993)(Intersoft)(DE)\[KS2.0] | **Does not start** |
+| Patience III | 1993 | Intersoft | Patience III (1993)(Intersoft)(DE)\[KS2.0] | Starts |
 | Patience III | 1994 | Schatztruhe | Patience III (1994)(Schatztruhe)(DE)(en)\[h Titan] | Starts |
 | Patrician, The | 1993 | Ascon | Patrician, The (1993)(Ascon)(Disk 1 of 3) | Starts |
 | Patrizier, Der | 1992 | Ascon | Patrizier, Der (1992)(Ascon)(DE)(Disk 1 of 3)\[cr BTB] | Starts |
@@ -2982,12 +2983,12 @@
 | PGA European Tour CD32 | 1994 | Ocean | PGA European Tour CD32 (1994)(Ocean)(AGA)(Disk 1 of 2)\[cr Shining 8]\[HD, CD32 rip] | Starts |
 | PGA Tour Golf | 1991 | Electronic Arts | PGA Tour Golf (1991)(Electronic Arts)\[cr AGL]\[h] | Starts |
 | PGA Tour Golf - Platinum Edition | 1994 | The Hit Squad | PGA Tour Golf - Platinum Edition (1994)(The Hit Squad)(Disk 1 of 2)\[cr DLT]\[budget]\[KS2.0] | Starts |
-| PGA Tour Golf - Tournament Course Disk | 1992 | Electronic Arts | PGA Tour Golf - Tournament Course Disk (1992)(Electronic Arts)\[data disk] | **Does not start** |
-| Phalanx | 1987 | Anco | Phalanx (1987)(Anco)\[cr AIS] | **Does not start** |
+| PGA Tour Golf - Tournament Course Disk | 1992 | Electronic Arts | PGA Tour Golf - Tournament Course Disk (1992)(Electronic Arts)\[data disk] | Opens in your Workbench |
+| Phalanx | 1987 | Anco | Phalanx (1987)(Anco)\[cr AIS] | Starts |
 | Phalanx II - The Return | 1987 | Kingsoft | Phalanx II - The Return (1987)(Kingsoft)\[h PHR-Crew] | **Does not start** |
 | Phantasie III - The Wrath of Nikademus v1.0 | 1987 | SSI | Phantasie III - The Wrath of Nikademus v1.0 (1987)(SSI) | Starts |
 | Phantasie v1.0 | 1987 | SSI | Phantasie v1.0 (1987)(SSI) | Starts |
-| Phantasm | 1988 | Exocet | Phantasm (1988)(Exocet)\[KS1.2] | **Does not start** |
+| Phantasm | 1988 | Exocet | Phantasm (1988)(Exocet)\[KS1.2] | Starts |
 | Phantom Fighter | 1988 | Martech | Phantom Fighter (1988)(Martech)\[cr Steel Pulse]\[t +1 Steel Pulse] | Starts |
 | Phobia | 1989 | Image Works | Phobia (1989)(Image Works)\[cr Band] | Starts |
 | Photon Storm | 1990 | ARC | Photon Storm (1990)(ARC)\[cr Flashtro] | Starts |
@@ -2999,7 +3000,7 @@
 | Piece 'n' Space | 1993 | Intersoft | Piece 'n' Space (1993)(Intersoft)(DE)\[h Jam] | Starts |
 | Piece 'n' Space | 1994 | Schatztruhe | Piece 'n' Space (1994)(Schatztruhe)(DE)(en)\[h Titan] | Starts |
 | Pierre le Chef is... Out to Lunch | 1994 | Mindscape | Pierre le Chef is... Out to Lunch (1994)(Mindscape)(AGA)(Disk 1 of 2)\[cr DLM] | Starts |
-| Pinball BrainDamage | 1998 | APC&TCP | Pinball BrainDamage (1998)(APC&TCP)(AGA)(Disk 1 of 5)(Boot)\[h DLM]\[HD] | **Does not start** |
+| Pinball BrainDamage | 1998 | APC&TCP | Pinball BrainDamage (1998)(APC&TCP)(AGA)(Disk 1 of 5)(Boot)\[h DLM]\[HD] | Opens in your Workbench |
 | Pinball Dreams | 1992 | 21st Century | Pinball Dreams (1992)(21st Century)\[cr Sensics]\[with HD loader v1.1] | Starts |
 | Pinball Dreams (demo-playable) | 1992 | 21st Century | Pinball Dreams (demo-playable) (1992)(21st Century) | Starts |
 | Pinball Fantasies | 1992 | 21st Century | Pinball Fantasies (1992)(21st Century)(Disk 1 of 3)\[cr SP] | Starts |
@@ -3034,7 +3035,7 @@
 | Pirates! v832.02 | 1990 | MicroProse | Pirates! v832.02 (1990)(MicroProse)(Disk 1 of 2) | Starts |
 | Pit-Fighter | 1991 | Tengen - Domark | Pit-Fighter (1991)(Tengen - Domark)\[cr CP]\[t +12 CP] | Starts |
 | Pit-Fighter | 199x | The Hit Squad | Pit-Fighter (199x)(The Hit Squad)\[budget] | Starts |
-| Pixie and Dixie | 1993 | Alternative | Pixie and Dixie (1993)(Alternative)\[h Loons] | **Does not start** |
+| Pixie and Dixie | 1993 | Alternative | Pixie and Dixie (1993)(Alternative)\[h Loons] | Starts |
 | Pizza Connection | 1994 | Software 2000 | Pizza Connection (1994)(Software 2000)(DE)(Disk 1 of 4)\[cr TRZ] | Starts |
 | Pizza Connection (demo-playable) | 1994 | Software 2000 | Pizza Connection (demo-playable) (1994)(Software 2000)(DE)\[h D-Age] | Starts |
 | Pizza Connection v1.1 | 1994 | Software 2000 | Pizza Connection v1.1 (1994)(Software 2000)(DE)(Disk 1 of 4)\[cr Aspect] | Starts |
@@ -3097,7 +3098,7 @@
 | Power Drift | 1989 | Activision | Power Drift (1989)(Activision)(Disk 1 of 2)\[cr Defjam - CCS] | Starts |
 | Power Drive | 1994 | U.S. Gold | Power Drive (1994)(U.S. Gold)(M5)(Disk 1 of 2)\[cr HLM] | Starts |
 | Power Pac | 1995 | Schatztruhe | Power Pac (1995)(Schatztruhe)(DE)(en)\[h Smurf] | Starts |
-| Power Pinball Expansion | 1989 | KarmaSoft | Power Pinball Expansion (1989)(KarmaSoft)\[cr SR]\[data disk] | **Does not start** |
+| Power Pinball Expansion | 1989 | KarmaSoft | Power Pinball Expansion (1989)(KarmaSoft)\[cr SR]\[data disk] | Opens in your Workbench |
 | Power Pinball v1.0 | 1990 | KarmaSoft | Power Pinball v1.0 (1990)(KarmaSoft)\[cr PDX] | Starts |
 | Power Pinball v1.1 | 1990 | KarmaSoft | Power Pinball v1.1 (1990)(KarmaSoft)\[cr SR] | Starts |
 | Power Roller | 1995 | Intersoft | Power Roller (1995)(Intersoft)(DE)\[h Smurf] | Starts |
@@ -3112,9 +3113,9 @@
 | Powerplay - Le Jeu des Dieux | 1987 | Arcana | Powerplay - Le Jeu des Dieux (1987)(Arcana)(FR) | Starts |
 | Powerplay - The Game of the Gods | 1987 | Arcana | Powerplay - The Game of the Gods (1987)(Arcana)\[h DF] | Starts |
 | Powerplay - The Game of the Gods | 1988 | Arcana | Powerplay - The Game of the Gods (1988)(Arcana)\[cr QTX]\[enhanced] | Starts |
-| Powerplay - The Game of the Gods | 1988 | MCM | Powerplay - The Game of the Gods (1988)(MCM)(ES)\[enhanced] | **Does not start** |
-| Powerplay - The Game of the Gods | 1989 | Arcana | Powerplay - The Game of the Gods (1989)(Arcana)(GR)\[enhanced] | **Does not start** |
-| Powerplay - The Game of the Gods | 1991 | Silica | Powerplay - The Game of the Gods (1991)(Silica)\[enhanced] | **Does not start** |
+| Powerplay - The Game of the Gods | 1988 | MCM | Powerplay - The Game of the Gods (1988)(MCM)(ES)\[enhanced] | Starts |
+| Powerplay - The Game of the Gods | 1989 | Arcana | Powerplay - The Game of the Gods (1989)(Arcana)(GR)\[enhanced] | Starts |
+| Powerplay - The Game of the Gods | 1991 | Silica | Powerplay - The Game of the Gods (1991)(Silica)\[enhanced] | Starts |
 | Powerplay Eishockey Manager | 1992 | Sayonara | Powerplay Eishockey Manager (1992)(Sayonara)(DE)\[h DCD] | Starts |
 | Powerstones | 1994 | Intersoft | Powerstones (1994)(Intersoft)(DE)\[h Task] | Starts |
 | Powerstones | 1994 | Schatztruhe | Powerstones (1994)(Schatztruhe)(DE)\[h Titan] | Starts |
@@ -3140,8 +3141,8 @@
 | Premiere | 1992 | Core | Premiere (1992)(Core)(Disk 1 of 3)\[cr] | Starts |
 | Premiere CD32 | 1994 | Core | Premiere CD32 (1994)(Core)(AGA)(Disk 1 of 4)\[cr Phun]\[b]\[HD, CD32 rip] | Starts |
 | President is Missing, The | 1988 | MicroProse | President is Missing, The (1988)(MicroProse) | Starts |
-| Primal Rage | 1995 | Time Warner | Primal Rage (1995)(Time Warner)(Disk 1 of 4)\[cr TRSI] | **Does not start** |
-| Prime Mover | 1993 | Psygnosis | Prime Mover (1993)(Psygnosis)(Disk 1 of 2)\[cr DLM] | **Does not start** |
+| Primal Rage | 1995 | Time Warner | Primal Rage (1995)(Time Warner)(Disk 1 of 4)\[cr TRSI] | Starts |
+| Prime Mover | 1993 | Psygnosis | Prime Mover (1993)(Psygnosis)(Disk 1 of 2)\[cr DLM] | Starts |
 | Prime Time | 1988 | First Row | Prime Time (1988)(First Row)(US) | Starts |
 | Prince | 1989 | ARC | Prince (1989)(ARC)\[cr VF]\[h TAL] | Starts |
 | Prince of Persia v1.0 | 1991 | Domark | Prince of Persia v1.0 (1991)(Domark)(GB)\[cr Angels]\[t +3 FSN] | Starts |
@@ -3172,9 +3173,9 @@
 | Project Battlefield | 1995 | Mirage Media | Project Battlefield (1995)(Mirage Media)(PL)(Disk 1 of 3)\[cr ZNT] | Starts |
 | Project Intercalaris | 1996 | Mirage Media | Project Intercalaris (1996)(Mirage Media)(PL)(Disk 1 of 3)\[cr WT] | Starts |
 | Project Neptune | 1989 | Epyx | Project Neptune (1989)(Epyx)(US) | Starts |
-| Project-X | 1992 | Team 17 | Project-X (1992)(Team 17)(Disk 1 of 4)\[cr SR] | **Does not start** |
+| Project-X | 1992 | Team 17 | Project-X (1992)(Team 17)(Disk 1 of 4)\[cr SR] | Starts |
 | Project-X (demo-rolling) | 1992 | Team 17 | Project-X (demo-rolling) (1992)(Team 17) | Starts |
-| Project-X - Level 3 | 1992 | Team 17 | Project-X - Level 3 (1992)(Team 17)\[Channel 4 Edition] | **Does not start** |
+| Project-X - Level 3 | 1992 | Team 17 | Project-X - Level 3 (1992)(Team 17)\[Channel 4 Edition] | Starts |
 | Project-X - Special Edition 93 | 1993 | Team 17 | Project-X - Special Edition 93 (1993)(Team 17)(Disk 1 of 3)\[cr Ministry]\[budget] | Starts |
 | Project-X Special Edition & F17 Challenge | 1994 | Team 17 | Project-X Special Edition & F17 Challenge (1994)(Team 17)(Disk 01 of 10)\[cr Phun]\[HD, CD32 rip]\[compilation] | Starts |
 | Projectyle | 1990 | Electronic Arts | Projectyle (1990)(Electronic Arts)\[cr PDX] | Starts |
@@ -3191,7 +3192,7 @@
 | Psycho | 1989 | Box Office | Psycho (1989)(Box Office) | Starts |
 | PTC | 1987 | Rainbow Arts | PTC (1987)(Rainbow Arts)\[h Mad Monks - Sunriders] | Starts |
 | Pub Trivia Simulator | 1989 | Codemasters | Pub Trivia Simulator (1989)(Codemasters)\[cr VF] | Starts |
-| Puffy's Saga | 1989 | Ubi Soft | Puffy's Saga (1989)(Ubi Soft)\[cr QTX] | **Does not start** |
+| Puffy's Saga | 1989 | Ubi Soft | Puffy's Saga (1989)(Ubi Soft)\[cr QTX] | Starts |
 | Puggsy | 1994 | Psygnosis | Puggsy (1994)(Psygnosis)(Disk 1 of 4)(Boot)\[cr SR] | Starts |
 | Pulsar | 1997 | Perfection | Pulsar (1997)(Perfection)(PL)(Disk 1 of 2)\[cr WT] | Starts |
 | Punica, Das - Computerspiel | 1993 | Bondy | Punica, Das - Computerspiel (1993)(Bondy)(DE)\[promo] | Starts |
@@ -3202,7 +3203,7 @@
 | Push | 1989 | Courbois | Push (1989)(Courbois)\[cr LGD]\[f Spelljammer] | Starts |
 | Push-Over v1.23 | 1992 | Ocean | Push-Over v1.23 (1992-06-08)(Ocean)(M4)\[cr Crack Inc]\[h PRD] | Starts |
 | Putty | 1992 | System 3 | Putty (1992)(System 3)(Disk 1 of 3)\[cr CSL] | Starts |
-| Putty Squad v1.0 | 2013 | System 3 | Putty Squad v1.0 (2013-12-23)(System 3)(AGA)(Disk 1 of 2) | **Does not start** |
+| Putty Squad v1.0 | 2013 | System 3 | Putty Squad v1.0 (2013-12-23)(System 3)(AGA)(Disk 1 of 2) | Starts |
 | Puzzel Mania | 1988 | Courbois | Puzzel Mania (1988)(Courbois)(NL) | Starts |
 | Puzznic | 1990 | Ocean | Puzznic (1990)(Ocean)\[cr Angels - Defjam] | Starts |
 | Pyramax | 1990 | ARC | Pyramax (1990)(ARC)\[cr QTX] | Starts |
@@ -3303,7 +3304,7 @@
 | Secret of Monkey Island, The v1.2 | 1991 | U.S. Gold | Secret of Monkey Island, The v1.2 (1991)(U.S. Gold)(Disk 1 of 4)\[cr SR] | Starts |
 | Secret of Monkey Island, The v1.2 | 1993 | Kixx XL | Secret of Monkey Island, The v1.2 (1993)(Kixx XL)(Disk 1 of 4)\[budget] | Starts |
 | Secret of the Silver Blades v1.0 | 1991 | SSI | Secret of the Silver Blades v1.0 (1991-06-12)(SSI)(Disk 1 of 2) | Starts |
-| Secret of the Silver Blades v1.1 | 1991 | SSI | Secret of the Silver Blades v1.1 (1991-07-29)(SSI)(Disk 1 of 2) | **Does not start** |
+| Secret of the Silver Blades v1.1 | 1991 | SSI | Secret of the Silver Blades v1.1 (1991-07-29)(SSI)(Disk 1 of 2) | Starts |
 | Seek & Destroy | 1993 | Mindscape | Seek & Destroy (1993)(Mindscape)(OCS-AGA)(Disk 1 of 4)\[cr CLS] | Starts |
 | Seek & Destroy (demo-playable) | 1993 | Mindscape | Seek & Destroy (demo-playable) (1993)(Mindscape)(OCS-AGA) | Starts |
 | Seek & Destroy CD32 | 1993 | Mindscape | Seek & Destroy CD32 (1993)(Mindscape)(AGA)(Disk 1 of 4)\[h LGD]\[CD32 rip, Quarterback 5.0 archive] | Starts |
@@ -3343,8 +3344,8 @@
 | Shadow of the Beast | 1989 | Psygnosis | Shadow of the Beast (1989)(Psygnosis)(Disk 1 of 2)\[cr PNA] | Starts |
 | Shadow of the Beast II | 1990 | Psygnosis | Shadow of the Beast II (1990)(Psygnosis)(Disk 1 of 2)\[cr SR] | Starts |
 | Shadow of the Beast III | 1992 | Psygnosis | Shadow of the Beast III (1992)(Psygnosis)(Disk 1 of 2)\[cr Access] | Starts |
-| Shadow of the Beast III (demo-rolling) | 1992 | Psygnosis | Shadow of the Beast III (demo-rolling) (1992)(Psygnosis)\[cr ATX] | **Does not start** |
-| Shadow of the Third Moon, The | 1997 | Titan | Shadow of the Third Moon, The (1997)(Titan)(AGA)(M3)(Disk 21 of 30)\[cr LFC]\[HD, CD rip] | **Does not start** |
+| Shadow of the Beast III (demo-rolling) | 1992 | Psygnosis | Shadow of the Beast III (demo-rolling) (1992)(Psygnosis)\[cr ATX] | Starts |
+| Shadow of the Third Moon, The | 1997 | Titan | Shadow of the Third Moon, The (1997)(Titan)(AGA)(M3)(Disk 21 of 30)\[cr LFC]\[HD, CD rip] | Opens in your Workbench |
 | Shadow Sorcerer v1.0 | 1991 | SSI | Shadow Sorcerer v1.0 (1991)(SSI)\[cr CSL]\[h MWB] | Starts |
 | Shadow Warriors | 1990 | Ocean | Shadow Warriors (1990)(Ocean)(Disk 1 of 2)\[cr SR] | Starts |
 | Shadowgate | 1987 | Mindscape | Shadowgate (1987-11-19)(Mindscape)\[cr] | Starts |
@@ -3360,12 +3361,12 @@
 | Shinobi | 1989 | Virgin | Shinobi (1989)(Virgin)\[cr PNA] | Starts |
 | Shizophrenia | 1992 | Mac Soft | Shizophrenia (1992)(Mac Soft)\[cr D&R] | Starts |
 | Shock Wave - The Last Chance | 1993 | Intersoft | Shock Wave - The Last Chance (1993)(Intersoft)\[cr SSR] | Starts |
-| ShockWave | 1990 | Digital Magic | ShockWave (1990)(Digital Magic)\[cr CLS] | **Does not start** |
+| ShockWave | 1990 | Digital Magic | ShockWave (1990)(Digital Magic)\[cr CLS] | Starts |
 | Shoot 'Em-Up Construction Kit | 1989 | Palace | Shoot 'Em-Up Construction Kit (1989)(Palace)(Disk 1 of 2)\[construction kit] | Starts |
 | Shooting Machine | 1988 | Rainbow Arts | Shooting Machine (1988)(Rainbow Arts)\[cr ASE]\[m bamcopy] | Starts |
 | Short Grey, The | 1992 | Accrosoft | Short Grey, The (1992)(Accrosoft)(FR)(Disk 1 of 5)(Intro)\[v Saddam 1]\[b corrupt files] | Starts |
 | Shuffle | 1990 | Tale | Shuffle (1990)(Tale)\[cr EP]\[m bamcopy] | Starts |
-| Shuffle Pix | 1990 | Magic Soft | Shuffle Pix (1990)(Magic Soft)\[cr SR] | **Does not start** |
+| Shuffle Pix | 1990 | Magic Soft | Shuffle Pix (1990)(Magic Soft)\[cr SR] | Starts |
 | Shufflepuck Cafe v1.0 | 1989 | Broderbund - Domark | Shufflepuck Cafe v1.0 (1989)(Broderbund - Domark)\[cr PNA] | Starts |
 | Shufflepuck Cafe v1.0 | 1989 | Broderbund France | Shufflepuck Cafe v1.0 (1989)(Broderbund France)(FR)\[cr]\[b dump] | Starts |
 | Shuttle - The Space Flight Simulator v1.01 | 1992 | Virgin | Shuttle - The Space Flight Simulator v1.01 (1992-10-12)(Virgin)(M3)(Disk 1 of 2) | Starts |
@@ -3387,7 +3388,7 @@
 | SimCity 2000 v1.1d | 1994 | Maxis | SimCity 2000 v1.1d (1994-10-27)(Maxis)(AGA)(Disk 1 of 3)\[h PSG]\[HD] | Starts |
 | SimCity Architecture 1 - Future Cities v1.00 | 1991 | Infogrames | SimCity Architecture 1 - Future Cities v1.00 (1991-02-13)(Infogrames)\[FD-HD, data disk, req. SimCity v1.2] | Starts |
 | SimCity Architecture 2 - Ancient Cities v1.00 | 1991 | Infogrames | SimCity Architecture 2 - Ancient Cities v1.00 (1991-02-13)(Infogrames)\[FD installed, data disk, req. SimCity v1.2] | Starts |
-| SimCity CDTV | 1991 | Infogrames | SimCity CDTV (1991)(Infogrames)(M5)(Disk 1 of 2)\[h TRD]\[HD, CDTV rip] | **Does not start** |
+| SimCity CDTV | 1991 | Infogrames | SimCity CDTV (1991)(Infogrames)(M5)(Disk 1 of 2)\[h TRD]\[HD, CDTV rip] | Opens in your Workbench |
 | SimCity Deluxe | 1991 | Infogrames | SimCity Deluxe (1991)(Infogrames)(Disk 1 of 4)(SimCity 512k)\[cr 2KAD]\[compilation] | Starts |
 | SimCity Terrain Editor v1.0 | 1989 | Infogrames | SimCity Terrain Editor v1.0 (1989)(Infogrames)\[data disk] | Starts |
 | SimCity v1.0 | 1989 | Infogrames | SimCity v1.0 (1989-05-01)(Infogrames)\[cr PNA]\[b corrupt file] | Starts |
@@ -3417,7 +3418,7 @@
 | Sir Fred - The Legend | 1989 | Ubi Soft | Sir Fred - The Legend (1989)(Ubi Soft)\[cr PNA] | Starts |
 | Sirius 7 | 1990 | Actual Screenshots | Sirius 7 (1990)(Actual Screenshots)\[cr PNS]\[h LSD]\[t +3 PNS] | Starts |
 | Sixiang | 1989 | Kingsoft | Sixiang (1989)(Kingsoft)\[cr General Zoff] | Starts |
-| Sixth Sense Investigations | 1998 | Epic Marketing | Sixth Sense Investigations (1998)(Epic Marketing)(AGA)(DE)(Disk 01 of 10)\[cr LFC]\[HD] | **Does not start** |
+| Sixth Sense Investigations | 1998 | Epic Marketing | Sixth Sense Investigations (1998)(Epic Marketing)(AGA)(DE)(Disk 01 of 10)\[cr LFC]\[HD] | Opens in your Workbench |
 | Skaermtrolden Hugo (demo-rolling) | 1991 | ITE | Skaermtrolden Hugo (demo-rolling) (1991)(ITE)(DK)\[v Revenge] | Starts |
 | Skaermtrolden Hugo v1.20 | 1991 | ITE | Skaermtrolden Hugo v1.20 (1991)(ITE)(DK)(Disk 1 of 3) | Starts |
 | Skarabeusz | 1992 | Twin Spark Soft | Skarabeusz (1992)(Twin Spark Soft)(PL)\[m bamcopy] | Starts |
@@ -3615,14 +3616,14 @@
 | Star Command | 1988 | SSI | Star Command (1988)(SSI)(Disk 1 of 2)\[cr OCL] | Starts |
 | Star Command v1.0 | 1989 | SSI | Star Command v1.0 (1989)(SSI)(Disk 1 of 2) | Starts |
 | Star Control | 1990 | Accolade | Star Control (1990)(Accolade)(Disk 1 of 2)\[cr PDX] | Starts |
-| Star Crusader | 1996 | Gametek | Star Crusader (1996)(Gametek)(AGA)(Disk 01 of 10)\[HD] | **Does not start** |
+| Star Crusader | 1996 | Gametek | Star Crusader (1996)(Gametek)(AGA)(Disk 01 of 10)\[HD] | Opens in your Workbench |
 | Star Crusader (demo-playable) | 1995 | Gametek | Star Crusader (demo-playable) (1995)(Gametek)(AGA)\[HD] | Starts |
-| Star Fleet I - The War Begins! v2.1 | 1986 | Interstel | Star Fleet I - The War Begins! v2.1 (1986-09-26)(Interstel)\[WB] | **Does not start** |
+| Star Fleet I - The War Begins! v2.1 | 1986 | Interstel | Star Fleet I - The War Begins! v2.1 (1986-09-26)(Interstel)\[WB] | Opens in your Workbench |
 | Star Fleet I - The War Begins! v2.1 | 1987 | Interstel | Star Fleet I - The War Begins! v2.1 (1987-01-06)(Interstel) | Starts |
 | Star Fleet I - The War Begins! v2.1e | 1987 | Interstel | Star Fleet I - The War Begins! v2.1e (1987-12-12)(Interstel) | Starts |
 | Star Goose! | 1988 | Logotron | Star Goose! (1988)(Logotron)\[cr QTX] | Starts |
-| Star Trek - 25th Anniversary | 1993 | Interplay | Star Trek - 25th Anniversary (1993-11-29)(Interplay)(AGA)(Disk 1 of 8)\[HD] | **Does not start** |
-| Star Trek - 25th Anniversary | 1994 | Interplay | Star Trek - 25th Anniversary (1994-06-20)(Interplay)(AGA)(DE)(Disk 1 of 8)\[HD] | **Does not start** |
+| Star Trek - 25th Anniversary | 1993 | Interplay | Star Trek - 25th Anniversary (1993-11-29)(Interplay)(AGA)(Disk 1 of 8)\[HD] | Opens in your Workbench |
+| Star Trek - 25th Anniversary | 1994 | Interplay | Star Trek - 25th Anniversary (1994-06-20)(Interplay)(AGA)(DE)(Disk 1 of 8)\[HD] | Opens in your Workbench |
 | Star Wars | 1988 | Broderbund | Star Wars (1988)(Broderbund)(US) | Starts |
 | Star Wars | 1988 | Domark | Star Wars (1988)(Domark)\[cr MFC] | Starts |
 | Star Wars - Return of the Jedi | 1988 | Domark | Star Wars - Return of the Jedi (1988)(Domark)\[cr QTX] | Starts |
@@ -3642,12 +3643,12 @@
 | Starflight II - Trade Routes of the Cloud Nebula | 1991 | Electronic Arts | Starflight II - Trade Routes of the Cloud Nebula (1991)(Electronic Arts)(Disk 1 of 2) | Starts |
 | Starglider | 1987 | Rainbird | Starglider (1987)(Rainbird) | Starts |
 | Starglider 2 | 1988 | Rainbird | Starglider 2 (1988)(Rainbird)\[cr UA - WOW] | Starts |
-| Starians | 1991 | CompuTec Verlag | Starians (1991)(CompuTec Verlag)(DE)(en)\[Amigo! 93-02] | **Does not start** |
+| Starians | 1991 | CompuTec Verlag | Starians (1991)(CompuTec Verlag)(DE)(en)\[Amigo! 93-02] | Starts |
 | Starlord | 1994 | MicroProse | Starlord (1994)(MicroProse)(DE)(Disk 1 of 3)\[cr Aspect] | Starts |
 | StarRay | 1988 | Logotron | StarRay (1988)(Logotron)\[cr AFL]\[m]\[KS1.2] | Starts |
-| Startrash | 1990 | Rainbow Arts | Startrash (1990)(Rainbow Arts)\[cr Tristar]\[t +2 Tristar] | **Does not start** |
-| Starush | 1992 | Ubi Soft | Starush (1992)(Ubi Soft)(Disk 1 of 2)\[cr NMS] | **Does not start** |
-| Starways | 1988 | Diamond | Starways (1988)(Diamond) | **Does not start** |
+| Startrash | 1990 | Rainbow Arts | Startrash (1990)(Rainbow Arts)\[cr Tristar]\[t +2 Tristar] | Starts |
+| Starush | 1992 | Ubi Soft | Starush (1992)(Ubi Soft)(Disk 1 of 2)\[cr NMS] | Starts |
+| Starways | 1988 | Diamond | Starways (1988)(Diamond) | Starts |
 | Stationfall r107 | 1987 | Infocom | Stationfall r107 (1987)(Infocom) | Starts |
 | Statix | 1994 | Black Legend | Statix (1994)(Black Legend)\[h HLM] | Starts |
 | Statix (demo-playable) | 1994 | Black Legend | Statix (demo-playable) (1994)(Black Legend)\[h TAS] | Starts |
@@ -3672,10 +3673,10 @@
 | Storm Across Europe - The War in Europe - 1939-45 v1.1 | 1990 | SSI | Storm Across Europe - The War in Europe - 1939-45 v1.1 (1990)(SSI)\[cr Delinger] | Starts |
 | Storm Master | 1992 | Silmarils | Storm Master (1992)(Silmarils)\[cr CSL] | Starts |
 | Stormball | 1991 | Millennium | Stormball (1991)(Millennium)\[cr EP] | Starts |
-| Stormlord | 1989 | Hewson | Stormlord (1989)(Hewson)\[cr QTX] | **Does not start** |
-| Stormlord | 1989 | Spotlight | Stormlord (1989)(Spotlight)(US)\[cr SR - Valhalla]\[f doscopy] | **Does not start** |
+| Stormlord | 1989 | Hewson | Stormlord (1989)(Hewson)\[cr QTX] | Starts |
+| Stormlord | 1989 | Spotlight | Stormlord (1989)(Spotlight)(US)\[cr SR - Valhalla]\[f doscopy] | Starts |
 | Stormtrooper | 1988 | Creation | Stormtrooper (1988)(Creation)\[cr CSL] | Starts |
-| Strangers, The v1.434 | 1997 | Vulcan | Strangers, The v1.434 (1997-07-26)(Vulcan)(AGA)(M10)(Disk 01 of 16)\[h HF]\[t +13 HF]\[v Ebola]\[HD, CD rip] | **Does not start** |
+| Strangers, The v1.434 | 1997 | Vulcan | Strangers, The v1.434 (1997-07-26)(Vulcan)(AGA)(M10)(Disk 01 of 16)\[h HF]\[t +13 HF]\[v Ebola]\[HD, CD rip] | Opens in your Workbench |
 | Stratagem v1.01 | 1993 | Impressions | Stratagem v1.01 (1993)(Impressions)(OCS-AGA)(DE)(Disk 1 of 3)\[cr TRSI] | Starts |
 | Strategie | 1995 | Intersoft | Strategie (1995)(Intersoft)(DE)\[h Smurf] | Starts |
 | Stratego | 1991 | Accolade | Stratego (1991)(Accolade)\[cr CSL] | Starts |
@@ -3711,12 +3712,12 @@
 | Strip Poker II+ | 1988 | Anco | Strip Poker II+ (1988)(Anco)\[cr MCA] | Starts |
 | Strip Poker II+ Data Disk #1 - Beverley & Dawn | 1988 | Anco | Strip Poker II+ Data Disk #1 - Beverley & Dawn (1988)(Anco)\[cr BS1 - QRM]\[data disk] | Starts |
 | Strip Poker Live | 1992 | Porkys Production | Strip Poker Live (1992)(Porkys Production)(en-it)(Disk 1 of 7)\[cr CMX] | Starts |
-| Strip Poker Three Data Disk #1 - Morgan & Kathy | 1991 | Artworx | Strip Poker Three Data Disk #1 - Morgan & Kathy (1991)(Artworx)\[data disk] | **Does not start** |
+| Strip Poker Three Data Disk #1 - Morgan & Kathy | 1991 | Artworx | Strip Poker Three Data Disk #1 - Morgan & Kathy (1991)(Artworx)\[data disk] | Opens in your Workbench |
 | Strip Poker Three Data Disk #2 - Jack & Samantha | 1991 | Artworx | Strip Poker Three Data Disk #2 - Jack & Samantha (1991)(Artworx)\[data disk] | Starts |
-| Strip Poker Three Data Disk #3 - Gina & Holly | 1991 | Artworx | Strip Poker Three Data Disk #3 - Gina & Holly (1991)(Artworx)\[data disk] | **Does not start** |
+| Strip Poker Three Data Disk #3 - Gina & Holly | 1991 | Artworx | Strip Poker Three Data Disk #3 - Gina & Holly (1991)(Artworx)\[data disk] | Opens in your Workbench |
 | Strip Poker Three Data Disk #4 - Stacey & Desiree | 1991 | Artworx | Strip Poker Three Data Disk #4 - Stacey & Desiree (1991)(Artworx)\[h Fast Eddie]\[data disk] | Starts |
-| Strip Poker Three Data Disk #5 - Kelly & Maureen | 1991 | Artworx | Strip Poker Three Data Disk #5 - Kelly & Maureen (1991)(Artworx)\[data disk] | **Does not start** |
-| Strip Poker Three Data Disk #6 - Suzi & Melissa | 1991 | Artworx | Strip Poker Three Data Disk #6 - Suzi & Melissa (1991)(Artworx)\[data disk] | **Does not start** |
+| Strip Poker Three Data Disk #5 - Kelly & Maureen | 1991 | Artworx | Strip Poker Three Data Disk #5 - Kelly & Maureen (1991)(Artworx)\[data disk] | Opens in your Workbench |
+| Strip Poker Three Data Disk #6 - Suzi & Melissa | 1991 | Artworx | Strip Poker Three Data Disk #6 - Suzi & Melissa (1991)(Artworx)\[data disk] | Opens in your Workbench |
 | Strip Poker Three v3.290 | 1991 | Artworx | Strip Poker Three v3.290 (1991-09-08)(Artworx)(Disk 1 of 2)\[cr SR] | Starts |
 | Strip Poker Three v3.296 | 1991 | Artworx | Strip Poker Three v3.296 (1991-10-17)(Artworx)(Disk 1 of 2) | Starts |
 | Strip Pot | 1994 | Fin Soft | Strip Pot (1994)(Fin Soft)(AGA)(Disk 1 of 2) | Starts |
@@ -3765,18 +3766,18 @@
 | Super Ski | 1988 | Microids | Super Ski (1988)(Microids) | Starts |
 | Super Ski | 1989 | The Disc Company | Super Ski (1989)(The Disc Company)\[compilation Starter Kit] | Starts |
 | Super Ski II | 1992 | Microids | Super Ski II (1992)(Microids)(Disk 1 of 2)\[cr FSN] | Starts |
-| Super Skidmarks + | 1998 | Guildhall | Super Skidmarks + (1998)(Guildhall)(OCS-AGA)(Disk 1 of 6)\[h HF]\[HD, CD rip] | **Does not start** |
+| Super Skidmarks + | 1998 | Guildhall | Super Skidmarks + (1998)(Guildhall)(OCS-AGA)(Disk 1 of 6)\[h HF]\[HD, CD rip] | Opens in your Workbench |
 | Super SkidMarks CD32 | 1995 | Acid | Super SkidMarks CD32 (1995)(Acid)(AGA)(Disk 1 of 6)\[cr DD]\[HD, CD32 rip] | Starts |
 | Super SkidMarks Data Disks | 1995 | Acid | Super SkidMarks Data Disks (1995)(Acid)(Disk 1 of 3)(Program Disk)\[cr CLS - QTX]\[data disk, v2.21 Program Disk] | Starts |
 | Super SkidMarks Data Disks | 1996 | Acid | Super SkidMarks Data Disks (1996)(Acid)(Disk 1 of 3)(Program Disk)\[cr CLS - QTX]\[a]\[data disk, v2.21 Program Disk] | Starts |
 | Super SkidMarks v2.2 | 1995 | Acid | Super SkidMarks v2.2 (1995)(Acid)(OCS-AGA)(Disk 1 of 8)(Program Disk)\[cr PSG] | Starts |
-| Super SkidMarks v2.21 | 1995 | Acid | Super SkidMarks v2.21 (1995)(Acid)(OCS-AGA)(Disk 1 of 9)\[cr HF - LSD]\[m HD HF - LSD]\[HD] | **Does not start** |
+| Super SkidMarks v2.21 | 1995 | Acid | Super SkidMarks v2.21 (1995)(Acid)(OCS-AGA)(Disk 1 of 9)\[cr HF - LSD]\[m HD HF - LSD]\[HD] | Opens in your Workbench |
 | Super Skweek | 1990 | Loriciel | Super Skweek (1990)(Loriciel)(Disk 1 of 2)\[cr SR] | Starts |
 | Super Space Invaders | 1991 | Domark | Super Space Invaders (1991)(Domark)(Disk 1 of 2)\[cr VF] | Starts |
 | Super Sport Challenge | 1993 | Microids | Super Sport Challenge (1993)(Microids)(Disk 1 of 3)\[cr PDX] | Starts |
 | Super Stardust | 1994 | Team 17 | Super Stardust (1994)(Team 17)(AGA)(Disk 1 of 6)\[cr PSG] | Starts |
 | Super Street Fighter II - The New Challengers | 1995 | U.S. Gold | Super Street Fighter II - The New Challengers (1995)(U.S. Gold)(AGA)(Disk 1 of 7)\[h PDY] | Starts |
-| Super Street Fighter II Turbo | 1995 | Gametek | Super Street Fighter II Turbo (1995)(Gametek)(AGA)(Disk 01 of 11)\[h QTX]\[HD] | **Does not start** |
+| Super Street Fighter II Turbo | 1995 | Gametek | Super Street Fighter II Turbo (1995)(Gametek)(AGA)(Disk 01 of 11)\[h QTX]\[HD] | Opens in your Workbench |
 | Super Taekwondo Master | 1996 | Mirage Media | Super Taekwondo Master (1996)(Mirage Media)(PL)(Disk 1 of 2)\[cr WT] | Starts |
 | Super Tennis Champs | 1995 | Audiogenic | Super Tennis Champs (1995)(Audiogenic)\[cr PDY] | Starts |
 | Super Tennis Champs - Mixed Doubles Character Disk | 1995 | Audiogenic | Super Tennis Champs - Mixed Doubles Character Disk (1995)(Audiogenic)\[m]\[data disk] | Starts |
@@ -3792,7 +3793,7 @@
 | Supernova - Fruit Machine Simulator | 1991 | Dreamscape Software | Supernova - Fruit Machine Simulator (1991)(Dreamscape Software) | Starts |
 | Superstar Ice Hockey | 1988 | Mindscape | Superstar Ice Hockey (1988)(Mindscape)\[cr Amigos] | Starts |
 | Supremacy - Your Will Be Done | 1990 | Virgin Mastertronic | Supremacy - Your Will Be Done (1990)(Virgin Mastertronic)\[cr PDX] | Starts |
-| Surf Ninjas | 1994 | Microvalue | Surf Ninjas (1994)(Microvalue)(Disk 1 of 3)\[cr WT]\[m HD WT]\[t +2 WT]\[HD] | **Does not start** |
+| Surf Ninjas | 1994 | Microvalue | Surf Ninjas (1994)(Microvalue)(Disk 1 of 3)\[cr WT]\[m HD WT]\[t +2 WT]\[HD] | Opens in your Workbench |
 | Surgeon, The v1.0 | 1986 | ISM | Surgeon, The v1.0 (1986)(ISM) | Starts |
 | Suspect r14 | 1986 | Infocom | Suspect r14 (1986)(Infocom) | Starts |
 | Suspended r8 | 1986 | Infocom | Suspended r8 (1986)(Infocom) | Starts |
@@ -3809,7 +3810,7 @@
 | Sword of Aragon v1.0 | 1990 | SSI | Sword of Aragon v1.0 (1990)(SSI)\[cr PNA] | Starts |
 | Sword of Honour | 1992 | Prestige | Sword of Honour (1992)(Prestige)(Disk 1 of 2)\[cr DTC] | Starts |
 | Sword of Sodan | 1988 | Discovery | Sword of Sodan (1988)(Discovery)(Disk 1 of 4)\[cr] | Starts |
-| Sword v0.8 (demo-playable) | 1997 | Titan Computer | Sword v0.8 (demo-playable) (1997)(Titan Computer) | **Does not start** |
+| Sword v0.8 (demo-playable) | 1997 | Titan Computer | Sword v0.8 (demo-playable) (1997)(Titan Computer) | Starts |
 | Swords and Galleons | 1991 | Idea | Swords and Galleons (1991)(Idea)(M4)(Disk 1 of 3)\[cr QTX] | Starts |
 | Swords of Twilight | 1989 | Electronic Arts | Swords of Twilight (1989)(Electronic Arts)(Disk 1 of 2) | Starts |
 | Syndicate | 1993 | Electronic Arts | Syndicate (1993)(Electronic Arts)(DE)(Disk 1 of 4)\[h TRSI] | Starts |
@@ -3827,7 +3828,7 @@
 | Tactical Manager - Italia v2.40 | 1994 | Black Legend | Tactical Manager - Italia v2.40 (1994-10-22)(Black Legend)(Disk 1 of 2)\[cr PSG] | Starts |
 | Tactical Manager 2 v2.43 | 1995 | Black Legend | Tactical Manager 2 v2.43 (1995-02-12)(Black Legend)\[h Neon - Hidden Entity]\[KS2.0] | Starts |
 | Taekwondo | 1987 | Anco | Taekwondo (1987)(Anco)(DE)\[h HQC - VSN] | Starts |
-| Taekwondo Master | 1995 | Mirage Media | Taekwondo Master (1995)(Mirage Media)(AGA)(PL)(Disk 1 of 3)\[cr WT]\[f HD WT]\[HD] | **Does not start** |
+| Taekwondo Master | 1995 | Mirage Media | Taekwondo Master (1995)(Mirage Media)(AGA)(PL)(Disk 1 of 3)\[cr WT]\[f HD WT]\[HD] | Opens in your Workbench |
 | Taekwondo Master | 1996 | Mirage Media | Taekwondo Master (1996)(Mirage Media)(AGA)(PL)(Disk 1 of 3)\[cr ZNT] | Starts |
 | Tajemnica Bursztynowej Komnaty | 1996 | L.K. Avalon | Tajemnica Bursztynowej Komnaty (1996)(L.K. Avalon)(PL)(Disk 1 of 3)\[cr WT] | Starts |
 | Take-em-Out | 1989 | Artronic | Take-em-Out (1989)(Artronic) | Starts |
@@ -3854,7 +3855,7 @@
 | Tecnoball (demo-playable) | 1991 | TLK Games | Tecnoball (demo-playable) (1991)(TLK Games) | Starts |
 | Tee Off! | 1991 | Energize | Tee Off! (1991)(Energize) | Starts |
 | Teenage Mutant Hero Turtles | 1990 | Image Works | Teenage Mutant Hero Turtles (1990)(Image Works)\[cr Angels - Genesis - Defjam] | Starts |
-| Teenage Mutant Hero Turtles - The Coin-op! | 1991 | Image Works | Teenage Mutant Hero Turtles - The Coin-op! (1991)(Image Works)\[cr CPY] | **Does not start** |
+| Teenage Mutant Hero Turtles - The Coin-op! | 1991 | Image Works | Teenage Mutant Hero Turtles - The Coin-op! (1991)(Image Works)\[cr CPY] | Starts |
 | Teenage Mutant Ninja Turtles | 1990 | Ultra Games | Teenage Mutant Ninja Turtles (1990)(Ultra Games)(US)(Disk 1 of 3)\[cr] | Starts |
 | Teenage Queen | 1988 | ERE | Teenage Queen (1988)(ERE)\[cr FLT]\[t +1 FLT] | Starts |
 | Teenage Queen | 1989 | ERE | Teenage Queen (1989)(ERE)\[cr Joy - MGF] | Starts |
@@ -3943,7 +3944,7 @@
 | ThunderStrike | 1991 | Millennium | ThunderStrike (1991)(Millennium)\[cr Angels] | Starts |
 | ThunderStrike (demo-rolling) | 1991 | Millennium | ThunderStrike (demo-rolling) (1991)(Millennium) | Starts |
 | Tic Tac Toe | 1994 | Mental Image | Tic Tac Toe (1994)(Mental Image)\[cr LGD] | Starts |
-| Tie-Break | 1990 | Starbyte | Tie-Break (1990-04-08)(Starbyte)(DE)(en)\[cr Milkyway & Sick Messiahs] | **Does not start** |
+| Tie-Break | 1990 | Starbyte | Tie-Break (1990-04-08)(Starbyte)(DE)(en)\[cr Milkyway & Sick Messiahs] | Starts |
 | Tiger Road | 1989 | GO! | Tiger Road (1989)(GO!)\[cr QTX] | Starts |
 | Tile Move | 1995 | Claw Design | Tile Move (1995)(Claw Design)(Disk 1 of 3)(Boot)\[cr TRSI] | Starts |
 | Tilt | 1991 | Genias | Tilt (1991)(Genias) | Starts |
@@ -4013,7 +4014,7 @@
 | Tom and the Ghost | 1990 | Ubi Soft | Tom and the Ghost (1990)(Ubi Soft)(M3) | Starts |
 | Tom Landry Strategy Football - Deluxe Edition v1.0 | 1993 | Merit | Tom Landry Strategy Football - Deluxe Edition v1.0 (1993)(Merit)(Disk 1 of 3)\[cr SR] | Starts |
 | Tom Landry Strategy Football v1.02 | 1992 | Merit | Tom Landry Strategy Football v1.02 (1992)(Merit)(Disk 1 of 2)\[cr SR] | Starts |
-| Tomcat | 1994 | Dark Unicorn | Tomcat (1994)(Dark Unicorn)(Disk 1 of 7)\[HD] | **Does not start** |
+| Tomcat | 1994 | Dark Unicorn | Tomcat (1994)(Dark Unicorn)(Disk 1 of 7)\[HD] | Opens in your Workbench |
 | Tommy Gun | 1996 | Mutation | Tommy Gun (1996)(Mutation) | Starts |
 | Tony & Friends in Kellogg's Land | 1994 | Rauser | Tony & Friends in Kellogg's Land (1994)(Rauser)\[cr PDY] | Starts |
 | Toobin' | 1990 | Tengen - Domark | Toobin' (1990)(Tengen - Domark) | Starts |
@@ -4022,7 +4023,7 @@
 | Top Gear 2 | 1994 | Gremlin | Top Gear 2 (1994)(Gremlin)(AGA)(Disk 1 of 2)\[cr PSG] | Starts |
 | Top of the League | 1995 | Scogen | Top of the League (1995)(Scogen)\[h Dracs] | Starts |
 | Top Wrestling | 1992 | Genias | Top Wrestling (1992)(Genias)(Disk 1 of 2)\[cr QTX]\[h AYS] | Starts |
-| Top Wrestling (demo-playable) | 1992 | Genias | Top Wrestling (demo-playable) (1992-03)(Genias)\[h QTX] | **Does not start** |
+| Top Wrestling (demo-playable) | 1992 | Genias | Top Wrestling (demo-playable) (1992-03)(Genias)\[h QTX] | Starts |
 | Torch 2081 | 1988 | Digital Concepts | Torch 2081 (1988)(Digital Concepts)\[cr Thrust] | Starts |
 | Tornado | 1994 | Digital Integration | Tornado (1994)(Digital Integration)(M5)(Disk 1 of 4)\[cr FLT] | Starts |
 | Tornado Ground Attack | 1991 | Energize | Tornado Ground Attack (1991)(Energize)\[cr FLT] | Starts |
@@ -4054,17 +4055,17 @@
 | Tracksuit Manager 2 - 1997 Update Disk | 1997 | Alternative | Tracksuit Manager 2 - 1997 Update Disk (1997)(Alternative) | Starts |
 | Tracksuit Manager 2 - Season '96-'97 | 1996 | Alternative | Tracksuit Manager 2 - Season '96-'97 (1996)(Alternative)(AGA)(Disk 1 of 3)\[cr OTT] | Starts |
 | Tracksuit Manager 90 | 1990 | Electronic Zoo | Tracksuit Manager 90 (1990)(Electronic Zoo)\[cr QTX] | Starts |
-| Tracon II - Australian Region Data | 1992 | Wesson | Tracon II - Australian Region Data (1992)(Wesson)(Disk 1 of 3)\[h SR]\[data disk] | **Does not start** |
-| Tracon II - Canadian Region Data | 1992 | Wesson | Tracon II - Canadian Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[data disk] | **Does not start** |
-| Tracon II - Central Region Data | 1992 | Wesson | Tracon II - Central Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[data disk] | **Does not start** |
-| Tracon II - Eastern Region Data | 1992 | Wesson | Tracon II - Eastern Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[data disk] | **Does not start** |
-| Tracon II - European Region Data | 1992 | Wesson | Tracon II - European Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[data disk] | **Does not start** |
-| Tracon II - Pacific Region Data | 1992 | Wesson | Tracon II - Pacific Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[b corrupt file]\[data disk] | **Does not start** |
-| Tracon II - Western Region Data | 1992 | Wesson | Tracon II - Western Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[data disk] | **Does not start** |
+| Tracon II - Australian Region Data | 1992 | Wesson | Tracon II - Australian Region Data (1992)(Wesson)(Disk 1 of 3)\[h SR]\[data disk] | Opens in your Workbench |
+| Tracon II - Canadian Region Data | 1992 | Wesson | Tracon II - Canadian Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[data disk] | Opens in your Workbench |
+| Tracon II - Central Region Data | 1992 | Wesson | Tracon II - Central Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[data disk] | Opens in your Workbench |
+| Tracon II - Eastern Region Data | 1992 | Wesson | Tracon II - Eastern Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[data disk] | Opens in your Workbench |
+| Tracon II - European Region Data | 1992 | Wesson | Tracon II - European Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[data disk] | Opens in your Workbench |
+| Tracon II - Pacific Region Data | 1992 | Wesson | Tracon II - Pacific Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[b corrupt file]\[data disk] | Opens in your Workbench |
+| Tracon II - Western Region Data | 1992 | Wesson | Tracon II - Western Region Data (1992)(Wesson)(Disk 1 of 2)\[h SR]\[data disk] | Opens in your Workbench |
 | Tracon II v1.00 | 1992 | Wesson | Tracon II v1.00 (1992)(Wesson)(beta)(Disk 1 of 2)\[h TRSI] | Starts |
 | Tracon II v1.01 | 1992 | Wesson | Tracon II v1.01 (1992)(Wesson)(Disk 1 of 2)\[cr Triton] | Starts |
 | Traders | 1991 | Linel | Traders (1991)(Linel)\[cr SR] | Starts |
-| Trained Assassin | 1989 | Digital Magic | Trained Assassin (1989)(Digital Magic)\[cr VF] | **Does not start** |
+| Trained Assassin | 1989 | Digital Magic | Trained Assassin (1989)(Digital Magic)\[cr VF] | Starts |
 | Trainer, Der - Italia v2.40 | 1994 | Black Legend | Trainer, Der - Italia v2.40 (1994-10-22)(Black Legend)(DE)(Disk 1 of 2)\[cr DLT]\[KS2.0] | Starts |
 | Trainer, Der v2.36 | 1994 | Black Legend | Trainer, Der v2.36 (1994-06-17)(Black Legend)(DE)(Disk 1 of 2)\[h TRSI] | Starts |
 | Transarctica | 1993 | Silmarils | Transarctica (1993)(Silmarils)(AGA)(M3)(Disk 1 of 3)(A)\[cr WT] | Starts |
@@ -4074,8 +4075,8 @@
 | Transworld v2.02 | 1990 | Starbyte | Transworld v2.02 (1990)(Starbyte)(DE)\[cr Black Monks] | Starts |
 | Transworld v2.03 | 1990 | Starbyte | Transworld v2.03 (1990)(Starbyte)(DE)\[cp manual code] | Starts |
 | Transylvania | 1986 | Polarware | Transylvania (1986)(Polarware) | Starts |
-| Trapped | 1996 | New Generation | Trapped (1996)(New Generation)(OCS-AGA)(Disk 1 of 7)\[HD] | **Does not start** |
-| Trapped 2 | 1997 | New Generation | Trapped 2 (1997)(New Generation)(OCS-AGA)(Disk 21 of 25)\[h TRSi]\[HD, CD rip]\[68020, 1Mb Chip, 4Mb Fast] | **Does not start** |
+| Trapped | 1996 | New Generation | Trapped (1996)(New Generation)(OCS-AGA)(Disk 1 of 7)\[HD] | Opens in your Workbench |
+| Trapped 2 | 1997 | New Generation | Trapped 2 (1997)(New Generation)(OCS-AGA)(Disk 21 of 25)\[h TRSi]\[HD, CD rip]\[68020, 1Mb Chip, 4Mb Fast] | Opens in your Workbench |
 | Traps 'n' Treasures | 1993 | Starbyte | Traps 'n' Treasures (1993)(Starbyte)(DE)(Disk 1 of 2) | Starts |
 | Traps 'n' Treasures | 1994 | Krisalis | Traps 'n' Treasures (1994)(Krisalis)(Disk 1 of 2)\[h PSG] | Starts |
 | Travel Manager | 1998 | Sayonara | Travel Manager (1998)(Sayonara)(DE)(Disk 1 of 2)\[h LFC] | Starts |
@@ -4124,8 +4125,8 @@
 | Turrican - Demo 2 (demo-playable) | 1990 | Rainbow Arts | Turrican - Demo 2 (demo-playable) (1990)(Rainbow Arts)\[h QTX]\[a hacktxt removed] | Starts |
 | Turrican 3 | 1993 | Renegade | Turrican 3 (1993)(Renegade)\[extended adf] | Starts |
 | Turrican 3 | 1993 | Softgold | Turrican 3 (1993)(Softgold)(DE)(en)\[cr WT]\[t +12 WT] | Starts |
-| Turrican 3 | 1993 | Factor 5 | Turrican 3 (1993)(Factor 5)(beta)(Disk 1 of 2)\[cr Heresy - ZNT]\[f trainer Heresy - ZNT]\[t +26 Heresy - ZNT] | **Does not start** |
-| Turrican CDTV | 1990 | Rainbow Arts | Turrican CDTV (1990)(Rainbow Arts)\[f AGA]\[HD, CDTV rip] | **Does not start** |
+| Turrican 3 | 1993 | Factor 5 | Turrican 3 (1993)(Factor 5)(beta)(Disk 1 of 2)\[cr Heresy - ZNT]\[f trainer Heresy - ZNT]\[t +26 Heresy - ZNT] | Starts |
+| Turrican CDTV | 1990 | Rainbow Arts | Turrican CDTV (1990)(Rainbow Arts)\[f AGA]\[HD, CDTV rip] | Opens in your Workbench |
 | Turrican II - The Final Fight | 1991 | Rainbow Arts | Turrican II - The Final Fight (1991)(Rainbow Arts)\[cr WT] | Starts |
 | Tusker | 1990 | System 3 | Tusker (1990)(System 3)\[cr CLS] | Starts |
 | TV Sports Baseball | 1992 | Mindscape | TV Sports Baseball (1992)(Mindscape)(Disk 1 of 2) | Starts |
@@ -4156,7 +4157,7 @@
 | UBEK v1.004 | 1995 | Twin Spark Soft | UBEK v1.004 (1995-09-21)(Twin Spark Soft)(AGA)(PL)(Disk 1 of 3)\[h INS] | Starts |
 | UFO - Enemy Unknown | 1994 | MicroProse | UFO - Enemy Unknown (1994)(MicroProse)(AGA)(M3)(Disk 1 of 4)\[cr PSG] | Starts |
 | UFO - Enemy Unknown | 1995 | MicroProse | UFO - Enemy Unknown (1995)(MicroProse)(M3)(Disk 1 of 5) | Starts |
-| UFO - Enemy Unknown (demo-rolling) | 1994 | MicroProse | UFO - Enemy Unknown (demo-rolling) (1994)(MicroProse)(AGA)(Disk 1 of 6)\[HD] | **Does not start** |
+| UFO - Enemy Unknown (demo-rolling) | 1994 | MicroProse | UFO - Enemy Unknown (demo-rolling) (1994)(MicroProse)(AGA)(Disk 1 of 6)\[HD] | Opens in your Workbench |
 | UFO - Enemy Unknown CD32 | 1994 | MicroProse | UFO - Enemy Unknown CD32 (1994)(MicroProse)(AGA)(M3)(Disk 1 of 7)\[h LSD]\[HD, CD32 rip] | Starts |
 | Ugh! | 1992 | Global Software | Ugh! (1992)(Global Software) | Starts |
 | Ugh! (demo-playable) | 1992 | Global Software | Ugh! (demo-playable) (1992)(Global Software) | Starts |
@@ -4168,7 +4169,7 @@
 | Ultima VI - The False Prophet v1.12 | 1992 | Origin | Ultima VI - The False Prophet v1.12 (1992)(Origin)(Disk 1 of 4)(Program)\[FD installed] | Starts |
 | Ultima VI - The False Prophet v1.13 | 1992 | Origin | Ultima VI - The False Prophet v1.13 (1992)(Origin)(NTSC)(Disk 1 of 3)(Install)\[FD-HD] | Starts |
 | Ultimate Body Blows CD32 | 1994 | Team 17 | Ultimate Body Blows CD32 (1994)(Team 17)(M4)(Disk 1 of 7)\[HD, CD32 rip] | Starts |
-| Ultimate Gloom | 1997 | Guildhall | Ultimate Gloom (1997)(Guildhall)(ECS-AGA)(Disk 1 of 3)\[h TDD - Prospect]\[HD, CD rip] | **Does not start** |
+| Ultimate Gloom | 1997 | Guildhall | Ultimate Gloom (1997)(Guildhall)(ECS-AGA)(Disk 1 of 3)\[h TDD - Prospect]\[HD, CD rip] | Opens in your Workbench |
 | Ultimate Pinball Quest, The | 1994 | Infogrames | Ultimate Pinball Quest, The (1994)(Infogrames)(Disk 1 of 3)\[cr HLM] | Starts |
 | Ultimate Ride, The | 1990 | Mindscape | Ultimate Ride, The (1990)(Mindscape)(Disk 1 of 2)\[cr Angels - Defjam] | Starts |
 | Ultimate Soccer Manager Update v1.179 | 1995 | Impressions | Ultimate Soccer Manager Update v1.179 (1995-10-13)(Impressions)(AGA)\[English league] | Starts |
@@ -4182,7 +4183,7 @@
 | UltraBall | 1987 | Discovery | UltraBall (1987)(Discovery)\[cr PCI] | Starts |
 | UMS - The Universal Military Simulator v1.5 | 1988 | Rainbird | UMS - The Universal Military Simulator v1.5 (1988)(Rainbird)(Disk 1 of 2)\[cr] | Starts |
 | UMS II - Nations at War v1.2 | 1991 | Rainbird | UMS II - Nations at War v1.2 (1991-03-02)(Rainbird)(Disk 1 of 4)(Games Disc) | Starts |
-| UMS Scenario Disks 1 & 2 | 1988 | Rainbird | UMS Scenario Disks 1 & 2 (1988)(Rainbird)\[cr ESI]\[data disks] | **Does not start** |
+| UMS Scenario Disks 1 & 2 | 1988 | Rainbird | UMS Scenario Disks 1 & 2 (1988)(Rainbird)\[cr ESI]\[data disks] | Opens in your Workbench |
 | Umut Tarlalari | 1993 | Silicon Worx | Umut Tarlalari (1993)(Silicon Worx)(TR)(Disk 1 of 2) | Starts |
 | Under Pressure | 1991 | Electronic Zoo | Under Pressure (1991)(Electronic Zoo) | Starts |
 | Unendliche Geschichte II, Die | 1991 | Linel | Unendliche Geschichte II, Die (1991)(Linel)(DE)\[cr TRSI] | Starts |
@@ -4195,7 +4196,7 @@
 | Universe 3 | 1990 | Omnitrend | Universe 3 (1990)(Omnitrend)(US)(Disk 1 of 2)\[cr G-Force] | Starts |
 | Unreal | 1990 | Electronic Arts | Unreal (1990)(Electronic Arts)(US)(Disk 1 of 3)\[cr CLS - RZR] | Starts |
 | Unreal | 1990 | Ubi Soft | Unreal (1990)(Ubi Soft)(Disk 1 of 3)\[cr QTX] | Starts |
-| Unreal (demo-rolling) | 1990 | Ubi Soft | Unreal (demo-rolling) (1990)(Ubi Soft) | **Does not start** |
+| Unreal (demo-rolling) | 1990 | Ubi Soft | Unreal (demo-rolling) (1990)(Ubi Soft) | Starts |
 | Unsensible Soccer v1.1 | 1993 | Sensible Software | Unsensible Soccer v1.1 (1993)(Sensible Software)\[h SLT]\[Amiga Action #42] | Starts |
 | Untouchables, The | 1989 | Ocean | Untouchables, The (1989)(Ocean)(PAL)(Disk 1 of 2)\[cr PNA] | Starts |
 | Up Scope | 1986 | Grand Products | Up Scope (1986)(Grand Products) | Starts |
@@ -4231,7 +4232,7 @@
 | War in the Gulf | 1993 | Empire | War in the Gulf (1993)(Empire)(M4)(Disk 1 of 2)\[cr FLT] | Starts |
 | War in the Gulf v1.1 | 1993 | Empire | War in the Gulf v1.1 (1993)(Empire)(M4)(Disk 1 of 2)\[cr Angels] | Starts |
 | War Machine | 1989 | Smash 16 | War Machine (1989)(Smash 16)\[cr ACC]\[t ACC] | Starts |
-| War Zone | 1988 | Prism Leisure | War Zone (1988)(Prism Leisure) | **Does not start** |
+| War Zone | 1988 | Prism Leisure | War Zone (1988)(Prism Leisure) | Starts |
 | War Zone | 1991 | Core | War Zone (1991)(Core) | Starts |
 | Wargame Construction Set v1.0 | 1987 | SSI | Wargame Construction Set v1.0 (1987)(SSI)\[construction kit] | Starts |
 | Warhead | 1990 | MPH | Warhead (1990)(MPH)\[cr ACC] | Starts |
@@ -4270,9 +4271,9 @@
 | Whale's Voyage v1.2 - Super Enhanced | 1993 | Flair | Whale's Voyage v1.2 - Super Enhanced (1993)(Flair)(DE)(Disk 1 of 7)\[cr DCD] | Starts |
 | Whale's Voyage v1.2 - Super Enhanced | 1993 | neo - Flair | Whale's Voyage v1.2 - Super Enhanced (1993)(neo - Flair)(Disk 1 of 7)\[cr FLT] | Starts |
 | Wheels of Fire | 1991 | Domark | Wheels of Fire (1991)(Domark)(Disk 1 of 3)\[compilation - Chase H.Q. & Hard Drivin'] | Starts |
-| Wheels on Fire | 1997 | Epic Marketing | Wheels on Fire (1997)(Epic Marketing)(AGA)(Disk 1 of 5)\[HD] | **Does not start** |
+| Wheels on Fire | 1997 | Epic Marketing | Wheels on Fire (1997)(Epic Marketing)(AGA)(Disk 1 of 5)\[HD] | Opens in your Workbench |
 | Wheelspin | 1995 | Black Legend | Wheelspin (1995)(Black Legend)(AGA)(Disk 1 of 6)\[cr PDY] | Starts |
-| Wheelspin (demo-playable) | 1995 | Black Legend | Wheelspin (demo-playable) (1995)(Black Legend)(AGA)\[h Fix Ltd]\[WB] | **Does not start** |
+| Wheelspin (demo-playable) | 1995 | Black Legend | Wheelspin (demo-playable) (1995)(Black Legend)(AGA)\[h Fix Ltd]\[WB] | Opens in your Workbench |
 | When Two Worlds War v1.01 | 1993 | Impressions | When Two Worlds War v1.01 (1993)(Impressions)(AGA)(DE)(Disk 1 of 2)\[h TRSI] | Starts |
 | Where in Europe is Carmen Sandiego | 1989 | Broderbund | Where in Europe is Carmen Sandiego (1989)(Broderbund)(Disk 1 of 2)\[cr QTX] | Starts |
 | Where in the USA is Carmen Sandiego | 1989 | Broderbund | Where in the USA is Carmen Sandiego (1989)(Broderbund)(Disk 1 of 2) | Starts |
@@ -4320,7 +4321,7 @@
 | Winter Games | 1987 | Epyx | Winter Games (1987)(Epyx)\[cr ECA] | Starts |
 | Winter Games | 1993 | Kixx XL | Winter Games (1993)(Kixx XL)\[compilation Winter Gold] | Starts |
 | Winter Olympiad 88 | 1988 | Tynesoft | Winter Olympiad 88 (1988)(Tynesoft) | Starts |
-| Winter Olympics | 1993 | U.S. Gold | Winter Olympics (1993)(U.S. Gold)(OCS-AGA)(M8)(Disk 1 of 3) | **Does not start** |
+| Winter Olympics | 1993 | U.S. Gold | Winter Olympics (1993)(U.S. Gold)(OCS-AGA)(M8)(Disk 1 of 3) | Starts |
 | Winter Supersports 92 | 1992 | Flair | Winter Supersports 92 (1992)(Flair)\[cr CSL] | Starts |
 | Winzer v1.0 | 1991 | Starbyte | Winzer v1.0 (1991-08-18)(Starbyte)(DE)\[cr SR] | Starts |
 | Winzer v1.14 | 1993 | Starbyte | Winzer v1.14 (1993-01-17)(Starbyte)(DE) | Starts |
@@ -4345,20 +4346,20 @@
 | Wonderland v1.27f | 1991 | Virgin | Wonderland v1.27f (1991-04-05)(Virgin)(Disk 1 of 4) | Starts |
 | Woody's World | 1993 | Acid | Woody's World (1993)(Acid)(Disk 1 of 3)\[cr PDX] | Starts |
 | WordPlex v2.1 | 1988 | PAR | WordPlex v2.1 (1988)(PAR)\[cr BS1] | Starts |
-| Works Team Rally | 1993 | Zeppelin | Works Team Rally (1993)(Zeppelin)\[cr QTX] | **Does not start** |
+| Works Team Rally | 1993 | Zeppelin | Works Team Rally (1993)(Zeppelin)\[cr QTX] | Starts |
 | World Championship Boxing Manager | 1990 | Goliath Games | World Championship Boxing Manager (1990)(Goliath Games)\[cr QTX] | Starts |
-| World Championship Boxing Manager v3.01 | 1990 | Goliath Games | World Championship Boxing Manager v3.01 (1990)(Goliath Games)(M5) | **Does not start** |
+| World Championship Boxing Manager v3.01 | 1990 | Goliath Games | World Championship Boxing Manager v3.01 (1990)(Goliath Games)(M5) | Starts |
 | World Championship Soccer | 1991 | Elite | World Championship Soccer (1991)(Elite)\[cr SR] | Starts |
 | World Circuit v1.02 | 1992 | MicroProse | World Circuit v1.02 (1992-01-29)(MicroProse)(Disk 1 of 4)\[cr] | Starts |
 | World Class Leader Board | 1988 | Access | World Class Leader Board (1988)(Access) | Starts |
-| World Class Leader Board - Extra Courses | 1988 | Access | World Class Leader Board - Extra Courses (1988)(Access)\[data disk] | **Does not start** |
-| World Class Leader Board - Extra Courses 2 | 1988 | Access | World Class Leader Board - Extra Courses 2 (1988)(Access)\[data disk] | **Does not start** |
-| World Class Leader Board - Extra Courses 3 | 1988 | Access | World Class Leader Board - Extra Courses 3 (1988)(Access)\[data disk] | **Does not start** |
-| World Class Leader Board - Extra Courses 4 | 1988 | Access | World Class Leader Board - Extra Courses 4 (1988)(Access)\[data disk] | **Does not start** |
-| World Class Leader Board - Extra Courses 5 | 1988 | Access | World Class Leader Board - Extra Courses 5 (1988)(Access)\[data disk] | **Does not start** |
-| World Class Leader Board - Famous Courses of the World Bonus Courses | 1990 | Access | World Class Leader Board - Famous Courses of the World Bonus Courses (1990)(Access)\[h Sax Man]\[data disk] | **Does not start** |
+| World Class Leader Board - Extra Courses | 1988 | Access | World Class Leader Board - Extra Courses (1988)(Access)\[data disk] | Opens in your Workbench |
+| World Class Leader Board - Extra Courses 2 | 1988 | Access | World Class Leader Board - Extra Courses 2 (1988)(Access)\[data disk] | Opens in your Workbench |
+| World Class Leader Board - Extra Courses 3 | 1988 | Access | World Class Leader Board - Extra Courses 3 (1988)(Access)\[data disk] | Opens in your Workbench |
+| World Class Leader Board - Extra Courses 4 | 1988 | Access | World Class Leader Board - Extra Courses 4 (1988)(Access)\[data disk] | Opens in your Workbench |
+| World Class Leader Board - Extra Courses 5 | 1988 | Access | World Class Leader Board - Extra Courses 5 (1988)(Access)\[data disk] | Opens in your Workbench |
+| World Class Leader Board - Famous Courses of the World Bonus Courses | 1990 | Access | World Class Leader Board - Famous Courses of the World Bonus Courses (1990)(Access)\[h Sax Man]\[data disk] | Opens in your Workbench |
 | World Class Leader Board - Famous Courses of the World Volume 1 | 1988 | Access | World Class Leader Board - Famous Courses of the World Volume 1 (1988)(Access)\[cr WOW]\[data disk] | Starts |
-| World Class Leader Board - Famous Courses of the World Volume 2 | 1989 | Access | World Class Leader Board - Famous Courses of the World Volume 2 (1989)(Access)\[h Sax Man]\[data disk] | **Does not start** |
+| World Class Leader Board - Famous Courses of the World Volume 2 | 1989 | Access | World Class Leader Board - Famous Courses of the World Volume 2 (1989)(Access)\[h Sax Man]\[data disk] | Opens in your Workbench |
 | World Class Leader Board v1.0 | 1988 | Access | World Class Leader Board v1.0 (1988)(Access) | Starts |
 | World Class Leader Board v1.01 | 1988 | Access | World Class Leader Board v1.01 (1988)(Access) | Starts |
 | World Class Rugby | 1991 | Audiogenic | World Class Rugby (1991)(Audiogenic)\[cr CSL] | Starts |
@@ -4395,7 +4396,7 @@
 | Wrath of the Demon (demo-rolling) | 1991 | ReadySoft | Wrath of the Demon (demo-rolling) (1991)(ReadySoft) | Starts |
 | Wreckers | 1991 | Audiogenic | Wreckers (1991)(Audiogenic)\[cr CLS] | Starts |
 | WREX - Waste Recovery Extermination | 19xx | Domark | WREX - Waste Recovery Extermination (19xx)(Domark) | **Does not start** |
-| WWF European Rampage Tour | 1992 | Ocean | WWF European Rampage Tour (1992)(Ocean)(Disk 1 of 3)(Boot)\[cr Ministry] | **Does not start** |
+| WWF European Rampage Tour | 1992 | Ocean | WWF European Rampage Tour (1992)(Ocean)(Disk 1 of 3)(Boot)\[cr Ministry] | Starts |
 | WWF Wrestle Mania | 1991 | Ocean | WWF Wrestle Mania (1991)(Ocean)(Disk 1 of 2)\[cr SR] | Starts |
 
 ## X
@@ -4413,7 +4414,7 @@
 | Xenomorph (demo-playable) | 1990 | Pandora | Xenomorph (demo-playable) (1990)(Pandora)\[h Black Monks] | Starts |
 | Xenon 2 - Megablast | 1989 | Image Works | Xenon 2 - Megablast (1989)(Image Works)\[cr BS1]\[t +3 BS1] | Starts |
 | Xenon 2 - Megablast (demo-playable) | 1989 | Image Works | Xenon 2 - Megablast (demo-playable) (1989)(Image Works) | Starts |
-| Xenon 2 - Megablast CDTV | 1992 | Image Works | Xenon 2 - Megablast CDTV (1992)(Image Works)(Disk 1 of 4)\[HD, CDTV rip] | **Does not start** |
+| Xenon 2 - Megablast CDTV | 1992 | Image Works | Xenon 2 - Megablast CDTV (1992)(Image Works)(Disk 1 of 4)\[HD, CDTV rip] | Opens in your Workbench |
 | Xenon v0.12 | 1988 | Melbourne House | Xenon v0.12 (1988-01-14)(Melbourne House)\[cr HTL - DF] | Starts |
 | Xenophobe | 1989 | MicroStyle | Xenophobe (1989)(MicroStyle)\[cr Subway]\[t +2 Subway] | Starts |
 | Xiphos | 1990 | Electronic Zoo | Xiphos (1990)(Electronic Zoo)(M3)(Disk 1 of 2)\[cr QTX] | Starts |
@@ -4422,7 +4423,7 @@
 | Xploit | 1992 | Media Game Line | Xploit (1992)(Media Game Line)\[cr TKK - TRSI]\[t +4 TKK - TRSI] | Starts |
 | XR35 Fighter Mission | 1988 | Anco | XR35 Fighter Mission (1988)(Anco)\[cr A-Ha] | Starts |
 | XTreme Racing Data Disks v2.0 | 1996 | Black Magic | XTreme Racing Data Disks v2.0 (1996)(Black Magic)(AGA)(Disk 1 of 2)\[h LFC]\[data disk] | Starts |
-| XTreme Racing Track Disk | 1996 | Guildhall | XTreme Racing Track Disk (1996)(Guildhall)(AGA)\[data disk, XTR6] | **Does not start** |
+| XTreme Racing Track Disk | 1996 | Guildhall | XTreme Racing Track Disk (1996)(Guildhall)(AGA)\[data disk, XTR6] | Opens in your Workbench |
 | XTreme Racing v1.0 | 1995 | Black Magic | XTreme Racing v1.0 (1995)(Black Magic)(AGA)(Disk 1 of 3) | Starts |
 | XTreme Racing v2.0 | 1996 | Black Magic | XTreme Racing v2.0 (1996)(Black Magic)(AGA)(Disk 1 of 4) | Starts |
 | Xybots | 1989 | Tengen - Domark | Xybots (1989)(Tengen - Domark)\[cr QTX] | Starts |
