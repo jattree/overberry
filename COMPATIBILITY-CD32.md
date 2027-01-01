@@ -289,7 +289,7 @@
 
 | CD32 disc | Result |
 |---|---|
-| Theme Park (Europe) (En,Fr,De,It) | Starts |
+| Theme Park (Europe) (En,Fr,De,It) | Starts, but the picture stays black after the opening (0.9.117: 3 of 3). Set CPU Speed to 25 MHz on its game settings page and it goes on to the title (3 of 3, full speed). The next update does that by itself |
 | Top Gear 2 (Europe) | Starts |
 | Total Carnage (Europe) | Starts |
 | Trivial Pursuit - The CD32 Edition (Europe) | Starts |
