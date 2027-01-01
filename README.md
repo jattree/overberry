@@ -20,7 +20,7 @@ real boxes. Add box art, videos and manuals from your own collection to bring it
 
 ## Download
 
-**[The first release is here](https://github.com/jattree/overberry/releases/latest)**, with an installer for Windows and Linux, and soon one for the Mac again. Read how to install it on that page first: your original firmware is saved before
+**[The first release is here](https://github.com/jattree/overberry/releases/latest)**, with an installer for Windows, Mac and Linux. Read how to install it on that page first: your original firmware is saved before
 anything is written. It has run on very few A1200s so far, so please [tell us](https://github.com/jattree/overberry/issues) how it goes on yours.
 
 The Amiga comes first. Two more screens come with OverBerry. Each shows up only if you put games for it on your stick, so with Amiga games alone all you see is the Amiga:
