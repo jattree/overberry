@@ -1,0 +1,55 @@
+name: Something doesn't work
+description: A game, a screen, a controller, Wi-Fi, the installer, or anything else that goes wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: What did you do, what did you expect, and what happened instead? A photo of the TV helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - OverBerry (Amiga games)
+        - Workbench
+        - OverSpec (Spectrum and Next)
+        - OverArch (consoles and arcade)
+        - The shelf or its menus
+        - Installing, updating or going back to stock
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      description: On the A1200 it is under System, Software Updates. For the installer, give its own version and your computer's system.
+      placeholder: "0.9.117, or installer 0.4.3 on Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Which file?
+      description: For a game or a disk, its exact file name. Two copies of one game can behave very differently.
+      placeholder: "Turrican2_v2.3_0029.lha"
+  - type: input
+    id: hardware
+    attributes:
+      label: What is plugged in?
+      description: The USB stick or drive and its size, the controller, and a Wi-Fi or Bluetooth dongle if it is about one.
+      placeholder: "SanDisk 128 GB stick, stock controller"
+  - type: textarea
+    id: report
+    attributes:
+      label: A report from the A1200
+      description: >-
+        If it happens in a game, press the Home button on the side and choose Save a report. When you are back on the shelf, two files are in
+        OVERBERRY/Reports on your stick. Drop both in here.
+  - type: markdown
+    attributes:
+      value: Please don't attach games, Kickstarts or Workbench disks, and check that no password or Wi-Fi name is in a picture.

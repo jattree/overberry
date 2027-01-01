@@ -1,0 +1,23 @@
+name: An idea
+description: Something you would like OverBerry to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+      description: Tell us what you want to get done, not only the button you miss. It may be possible already.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: What is it about?
+      options:
+        - OverBerry (Amiga games)
+        - Workbench
+        - OverSpec (Spectrum and Next)
+        - OverArch (consoles and arcade)
+        - The shelf or its menus
+        - The installer
+        - Something else

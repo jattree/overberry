@@ -1,0 +1,36 @@
+name: How something runs
+description: Tell us that a game, a controller or a dongle works, or how well
+labels: [compatibility]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What did you try?
+      description: For a game, its exact file name. For a controller or a dongle, its name and the USB number if you know it.
+      placeholder: "Lotus2_v1.5_0145.lha"
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: How was it?
+      options:
+        - Works well
+        - Works, with something wrong
+        - Starts, but can't be played or used
+        - Doesn't work
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version of OverBerry?
+      description: It is under System, Software Updates.
+      placeholder: "0.9.117"
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: How far you got, settings you changed, what was wrong.
