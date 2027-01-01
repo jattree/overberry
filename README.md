@@ -7,6 +7,8 @@
 OverBerry is free community firmware for Retro Games Ltd's THE A1200. Put your games on a USB stick, plug it in, and browse them like a shelf of
 real boxes. Add box art, videos and manuals from your own collection to bring it to life. Pick a game and play.
 
+![The shelf: a game's box, what it is about, and its video playing behind it](images/shelf-cinema-glass.jpg)
+
 - **Play your own games,** not just the 25 that came with it: disks, WHDLoad, hard disks and CD32.
 - **Rewind** when it goes wrong, save anywhere, and switch off mid-game to carry on next time.
 - **Read the manual, the cheats and the maps** on the TV.
@@ -14,13 +16,15 @@ real boxes. Add box art, videos and manuals from your own collection to bring it
 - **Open Workbench,** and take your Amiga online.
 - **Change your mind.** You can put the stock firmware back.
 
+**[Download](https://github.com/jattree/overberry/releases/latest)** · **[User manual](USER-MANUAL.md)** · **[Developer manual](DEVELOPER-MANUAL.md)** · **[What runs on it](COMPATIBILITY.md)** · **[Issues and ideas](https://github.com/jattree/overberry/issues)**
+
 > **Unofficial community project.** Independent and non-commercial. **Not affiliated with, endorsed by, or supported by Retro
 > Games Ltd, Amiga Corporation, Cloanto, or Plaion.** A modified unit is supported by the community, not by Retro Games. No
 > Retro Games programs, official firmware images, Kickstart ROMs, AmigaOS/Workbench, or commercial games are distributed here.
 
 ## Download
 
-**[The first release is here](https://github.com/jattree/overberry/releases/latest)**, with an installer for Windows, Mac and Linux. Read how to install it on that page first: your original firmware is saved before
+**[The newest release is here](https://github.com/jattree/overberry/releases/latest)**, with an installer for Windows, Mac and Linux. Read how to install it on that page first: your original firmware is saved before
 anything is written. It has run on very few A1200s so far, so please [tell us](https://github.com/jattree/overberry/issues) how it goes on yours.
 
 The Amiga comes first. Two more screens come with OverBerry. Each shows up only if you put games for it on your stick, so with Amiga games alone all you see is the Amiga:
@@ -30,7 +34,29 @@ The Amiga comes first. Two more screens come with OverBerry. Each shows up only 
 
 Some of those machines need ROMs of their own, which are not included. Copy yours into `overarch/roms` on the stick, under any name.
 
+## More than a launcher
+
+What you see on the TV is **Fogjaw**. It looks like a shelf of games, and a launcher would stop there: show a list, start an emulator, and wait until it ends. Fogjaw is the whole machine, from the moment the power comes on.
+
+- **It knows your games.** It works out which Amiga a game wants, from a list of more than 11,000 WHDLoad packages, from what is on a floppy, and from the file's name. The settings page shows each answer and where it came from.
+- **It stays with you while you play.** Save, rewind, change the disk, read the manual or look at a map, all over the paused game and in the same style.
+- **It remembers.** Switch off in the middle of a level and you are back in it next time. Move a game's file to another folder and its saves and favourites follow.
+- **It can keep the doubles together.** Five versions of a game can be one box on the shelf, with the others behind it. Arcade sets do that by themselves, and for Amiga games [the catalogue says which belong together](DEVELOPER-MANUAL.md#the-catalogue).
+- **It looks after the A1200.** Wi-Fi, Bluetooth, controllers, the TV, backups and updates are all in its menu. If an update doesn't start, the version before comes back by itself.
+- **It talks to your other computers.** Copy games over the network, start one from your phone, or play against somebody with an A1200 of their own.
+- **It is built for this machine.** The emulator is Amiberry with more than 140 changes of our own, made and timed on THE A1200: faster drawing, and faults found in real games. There's no desktop, no RetroArch and no EmulationStation underneath.
+
+| One game's settings, and where each comes from | Genres & Years |
+|---|---|
+| ![The settings page of a game](images/game-settings.jpg) | ![The genres page, with the number of games in each](images/genres-and-years.jpg) |
+| **3D Boxes,** one of seven themes | **Magazine Spread,** another |
+| ![Game boxes standing in two rows](images/shelf-3d-boxes.jpg) | ![A magazine page about a game](images/shelf-magazine.jpg) |
+| **OverSpec,** for the ZX Spectrum and the Next | **OverArch,** for consoles, arcade and other computers |
+| ![The Spectrum's shelf](images/overspec.jpg) | ![The C64's shelf](images/overarch.jpg) |
+
 ## Everything it does
+
+The [user manual](USER-MANUAL.md) explains how to use each of these.
 
 ### Your games
 
@@ -46,12 +72,13 @@ Some of those machines need ROMs of their own, which are not included. Copy your
 
 - **Seven themes,** from Cinema Glass, with each game's video playing behind it, to a shelf of 3D boxes.
 - **Opens in seconds,** however large your collection: 4.5 seconds on our unit with 38,539 games. New games on the stick join it by themselves.
-- **Box art, screenshots, video clips, descriptions and magazine reviews,** where you have added them. A tool for your PC finds the real titles, years
-  and covers for the games on your stick.
-- **Game guides:** the manual, cheats, maps and solution, on the TV, made from your own collection by a tool for your PC.
-- **One place for each title.** Hold Enter to pick from its other versions.
+- **Box art, screenshots, video clips, descriptions and magazine reviews,** where you have added them. For one game it is easy: [put a picture or a video beside it](USER-MANUAL.md#8-box-art-videos-guides-and-music). For a whole
+  collection, the shelf's catalogue is a plain SQLite file that [any tool can fill](DEVELOPER-MANUAL.md#the-catalogue).
+- **Game guides:** the manual, cheats, maps and solution, on the TV. They are [files you can make](DEVELOPER-MANUAL.md#guides) from your own collection.
+- **One place for a title's versions,** where the catalogue knows them. Hold Enter to pick another.
 - **Search** by any word in a title.
-- **Genres & Years:** how many Platform, Racing or Puzzle games you have, which are for two players, and which year they are from.
+- **Genres & Years:** how many Platform, Racing or Puzzle games you have, which are for two players, and which year they are from, where the catalogue knows.
+- **Your own music** while you browse: MOD, MED, XM, S3M and IT files.
 - **A museum tour** that moves through your collection by itself.
 - **In English, Spanish and Russian.**
 
@@ -63,10 +90,12 @@ Some of those machines need ROMs of their own, which are not included. Copy your
 
 ### While you play
 
-- **Save, rewind, and restart the game** from the pause menu.
+- **Save, rewind, and restart the game** from the pause menu. That works for floppies, WHDLoad, hard disks, CD32 and Workbench.
 - **Switch off in the middle of a game** and go back into it next time.
 - **Saves stay on your USB stick,** so they go where it goes.
+- **High scores on floppies are kept,** and your disk's own file is never changed.
 - **Two controllers plugged in, and the one you pick up plays.** The first you press is player 1.
+- **Two players, two A1200s:** the same game on both, each on its own TV, over your home network.
 - **Plug a controller in at any time.** Its shoulder buttons are the mouse buttons too, for the intros that wait for a click.
 - **Teach it any joystick.** Press left, right, up, down and fire once on the Controller Setup page, or bring your own `gamecontrollerdb.txt`, and it works that way in the shelf and in every game.
 - **A performance overlay** shows how hard the machine is working, and **Save a report** keeps the details of a game that goes wrong.
@@ -75,16 +104,22 @@ Some of those machines need ROMs of their own, which are not included. Copy your
 
 - **Your own Workbench,** from your unit or made on a PC, with the Kickstart you choose. AmigaOS 3.2.3 runs on the unit with your own copy,
   and 3.1.4 is supported too.
+- **The same settings page a game has:** processor, memory, Kickstart, TV and controller for each Workbench.
+- **A floppy drive:** put any floppy from your stick in while Workbench runs, and install your programs.
 - **A graphics card,** for Workbench in HD.
 - **The Amiga online:** its own web browser, FTP and IRC programs use the unit's network.
+- **MIDI and serial,** with USB adapters, as the Amiga's own ports.
+- **Amiga Unix,** Commodore's own, with your own disk and Kickstart.
 - **Start straight into Workbench,** if you would rather not see the shelf.
 
 ### The system
 
 - **Wi-Fi, wired network and Bluetooth controllers,** through USB adapters.
-- **Signed updates**, over the internet or from a USB stick, which leave the previous version in place.
+- **Connect to a Computer:** your games folder as a network drive on Windows, Mac and Linux, and a page for your phone.
+- **Signed updates**, over the internet or from a USB stick, which leave the previous version in place. You see what is new before you install it.
+- **Back up and restore** your saves, favourites and settings in one file.
 - **SSH,** with your own key. Off until you add one.
-- **A debugger for people who write Amiga programs,** which AI assistants can use too, through amiga-mcp.
+- **A debugger for people who write Amiga programs:** stop and step a program on the real machine with GDB. See the [developer manual](DEVELOPER-MANUAL.md).
 
 ## What you need to install it
 
@@ -150,7 +185,7 @@ Everything we are working on, with progress, is in the [list of issues](https://
 | Network | Turned off | USB Wi-Fi and USB Ethernet adapters |
 | Bluetooth controllers | Turned off | With a USB Bluetooth dongle |
 | Updates | Signed by Retro Games, no going back to an older version | Signed by us; the previous version stays on the unit and can start again if the new one fails |
-| Processor speed | Its tables go to 1488 MHz or more | 1488 MHz. 1320 MHz, the coolest, can be chosen instead |
+| Processor speed | Its tables go to 1488 MHz or more | 1488 MHz. 1320 MHz, the coolest, or 1800 MHz, for the heaviest games, can be chosen instead |
 | Games included | 25 | None. You can copy the 25 across from your own unit's backup |
 
 </details>
@@ -183,7 +218,7 @@ Also supported:
 
 **UGREEN AX900:** the adapter runs a few files that we may not pass on, so you copy them to your stick once.
 
-1. Plug the adapter in and open **Settings > Devices & Connections > Network**. It says which folder the files go in: `aic8800D80` or `aic8800D80-legacy`. There are two
+1. Plug the adapter in and open **Settings > Wi-Fi & Network**. It says which folder the files go in: `aic8800D80` or `aic8800D80-legacy`. There are two
    versions of the chip.
 2. Get the files from the driver's page. For `aic8800D80` they are [here](https://github.com/shenmintao/aic8800d80/tree/main/fw/aic8800D80), for
    `aic8800D80-legacy` they are [here](https://github.com/shenmintao/aic8800d80/tree/legacy-mcu1/fw/aic8800D80).
@@ -196,5 +231,5 @@ Dongles are sold with different chips under one model name. Go by the chip or th
 ## Your files stay yours
 
 Kickstarts, Workbench and games are read from your own unit's backup or your own USB stick, and are never part of OverBerry.
-OverBerry is built on open source software, including [Amiberry](https://github.com/BlitterStudio/amiberry), Linux and U-Boot.
-[WHDLoad](https://whdload.de) is by Bert Jahn. The source of our changes to it is on the [download page](https://github.com/jattree/overberry/releases/latest).
+OverBerry is built on open source software, including [Amiberry](https://github.com/BlitterStudio/amiberry), Linux and U-Boot. The source of our changes to it is on the [download page](https://github.com/jattree/overberry/releases/latest).
+[WHDLoad](https://whdload.de) is by Bert Jahn.
