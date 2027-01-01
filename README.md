@@ -92,6 +92,8 @@ You need a computer and a cable **once**. After that, updates come over the inte
 
 - **A USB-A to USB-A cable** (a normal USB plug on both ends) that carries data. The USB-C cable in the box is for power and does not do
   this job.
+  **Only USB-C on your computer?** Use the same cable with a USB-C to USB-A adapter, the kind you would plug a USB stick into. A cable that goes straight
+  from USB-C to USB-A works on some computers and not on others: two people told us they tried one, and it worked for one of them.
 - **A computer** running Windows, macOS or Linux.
 - **A screwdriver,** to open the case and reach the FEL button.
 - **A USB stick** for your games. We use exFAT.
