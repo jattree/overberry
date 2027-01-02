@@ -129,6 +129,10 @@ You need a computer and a cable **once**. After that, updates come over the inte
   this job.
   **Only USB-C on your computer?** Use the same cable with a USB-C to USB-A adapter, the kind you would plug a USB stick into. A cable that goes straight
   from USB-C to USB-A works on some computers and not on others: of two people on Reddit who tried one, it worked for one.
+
+  **USB-C port and the installer does not find THE A1200?** The port may not be giving any power. One owner installed OverBerry over USB-C on a PC with an
+  ASUS ROG board, and had to switch the power of its USB-C ports on in the BIOS first. With that setting on Auto or Disabled it did not work. The name
+  of the setting differs from board to board. A normal USB port on the same PC is the other way round it.
 - **A computer** running Windows, macOS or Linux.
 - **A screwdriver,** to open the case and reach the FEL button.
 - **A USB stick** for your games. We use exFAT.
@@ -156,6 +160,7 @@ be run again.
 2. Open the case. Hold the FEL button and connect the cable to the computer. The cable powers the unit. **The light stays off in this mode;** that
    is normal.
 3. The installer finds the unit, backs up the stock firmware, then installs OverBerry.
+   If it finds nothing and you are on a USB-C port, see [what you need](#what-you-need-to-install-it): on some PCs the port gives no power until you switch that on in the BIOS.
 
 Both ends of this cable can supply power, so unplug it when you are not using it.
 
