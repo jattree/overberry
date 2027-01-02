@@ -197,6 +197,8 @@ A name with a version in it, such as `Workbench 1.3`, gets the right Amiga and K
 **No pictures come with OverBerry.** A game without them still has a place on the shelf, with its name on a drawn disk, CD or drive. There are two ways to add them:
 
 - **For thousands of games at once:** a collection of box art, videos and manuals is in [issue 44](https://github.com/jattree/overberry/issues/44). Which of its files you need is in [issue 62](https://github.com/jattree/overberry/issues/62). The shelf finds the pictures by the title in the name of your game's file.
+  - Put the folders at the top of the stick, not inside another folder. When you open the stick you see `games`, `overberry`, `overspec` and `overarch`.
+  - **If the stick has been in the A1200 before, let the PC replace the files that are already there.** The one that matters is `overberry/library.sqlite3`, 4 GB: the A1200 makes a small one of its own, and with that one there are no pictures. Your games are added again at the next start, and your saves stay. Favourites and the settings you made for single games start anew, so it is best done early.
 - **For one game:** put a file beside it, with the game's whole file name and a bit more:
 
 | File | What it is |
@@ -302,6 +304,7 @@ Your stick is not touched by either. The favourites and settings in the A1200 go
 | A game is slow | Look it up in [What runs on OverBerry](COMPATIBILITY.md). Settings, CPU Speed, 1800 MHz helps the heaviest |
 | A game does not see the controller | Press I and try CD32 pad, or Mouse, under Controller |
 | My new games are not there | System, Check for New Games. Look whether they are in the `games` folder |
+| No box art, or "Rebuild the artwork catalogue to use this shelf" | The stick has the A1200's own small list, not the collection's. Copy `overberry/library.sqlite3` from the collection over it, see [chapter 8](#8-box-art-videos-guides-and-music) |
 | No sound or picture in part of the TV | Settings, Television, Test card |
 | It stays dark after an update | Leave it on for seven minutes. It goes back to the version before by itself |
 
